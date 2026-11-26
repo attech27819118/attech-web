@@ -157,229 +157,810 @@ const TECH_CATEGORIES = [
 
 // 原廠技術資料庫 (完整整合自 techdatadb，嚴格實事求是)
 const TECH_DATABASE = {
-  "tyzor": {
-    "slug": "tyzor",
+  "carbon-black": {
+    "slug": "carbon-black",
     "hasData": true,
     "tabs": {
-      "principles": [
+      "applications": [
         {
-          "docId": "TYZ-PRIN-01",
-          "filename": "鈦（鋯）酸酯作為交聯劑.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為交聯劑.pdf",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
+          "docId": "CAR-APPL-01",
+          "filename": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
           "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "作為交聯劑",
-          "title": "鈦（鋯）酸酯作為交聯劑",
-          "titleEn": "鈦（鋯）酸酯作為交聯劑.pdf",
-          "origin": "鈦（鋯）酸酯作為交聯劑（Alan & Thomas Technologies）",
-          "desc": "說明 Tyzor 有機鈦（鋯）酸酯作為交聯劑在 100~250°C 下與聚合物活性基團反應，提高油漆、油墨、接著劑（膠黏劑）與聚合物（如PVA 等）的物理化學性能。",
+          "brand": "Orion",
+          "shortLabel": "碳黑堅牢度 (TI 1460)",
+          "title": "Fastness Properties of Specialty Carbon Blacks",
+          "titleEn": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "origin": "Fastness and Resistance Properties of Specialty Carbon Blacks (Orion Engineered Carbons, Technical",
+          "desc": "分析特種碳黑顏料相較於有機黑色顏料在耐光性、耐候性、耐化學性、耐溫性及耐遷移性（Bleeding）等各項堅牢度（Fastness）指標的絕對優勢。",
           "advantages": [
-            "在100~250°C加熱條件下，與羥基 (HO-polymer)發生反應形成交聯",
-            "提高聚合物與膠層的固化速度",
-            "顯著提高耐水性、耐熱性，並提升硬度與耐刮性能。"
+            "爐黑與氣黑歸類為 Pigment Black #7（PBk7），燈黑歸類為 Pigment Black #6（PBk6），C.I. 結構編號均為 77266；耐光牢度達BSI 標準 7–8 級（優異 Excellent）。",
+            "耐水、耐酸、耐鹼、耐有機溶劑、可塑劑、油脂與熱蠟牢度均達最高級（No bleed or discoloration，完全不滲色、不變色）。",
+            "原文特別指出：若含碳黑塗料或油墨之耐性表現不良，其根本限制通常來自黏結劑樹脂系統（Binder system），而非特種碳黑本身。"
           ],
           "applications": [
-            "油漆",
-            "油墨",
-            "接著劑（膠黏劑）",
-            "聚合物（如 PVA 等）。"
-          ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/crosslinker.webp"
+            "車輛外裝塗料",
+            "工程塑膠部件",
+            "建築外牆氟碳烤漆",
+            "農用防老化黑膜",
+            "耐高溫塗層。"
+          ]
         },
         {
-          "docId": "TYZ-PRIN-02",
-          "filename": "鈦（鋯）酸酯作為催化劑.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為催化劑.pdf",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
+          "docId": "CAR-APPL-02",
+          "filename": "Application Note Orion Handling of Carbon Black EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Handling of Carbon Black EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
           "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "作為催化劑",
-          "title": "鈦（鋯）酸酯作為催化劑",
-          "titleEn": "鈦（鋯）酸酯作為催化劑.pdf",
-          "origin": "鈦（鋯）酸酯作為催化劑（Alan & Thomas Technologies）",
-          "desc": "介紹 Tyzor 有機鈦（鋯）酸酯在酯合成、酯交換、縮合和加成反應中作為高效觸媒（催化劑），為替代有機錫觸媒的環保方案。",
+          "brand": "Orion",
+          "shortLabel": "碳黑安全裝卸 (TI 1451)",
+          "title": "Safe and Effective Handling of Specialty Carbon Black",
+          "titleEn": "Application Note Orion Handling of Carbon Black EN.pdf",
+          "origin": "Handling of Carbon Black (Orion Engineered Carbons, Technical Information TI 1451, 32 pages)",
+          "desc": "全面指引特種碳黑（粉狀 Powder 與粒狀 Beads）在工廠物流、儲存、除塵、氣力輸送、開袋、下料及安全防爆方面的工程技術規範。",
           "advantages": [
-            "不含任何有機錫，最終產品具良好環保性，符合歐美環保標準。",
-            "克服普通鈦酸酯催化劑不耐水等缺陷，在280°C下依舊可以保持較高催化活性 (如Tyzor 422、Tyzor 436)",
-            "可縮短聚酯合成反應時間，且Tyzor 436具備低黃變特性"
+            "比較粉狀（Powder，低堆積密度約 0.05–0.15 g/cm³，易起塵、分散較快）與珠狀/粒狀（Beads，堆積密度約 0.3–0.5 g/cm³，流動性佳、低粉塵）之物性差異與操作設備選型。",
+            "提供粉塵爆炸預防準則：最小點火能量（MIE）、粉塵雲爆炸指數（Kst）、下爆炸極限（LEL）分析，並規範適當之接地、除塵防爆閥與惰化措施。",
+            "規範密閉式氣力輸送（稀相/密相）、料斗排料防搭橋設計（振動器/破拱錐）及個人呼吸防護與通風要求。"
           ],
           "applications": [
-            "可塑劑",
-            "（不）飽和聚酯",
-            "PET",
-            "PBT",
-            "聚酯多元醇等。"
-          ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/catalyst.webp"
+            "塗料工廠研磨配料系統",
+            "塑膠母粒擠出上料工程",
+            "油墨廠物料輸送",
+            "工廠安全防護與粉塵控制。"
+          ]
         },
         {
-          "docId": "TYZ-PRIN-03",
-          "filename": "鈦（鋯）酸酯作為表面改性.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為表面改性.pdf",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
+          "docId": "CAR-APPL-03",
+          "filename": "Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
           "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "作為表面改性",
-          "title": "鈦（鋯）酸酯作為表面改性",
-          "titleEn": "鈦（鋯）酸酯作為表面改性.pdf",
-          "origin": "鈦（鋯）酸酯作為表面改性（Alan & Thomas Technologies）",
-          "desc": "說明 Tyzor 有機鈦（鋯）酸酯單獨或混合其他材料加入溶膠-凝膠（Sol-Gel）體系，經水解或熱解形成連續金屬氧化物塗層以進行表面改質（改性）。",
+          "brand": "Orion",
+          "shortLabel": "現代塗料系統 (0402)",
+          "title": "Specialty Carbon Blacks in Modern Coating Systems",
+          "titleEn": "Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
+          "origin": "Carbon Black Pigments in Modern Coating Systems (Orion Engineered Carbons, Industry Information 0402, 24",
+          "desc": "深入探討特種碳黑在現代環保塗料系統（高固含量、水性塗料、粉末塗料、UV 固化）中的色度學理論（My、dM）、分散安定化與流變學性能。",
           "advantages": [
-            "經水解（Hydrolysis）或大於350°C 熱解（Pyrolysis）轉化為緻密的二氧化鈦（TiO2）薄膜。",
-            "於基材表面形成連續的金屬氧化物塗層，顯著改善表面防腐性能。",
-            "有效改善基材表面的耐刮性能、耐熱性能、以及表面親水性能。"
+            "詳細定義黑度數值 My（Jetness）與底色相 dM（Undertone，dM > 0 為藍底色，dM < 0 為棕/紅底色），說明微細粒徑產生高 My配合藍底色相帶來深邃視覺黑度。",
+            "比較研磨設備效能（砂磨機、三輥機、高速分散機）與研磨配方設計（顏基比、固含量、分散劑當量吸附量），避免過磨產生二次凝聚。",
+            "針對水性體系推薦後處理氧化型碳黑搭配高分子嵌段共聚物分散劑，解決水相中碳黑表面疏水難潤濕與絮凝返粗問題。"
           ],
           "applications": [
-            "紡織整理劑",
-            "鋁銀漿表面處理",
-            "顏料表面處理等。"
-          ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/surface_treatment.webp"
+            "汽車塗裝（OEM）面漆",
+            "汽車修補漆",
+            "水性工業金屬漆",
+            "卷鋼塗料",
+            "塑膠件裝飾塗料。"
+          ]
         },
         {
-          "docId": "TYZ-PRIN-04",
-          "filename": "鈦（鋯）酸酯提高附著力.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯提高附著力.pdf",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
+          "docId": "CAR-APPL-04",
+          "filename": "Application Note Orion Special Black for Fibers EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Black for Fibers EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
           "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "作為附著力促進劑",
-          "title": "鈦（鋯）酸酯提高附著力",
-          "titleEn": "鈦（鋯）酸酯提高附著力.pdf",
-          "origin": "鈦（鋯）酸酯提高附著力（Alan & Thomas Technologies）",
-          "desc": "Tyzor 有機鈦（鋯）在無機底材與高分子材料間架橋鍵結，顯著提升各類油漆、塗料、油墨與密封膠對不同基材的附著力（密著性）。",
+          "brand": "Orion",
+          "shortLabel": "纖維紡絲碳黑 (TI 1377)",
+          "title": "Specialty Carbon Blacks for Synthetic Fibers",
+          "titleEn": "Application Note Orion Special Black for Fibers EN.pdf",
+          "origin": "Specialty Carbon Blacks for Fibers (Orion Engineered Carbons, Technical Information TI 1377, 6 pages)",
+          "desc": "介紹符合 OEKO-TEX Standard 100 紡織品安全規範的化學纖維紡絲專用特種碳黑（Printex L6 SQ、Printex alpha SQ、Arosperse 11、Arosperse 138，以及 Arosperse 26）。",
           "advantages": [
-            "能與聚合物、玻璃和金屬塗層上的-OH及-COOH相互作用，促進塗層與底材的交聯",
-            "提高塗層耐高溫性、耐溶劑性、抗腐蝕性及耐刮性。",
-            "可顯著提高塗層的硬度、耐鹽霧性與耐腐蝕性，大幅強化塗膜密著力。"
+            "Printex L6 SQ、Printex alpha SQ、Arosperse 11 與 Arosperse 138 符合重金屬、多環芳香烴（PAH）殘留限量標準及歐盟Directive 10/2011 規範，符合 OEKO-TEX Standard 100 第 I 類（嬰兒用品）至第 IV 類要求。",
+            "具備超低殘留粗粒（Residue on 325 mesh < 10 ppm）與低凝膠（Gel）生成率，極大化延長紡絲噴絲板與熔體過濾器壽命（Filter Pressure Value, FPV 極低）。",
+            "降低紡絲斷頭率（Low spin breaks）、減少高溫加工硫磺異味（Low olfactory effect），賦予化學纖維長絲均勻的高光澤黑度與柔軟手感。"
           ],
           "applications": [
-            "塗料",
-            "油墨",
-            "密封膠"
+            "聚酯（PET）纖維原液著色",
+            "聚醯胺（PA/Nylon）紡絲母粒",
+            "聚丙烯（PP）無紡布與長絲",
+            "高端紡織服飾面料。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-05",
+          "filename": "Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "潤濕分散指引 (TI 1375)",
+          "title": "Dispersion Guideline for Specialty Carbon Blacks in Coatings",
+          "titleEn": "Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
+          "origin": "Short Dispersion Guideline for Specialty Carbon Blacks in Coatings (Orion Engineered Carbons, Technical",
+          "desc": "提供特種碳黑在塗料色漿中分散的三大物理步驟（潤濕、機械破碎/解聚、靜電與空間位阻安定化）之實用製程與工藝指引。",
+          "advantages": [
+            "研磨階段之剪切應力、珠磨機填珠率（建議 70–80% 氧化鋯珠，珠徑 0.4–0.8 mm）與研磨線速度（10–14 m/s）的精準控制要求。",
+            "說明分散劑需求量（DOP 法與吸油值關聯），高比表面積碳黑需添加足量高分子分散劑以達到單分子層飽和吸附，防止脫吸附導致絮凝。",
+            "制定黏度曲線、刮板細度計測定（Hegman 規要求 < 5 µm）與展色性（Rub-out 測試）等分散終點評估標準。"
           ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/adhesion.webp"
+          "applications": [
+            "塗料研磨色漿製備",
+            "萬能色漿",
+            "高色素碳黑研磨工藝",
+            "砂磨機製程優化。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-06",
+          "filename": "Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "工業防護塗料 (TI 1458)",
+          "title": "Specialty Carbon Blacks for Industrial Coatings",
+          "titleEn": "Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
+          "origin": "Specialty Carbon Blacks for Industrial Coatings (Orion Engineered Carbons, TI 1458, 12 pages)",
+          "desc": "系統評估 Orion 特種碳黑（Printex 200/300/35、Nerox 505/600、Special Black 4/100 等）在工業塗料本色/原色黑度（mass tone）應用中之黑度表現、流變行為與耐候特性。",
+          "advantages": [
+            "在環氧樹脂、醇酸樹脂、聚胺酯及壓克力工業底漆與面漆中評估黑度（My 220–260）與消色力（Tinting strength）。",
+            "涵蓋建築塗料、電泳漆（EDC）、耐高溫塗料、卷鋼塗料（Coil coating）與重防腐塗料五大工業體系，依膜厚與樹脂特性推薦對應之氣黑、爐黑或燈黑等級。",
+            "在重防腐底漆中，低吸油值、低可溶性鹽類含量的碳黑有助於降低塗膜滲透性，增強耐鹽霧與耐濕熱保護屏障。"
+          ],
+          "applications": [
+            "一般工業金屬塗漆",
+            "重防腐鋼結構塗料",
+            "農機與工程機械塗裝",
+            "家電烤漆",
+            "工業防腐底漆。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-07",
+          "filename": "Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "數位噴墨油墨 (TI 1482)",
+          "title": "Specialty Carbon Blacks for Inkjet Inks",
+          "titleEn": "Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
+          "origin": "Specialty Carbon Blacks for Superior Pigmented Inkjet Inks (Orion Engineered Carbons, Technical",
+          "desc": "針對數位噴墨（Inkjet）印刷要求，探討水性、溶劑型及 UV 固化噴墨墨水用特種碳黑的粒徑分佈、表面改質、分散穩定性與噴嘴相容性。",
+          "advantages": [
+            "噴墨專用碳黑要求超窄原生粒徑分佈（平均粒徑約 15–25 nm），研磨分散後粒徑（D99 < 150 nm）無大顆粒，確保無堵塞壓電式或熱發泡噴嘴。",
+            "水性噴墨推薦使用高氧化處理氣黑 NIPex IQ 系列（如 NIPex 180IQ/170IQ/160IQ），非水性與 UV 噴墨推薦 NIPex 150/90/60/35，提供高 Zeta 電位與長期儲存低沉降黏度穩定性。",
+            "列印於普通紙與相片紙上展現高光學密度（OD > 1.4–1.6）、極佳邊緣銳利度（Edge acuity）與高耐摩擦/耐水抗暈染性能。"
+          ],
+          "applications": [
+            "水性桌上型與商用噴墨墨水",
+            "工業陶瓷與標籤 UV 噴墨墨水",
+            "寬幅廣告溶劑型噴墨墨水",
+            "紡織數位印花墨水。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-08",
+          "filename": "Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "粉體塗料碳黑 (TI 1456)",
+          "title": "Specialty Carbon Blacks for Powder Coatings",
+          "titleEn": "Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
+          "origin": "Specialty Carbon Blacks for Powder Coatings (Orion Engineered Carbons, Technical Information TI 1293, 16",
+          "desc": "評估特種碳黑在聚酯/TGIC、聚酯/Primid（HAA）、環氧及聚酯/環氧混合型粉末塗料中，於雙螺桿擠出熔融混煉下的分散機制、光澤及色相。",
+          "advantages": [
+            "固態粉末混煉無溶劑研磨剪切力，推薦易分散型爐黑（如 Special Black 100、Printex 30/200/35），具備適度結構以促進樹脂熔融捏合解聚。",
+            "比較氣黑與爐黑對粉末塗料熔融流動性（Pellet Flow）與膠化時間的影響，氧化型碳黑之酸性官能基對部分胺催化系統具有輕微延遲膠化作用。",
+            "能在低添加量（0.5–2%）下達到優異黑度、高 60° 光澤度（>90 GU）或均勻消光織紋，且不影響靜電噴塗帶電性與抗衝擊柔韌性。"
+          ],
+          "applications": [
+            "建築鋁型材粉末塗料",
+            "家電粉末塗裝",
+            "汽車輪圈與底盤粉末塗料",
+            "工業通用金屬粉末塗料。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-09",
+          "filename": "Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "包裝印刷油墨 (TI 1452)",
+          "title": "Specialty Carbon Blacks for Printing Inks",
+          "titleEn": "Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
+          "origin": "Specialty Carbon Black for Printing Inks (Orion Engineered Carbons, Industry Information II 0401, 8",
+          "desc": "綜述 Orion 特種碳黑在各類傳統印刷油墨（平版膠印 Offset、凹版 Gravure、柔版 Flexo 及絲網印刷Screen）中的色度學、流變性與印刷適性。",
+          "advantages": [
+            "在膠印油墨中推薦使用中高結構爐黑（如 Printex 35/45），能快速建立油墨結構彈性（Tack）與屈服值，確保高速印刷油墨抗飛墨（Mist resistance）與水墨平衡。",
+            "在凹版與柔版包裝油墨中推薦低結構、易流動之碳黑（如 Special Black 4A、Printex 25），提供低黏度、高墨膜遮蓋力與高光澤度。",
+            "針對包裝印刷對溶劑釋放與乾燥速度之嚴格要求，碳黑適度吸油值可保證墨層快速固化乾燥與優異耐摩擦耐刮性。"
+          ],
+          "applications": [
+            "報刊與商業平版膠印油墨",
+            "塑膠薄膜凹版包裝油墨",
+            "水性柔版瓦楞紙箱油墨",
+            "絲網印刷厚膜油墨。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-10",
+          "filename": "Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "調色塗料碳黑 (TI 1459)",
+          "title": "Specialty Carbon Blacks for Tinting Coatings",
+          "titleEn": "Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
+          "origin": "Specialty Carbon Blacks for Tinting Applications (Orion Engineered Carbons, Technical Information TI",
+          "desc": "探討碳黑在與白色顏料（TiO2）調配灰色及複色塗料時的調色著色力（Tinting Strength）、灰度值（Greyness GY）、底色相（dG）及浮色發花行為（Floating behavior）。",
+          "advantages": [
+            "白稀釋時底色相發生反轉：粗粒徑碳黑（如 Lamp Black 101、Printex G、Special Black 100）呈現藍底色（Blue undertone），而細粒徑高色素碳黑則轉為紅/棕底色。",
+            "浮色評級以指研測試（Rub-out）評估，浮色指數 100% 代表無分離；大粒徑與經氧化表面改質之碳黑能縮小與 TiO2粒子之動態沉降差異，將浮色率維持在接近 100% 之完美穩定狀態。",
+            "比較 Printex 300、30、3 的 OAN 吸油值對調漆黏度的影響：低 OAN 結構之 Printex 300 具備較高著色力（113%）與較低研磨黏度（850 mPa·s）。"
+          ],
+          "applications": [
+            "建築調色色漿",
+            "汽車中塗漆（Primer Surfacer）",
+            "工業灰色調色漆",
+            "塑膠調色母粒。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-11",
+          "filename": "Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "食品包裝油墨 (TI 1453)",
+          "title": "Specialty Carbon Blacks in Food Packaging Printing Inks",
+          "titleEn": "Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
+          "origin": "Carbon Black Pigment for Food Packaging Printing Inks (Orion Engineered Carbons, Technical Information TI",
+          "desc": "說明特種碳黑在食品包裝印刷油墨中的法規合規性要求（歐盟 EU 10/2011、瑞士條例與法國AVIS），聚焦甲苯抽出物與苯駢芘（BaP）限量標準及油墨推薦型號。",
+          "advantages": [
+            "符合歐盟 EU 10/2011（FCM 411，甲苯抽出物 < 0.1%，苯駢芘 BaP < 0.25 ppm）、瑞士條例 SR 817.023.21 及法國 AVIS",
+            "1995（BaP ≤ 30 µg/kg）之嚴苛規範。",
+            "包裝油墨專用等級推薦：單張紙/膠印推薦 PRINTEX 45/35/Nature；溶劑型推薦 PRINTEX 35、SPECIAL BLACK 350/535；水性紙箱推薦PRINTEX 3/30/Nature；UV 系統推薦 SPECIAL BLACK 350。",
+            "具備高著色強度與優異流動分散性，確保包裝印刷層在超薄塗佈下仍具高遮蓋率且不會向食品內側發生化學品遷移。"
+          ],
+          "applications": [
+            "食品包裝紙箱與紙袋水性油墨",
+            "糖果與休閒食品軟包裝複合油墨",
+            "飲料標籤 UV 印刷油墨。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-12",
+          "filename": "Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "低 PAHs 環保碳黑 (TI 1483)",
+          "title": "Specialty Carbon Blacks with Low PAHs",
+          "titleEn": "Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
+          "origin": "Carbon Blacks with Low Amount of Polycyclic Aromatic Hydrocarbons (PAHs) (Orion Engineered Carbons,",
+          "desc": "深入分析特種碳黑中多環芳香烴（Polycyclic Aromatic Hydrocarbons, PAHs）之生成機理、檢測標準（AfPS GS 2019:01 PAK）與極低 PAH 系列產品特性。",
+          "advantages": [
+            "德國 GS Mark 認證將材料分為第 1 類（可放入口中或接觸兒童玩具，總 PAH < 1 mg/kg）至第 3 類；Orion 開發之專用爐黑具備工業領先之極低PAH 含量。",
+            "產品涵蓋 Low PAH 特殊等級（如 Printex nature、Arosperse 7 系列），原生粒徑 17–25 nm，嚴格控制 15 種關鍵 PAH物質含量均低於檢測限度。",
+            "保持優異物理性能：黑度高、著色力強、流變黏度低且高溫熱穩定性優異，完全無需犧牲著色效果即可達到嚴苛環保標準。"
+          ],
+          "applications": [
+            "兒童玩具塑膠與塗料",
+            "消費電子手持外殼",
+            "食品接觸塑膠製品",
+            "橡膠握把",
+            "環保運動器材。"
+          ]
         }
       ],
       "catalog": [
         {
-          "docId": "TYZ-CATA-01",
-          "filename": "Brochure DK Tyzor General CN 202608.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor General CN 202608.pdf",
+          "docId": "CAR-CATA-01",
+          "filename": "Brochure Orion Carbon Black CN.pdf",
+          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black CN.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "CN (簡體中文)",
-          "version": "202608",
-          "brand": "Dorf Ketal",
-          "shortLabel": "綜合手冊 (中)",
-          "title": "Tyzor™ 有機鈦（鋯）酸酯 產品目錄",
-          "titleEn": "Brochure DK Tyzor General CN 202608.pdf",
-          "origin": "Dorf Ketal Tyzor™ 有機鈦（鋯）酸酯產品目錄（宏威應用材料發行）",
-          "desc": "全面介紹 Dorf Ketal 生產之 Tyzor 烷基鈦酸酯、鋯酸酯及螯合型鈦/鋯酸酯四大功能機制（催化劑、交聯劑、表面性能改質、密著促進劑）與完整產品物理特性。",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "特種碳黑型錄 (中)",
+          "title": "Orion 特種碳黑 產品目錄（中文版）",
+          "titleEn": "Brochure Orion Carbon Black CN.pdf",
+          "origin": "Orion Engineered Carbons 特種碳黑綜合產品指南（中文版）",
+          "desc": "彙整 Orion 氣法碳黑（Gas Black）、爐法碳黑（Furnace Black）、燈黑（Lamp Black）、乙炔黑（Acetylene Black）及特種導電碳黑在塗料、塑膠與印刷油墨系統之產品分類、技術規格與核心性能指標。",
           "advantages": [
-            "完整彙整烷氧基鈦（TnBT、TOT、TPT、BTP、ET）、螯合鈦（AA-75、AA-105、IAM、GBA、TLF 11010、LA、TE、OGT、726、9000、795、IBAY、KE 6、422、436、PC 64）及有機鋯（NBZ、NPZ、217）之系列產品特性與選型建議。",
-            "機制涵蓋路易斯酸催化、羥基/羧基高分子交聯、無機粉體表面有機偶聯修飾，以及高溫裂解生成高硬度緻密薄膜（TiO2 / ZrO2反射層或鈍化層）。",
-            "能取代具毒性或高污染性之重金屬觸媒（如錫、鉛），並大幅提高耐熱、耐水、耐溶劑及耐磨耗性能。"
+            "產品涵蓋 Colour Black（如 FW 310/255/171/200）、Special Black（如 6/5/4/4A/100）、Nerox（如 600/505）、Printex（如95/300/U/V）、HiBlack 系列、Lamp Black 101，以及超高導電碳黑 Printex XE2 B（比表面積 1000 m²/g）與 Printex kappa系列。",
+            "說明原生粒徑（11–95 nm）、BET 比表面積（26–1000 m²/g）、OAN 吸油值（42–420 ml/100g）與 950°C 揮發份含量（含氧酸性官能基，最高20%）對黑度（Jetness My 最高 310）、分散性、流變行為與底色相的決定性影響。",
+            "氣黑法氧化後處理產品表面富含羧基與酚羥基，在極性塗料與溶劑體系中具備優異潤濕相容性、儲存黏度穩定性與藍相高黑度。"
           ],
           "applications": [
-            "印刷油墨（硝化棉/聚醯胺/PU）",
-            "塗料與油漆（醇酸/壓克力/烤漆/耐高溫塗料）",
-            "接著劑與密封膠（矽酮/MS/聚胺酯）",
-            "酯化觸媒",
-            "無機填料改質",
-            "玻璃熱端/冷端噴塗",
-            "電線絕緣漆。"
-          ]
-        },
-        {
-          "docId": "TYZ-CATA-02",
-          "filename": "Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "202512",
-          "brand": "Dorf Ketal",
-          "shortLabel": "膠黏劑與密封膠",
-          "title": "Tyzor® Adhesives and Sealants Application Guide",
-          "titleEn": "Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
-          "origin": "Tyzor® Adhesives and Sealants Application Guide (Dorf Ketal)",
-          "desc": "彙整 Tyzor 鈦酸酯與鋯酸酯系列（包括 Tyzor 726、795、KE-6、9000、BTP、TE、NBZ、TPT、TOT、LA、217等）應用於接著劑與密封膠系統之產品指南，涵蓋矽酮（RTV-1）、MS 聚合物、聚胺酯、壓克力、聚硫、天然橡膠與環氧等體系。",
-          "advantages": [
-            "提供多種固化時間與不發黏時間（Tack Free Time）調控，如 Tyzor 726 不發黏時間僅 2–5 分鐘、固化時間 <5 分鐘；Tyzor 795 不發黏時間 10–30 分鐘，固化時間 12–24 小時。",
-            "針對各類接著密封膠體系提供完整固化速率（Cure Rate）、濕氣敏感性（Moisture Sensitivity）與顏色影響評估，提供快速固化至耐濕氣穩定之多元觸媒選擇。",
-            "廣泛改善 RTV-1 矽酮與改質矽烷系統對玻璃、金屬、塑膠等基材之相對密著性（指標達 0.95–1.0），並耐受環境老化。"
-          ],
-          "applications": [
-            "RTV-1 矽酮密封膠",
-            "MS Polymer / STP 密封膠",
-            "聚胺酯接著劑",
-            "溶劑型與水性壓克力接著劑",
-            "聚硫接著劑",
-            "天然橡膠接著劑",
-            "環氧樹脂",
-            "車用與電子工業接著密封。"
-          ]
-        },
-        {
-          "docId": "TYZ-CATA-03",
-          "filename": "Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "202602",
-          "brand": "Dorf Ketal",
-          "shortLabel": "多元醇聚合物",
-          "title": "Tyzor® Catalysts for Polyols and Polymers Application Guide",
-          "titleEn": "Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
-          "origin": "Tyzor® Catalysts for Polyols and Polymers Application Guide (Dorf Ketal)",
-          "desc": "介紹 Tyzor 有機鈦觸媒在聚酯多元醇（Polyester Polyol）、可塑劑、丙烯酸酯單體以及PBT、PET、聚碳酸酯（PC）聚合物合成製程中的觸媒特性，涵蓋 Tyzor TE、9000、LA、TnBT、TPT、TOT、PC 64 及 ACtivate 422/436 等產品。",
-          "advantages": [
-            "Tyzor TE 與 Tyzor 9000 可在較低溫度下提供高反應速率，產出清澈無色之聚酯多元醇產品，並具備優異耐水性與極低水解副反應。",
-            "Tyzor LA 為水性乳酸鈦螯合物，對高水分原料具備耐受性，適合直接羧酸酯化與脂肪酸酯交換反應。",
-            "轉酯化反應可在 <100°C 低溫進行，直接酯化需 >180°C；在 PBT 與 PET 聚縮合製程中，Tyzor ACtivate 422/436 及 PC 64具備與銻相當之 SSP 固相聚合速率，並展現超低金屬殘留、高透明無霧度（haze-free）與低色相優勢。"
-          ],
-          "applications": [
-            "聚酯多元醇合成",
-            "可塑劑製造（如鄰苯二甲酸酯）",
-            "（甲基）丙烯酸酯單體合成",
-            "PBT 工程塑膠合成",
-            "PET 瓶級與薄膜樹脂合成",
-            "聚碳酸酯（PC）縮聚反應。"
-          ]
-        },
-        {
-          "docId": "TYZ-CATA-04",
-          "filename": "Brochure DK Tyzor Plus Coatings EN 202512.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Plus Coatings EN 202512.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "202512",
-          "brand": "Dorf Ketal",
-          "shortLabel": "塗料專用型錄",
-          "title": "Tyzor® Product Guide for Coatings",
-          "titleEn": "Brochure DK Tyzor Plus Coatings EN 202512.pdf",
-          "origin": "Tyzor® Product Guide - Coatings Application Notes (Dorf Ketal)",
-          "desc": "綜述 Tyzor 全系列鈦酸酯與鋯酸酯在塗料領域之作用，包括作為成膜樹脂的交聯劑、密著促進劑、耐溫金屬氧化物形成劑及溶膠凝膠（sol-gel）反應前驅物。",
-          "advantages": [
-            "Tyzor TnBT、TOT、OGT 等烷氧基鈦可與含 -OH 或 -COOH 官能基之聚合物交聯，提高塗膜表面硬度、耐化性與耐水性。",
-            "Tyzor TE、CLA、TEAZ 等胺螯合化合物具搖變性誘導效果，可作為高黏度搖變塗料中碳水化合物包覆乳膠粒子的有效交聯硬化劑。",
-            "水性螯合物 Tyzor LA、TLF 11010、217 能在水性體系中穩定存在，大幅提升塗層對金屬、玻璃、紙張等氧化表面的附著力與耐刮性。"
-          ],
-          "applications": [
-            "溶劑型與水性工業塗料",
-            "壓克力漆",
-            "搖變性乳膠漆",
-            "耐高溫塗膜",
-            "汽車底漆",
+            "汽車 OEM 及修補漆",
             "電泳塗料",
-            "溶膠-凝膠無機塗層。"
+            "一般工業塗料",
+            "粉末塗料；聚烯烴/工程塑膠/化纖母粒",
+            "電線電纜",
+            "管材",
+            "農膜；膠印",
+            "凹版",
+            "柔版包裝印刷油墨及UV/水性噴墨墨水。"
+          ]
+        },
+        {
+          "docId": "CAR-CATA-02",
+          "filename": "Brochure Orion Carbon Black EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black EN.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "特種碳黑型錄 (英)",
+          "title": "Orion Specialty Carbon Blacks Product Guide (English)",
+          "titleEn": "Brochure Orion Carbon Black EN.pdf",
+          "origin": "Specialty Carbon Blacks - Technical Data Asia Pacific (Orion Engineered Carbons)",
+          "desc": "彙整 Orion 亞太地區特種碳黑在塗料、塑膠與印刷油墨三大領域之技術規格（BET 比表面積、OAN 吸油值、揮發份、pH、黑度MY）、測試標準與產品選型指南。",
+          "advantages": [
+            "詳述物理規格參數關聯：較小原生粒徑提供更高黑度與著色力，但吸油量與比表面積增大導致分散黏度上升。",
+            "爐黑製程提供寬廣的結構度（OAN）調節空間，高結構碳黑易於分散且導電性高，低結構碳黑利於高固含量填充與流平。",
+            "產品系列包含 COLOUR BLACK、SPECIAL BLACK、PRINTEX、NEROX、HIBLACK、AROSPERSE、LAMP BLACK 等專利品牌等級。"
+          ],
+          "applications": [
+            "溶劑型與水性塗料",
+            "工業塗料",
+            "粉末塗料",
+            "平版與凹版油墨",
+            "噴墨墨水",
+            "合成纖維母粒。"
           ]
         }
       ],
+      "principles": [
+        {
+          "docId": "CAR-PRIN-01",
+          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Orion",
+          "shortLabel": "平均原生粒徑",
+          "title": "平均原生粒徑(Average primary particle size)",
+          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 碳黑的重要技術指標：一、平均原生粒徑 (average primary particle size)",
+          "desc": "說明碳黑核心指標「平均原生粒徑」與比表面積（BET）、黑度（Jetness）及抗紫外線防護力之正相關物理機制。",
+          "advantages": [
+            "黑度直接取決於碳黑之平均原生粒徑；粒徑越小，比表面積愈大，所顯現之碳黑黑度越高。",
+            "原生粒子在生成時會聚集成原生凝聚體（Aggregate），原生粒子越小則凝聚體比表面積越大，其抗紫外線（防 UV）作用更佳。",
+            "碳黑比表面積透過 BET、",
+            "氮氣吸附方法測定，測定結果以每克樣品所具有之表面積（m²/g）定量表示。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/4.Orion/1.原理/property comparison chart.png"
+        },
+        {
+          "docId": "CAR-PRIN-02",
+          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Orion",
+          "shortLabel": "結構",
+          "title": "結構(Structure)",
+          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 二、結構 (Structure)",
+          "desc": "闡述色素碳黑聚集體之空間形態結構定義，解析原生粒子透過化學鍵熔結成鏈枝狀或葡萄狀之微觀構造與高低結構分類。",
+          "advantages": [
+            "色素碳黑粒子不僅以原生粒子形式存在，並且在生產過程中熔結成凝聚體；這種凝聚體是由原生粒子經化學鍵結而成。",
+            "碳黑的結構即碳黑聚集體的空間形態，是以碳黑粒子間聚集呈鏈狀或葡萄狀的程度來表示。",
+            "在凝聚過程中，由大量鏈枝之原生凝聚體構成的碳黑稱為高結構碳黑；而原生凝聚體由較少鏈枝原生粒子組成者，則稱為低結構碳黑。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/4.Orion/1.原理/particle size.png"
+        },
+        {
+          "docId": "CAR-PRIN-03",
+          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Orion",
+          "shortLabel": "表面處理",
+          "title": "表面處理(Surface treatment)",
+          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 三、表面處理 (Surface Treatment)",
+          "desc": "分析碳黑表面氧化後處理對改善微細粒子潤濕分散性之效應，並以揮發份（含氧官能基含量）、pH 值及極性評估表面化學改質程度。",
+          "advantages": [
+            "更細微原生粒子賦予碳黑更大的比表面積，同時增加分散難度，一般透過表面處理可調整碳黑潤濕性並改善分散性。",
+            "表面處理程度以揮發份多寡來表示，反映碳黑表面化學之含氧官能基（羧基、醌基、內酯基及羥基）多寡與極性強弱。",
+            "表面官能基直接決定酸鹼度：一般碳黑均呈鹼性（pH > 7）；只有經過後處理碳黑其 pH 值在 3–5 之間。"
+          ],
+          "applications": []
+        },
+        {
+          "docId": "CAR-PRIN-04",
+          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Orion",
+          "shortLabel": "製程差異",
+          "title": "製程差異(Process difference)",
+          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
+          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 四、製程差異 (Manufacturing Process Differences)",
+          "desc": "比較爐法（Furnace Black）、氣黑/槽法（Gas Black）及燈黑（Lamp Black）三大生產製程在燃燒反應機制、原生粒徑範圍、表面處理程度及顏色色口差異。",
+          "advantages": [
+            "爐法製程於缺氧密閉爐中進行，粒徑可控範圍寬廣（15–80 nm，平均約 40 nm），未經後處理時表面化學呈弱鹼性，適合橡膠、塑膠行業應用。",
+            "氣黑/槽法製程藉由多束小扇形火焰於轉鼓沉積，高溫刮取時接觸空氣自發氧化生成大量酸性基團（呈酸性 pH），粒徑極細（10–30 nm，平均 13 nm），兼具高黑度、強著色力、易分散與純正藍底色調，適合塗料行業。",
+            "燈黑製程採用平坦敞開燃燒鐵盤於缺氧條件下進行熱裂解，生成粒徑分佈寬且顆粒粗大之特徵產品，易分散適合塗料調色用。"
+          ],
+          "applications": [
+            "高級天然皮革",
+            "合成皮革",
+            "合成纖維著色",
+            "塑膠製品",
+            "密封膠製品",
+            "農業用膜著色",
+            "塑膠色母粒",
+            "電線電纜",
+            "油漆",
+            "油墨。"
+          ],
+          "mechImg": "techdatadb/4.Orion/1.原理/processes_comparison.png"
+        }
+      ],
+      "single": [
+        {
+          "docId": "CAR-SING-01",
+          "filename": "TI Orion Colour Black FW 310 in Coating CN.pdf",
+          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating CN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "CN (簡體中文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "FW 310 超高黑度碳黑在水性及油性塗料中應用(中文版)",
+          "title": "Colour Black FW 310 在塗料中的應用技術資料（中文版）",
+          "titleEn": "TI Orion Colour Black FW 310 in Coating CN.pdf",
+          "origin": "Colour Black FW 310 水性和溶劑型塗料用超高黑度特種碳黑 (中文版, Orion Technical Information TI 1485, 8",
+          "desc": "Colour Black FW 310 在汽車面漆、高檔工業塗料及消費性電子產品中實現超深黑度（Ultra-High Jetness）與深藍相的特性。",
+          "advantages": [
+            "平均原生粒徑約 11 nm 且粒徑呈單峰分佈，賦予塗層無與倫比的超高黑度值（My > 310）與強烈深藍相（dM）。",
+            "表面富含官能基，展現絕佳的潤濕性與樹脂相容性，且能同時適用於水性體系與油性體系。",
+            "展現優異抗絮凝與耐光性，滿足頂級外觀面漆最嚴苛的光澤與鏡面黑度要求。"
+          ],
+          "applications": [
+            "汽車面漆",
+            "汽車修補漆",
+            "高端消費性電子產品",
+            "鋼琴裝飾塗料。"
+          ]
+        },
+        {
+          "docId": "CAR-SING-02",
+          "filename": "TI Orion Colour Black FW 310 in Coating EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "FW 310 超高黑度碳黑在水性及油性塗料中應用(英文版)",
+          "title": "Colour Black FW 310 in Coatings Technical Information (English)",
+          "titleEn": "TI Orion Colour Black FW 310 in Coating EN.pdf",
+          "origin": "COLOUR BLACK FW 310 Specialty Carbon Black for Ultra-High Jetness in Water-borne and Solvent-borne",
+          "desc": "詳細測試 Colour Black FW 310 搭配商業潤濕分散劑（Efka PX 4701、PX 4320、Edaplan 935、Tego Dispers 673、Solsperse 37500、Borchi Gen 0451）於水性及溶劑型系統之研磨配方與色度學數據。",
+          "advantages": [
+            "測試證實分散劑之選擇對 FW 310 之黑度 My 與藍相 dM 具關鍵影響，配合優選分散劑（如 Efka PX 4701 或 Solsperse 37500）可完全釋放超過 320 的極限黑度。",
+            "於溶劑型研磨色漿配方中（以 Laropal A81 為研磨樹脂，10% 碳黑添加量），黏度維持在穩定流動區間，無假稠與反粗現象。",
+            "在水性鋁粉金屬漆對比測試中，多角度（15°/25°/45°/75°/110°）分光光度分析顯示 FW 310 提供較 FW 171 與 FW 255更溫暖、更獨特的金屬質感光澤擴展色域。"
+          ],
+          "applications": [
+            "奢華汽車面漆",
+            "高端工業鋼琴黑塗料",
+            "高光金屬閃光漆",
+            "水性與溶劑型高色素裝飾塗層。"
+          ]
+        }
+      ]
+    }
+  },
+  "chain": {
+    "slug": "chain",
+    "hasData": true,
+    "tabs": {
+      "catalog": [
+        {
+          "docId": "CHA-CATA-01",
+          "filename": "Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
+          "pdfPath": "techdatadb/3.unilink/2.Unilink Clearlink擴鏈劑目錄/Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "EN (英文)",
+          "version": "202512",
+          "brand": "Dorf Ketal",
+          "shortLabel": "Unilink & Clearlink 型錄",
+          "title": "Clearlink® and Unilink® Chain Extenders Application Guide",
+          "titleEn": "Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
+          "origin": "Clearlink® and Unilink® Chain Extenders Application Guide (Dorf Ketal)",
+          "desc": "介紹 Dorf Ketal 旗下 Unilink 4200 系列（芳香族二級二胺）、Clearlink 1000/1100 系列（脂肪族二級二胺）、Unilink 1080/1136/2130/2200/2500 系列多元醇/胺預聚物擴鏈劑，以及 Unilink 1030 鋯觸媒，在聚脲、聚胺酯彈性塗層、自平地坪、彈性體及結構密封膠之全系列應用技術。",
+          "advantages": [
+            "二級胺（Secondary Diamine）受立體阻障效應調控，反應活性適度降低，能將聚脲噴塗膠凝時間由數秒延長至可控加工範圍（操作適用期延長至數分鐘），賦予優異流平性與基材潤濕。",
+            "構建線性聚合物主鏈網絡，賦予塗膜優異拉伸強度、斷裂伸長率及耐衝擊韌性，並具備優良的配方相容性。",
+            "Clearlink 1000/1100 具備卓越耐光性與抗黃變性；Unilink 4200 則提供極高性價比、高模數與極佳抗水解老化性能；Unilink 1030 可作為無汞環保催化劑替代有機汞。"
+          ],
+          "applications": [
+            "噴塗聚脲（Truck Bed Liners",
+            "屋頂防水",
+            "儲槽內襯）",
+            "聚胺酯自平地坪",
+            "彈性塗料",
+            "澆注型彈性體",
+            "接著劑與密封膠。"
+          ]
+        }
+      ],
+      "single": [
+        {
+          "docId": "CHA-SING-01",
+          "filename": "TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
+          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Clearlink 1000/TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "201707",
+          "brand": "Dorf Ketal",
+          "shortLabel": "Clearlink 1000 聚脲塗層",
+          "title": "Clearlink® 1000 Aliphatic Diamine Chain Extender for Polyurea Coatings",
+          "titleEn": "TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
+          "origin": "Clearlink® 1000 Aliphatic Amine for Polyurea Coatings Application Data Sheet (Dorf Ketal, SC0031)",
+          "desc": "說明 Clearlink 1000 脂肪族受阻二級二胺在脂肪族與芳香族聚脲噴塗系統中作為擴鏈劑的物理化學規格與膠凝時間調控特性。",
+          "advantages": [
+            "液態透明無色外觀，分子量 322，當量重 161，黏度極低（25°C 下約 25–35 mPa·s），25°C 比重 0.89–0.90，閃火點（Pensky-Martens閉杯）最低 60.6°C（141°F）。",
+            "顯著延長異氰酸酯預聚體與多胺反應之膠凝時間（Gel time），使噴塗施工時塗膜具備更佳的流動性、光澤平整度與無氣泡缺陷表面。",
+            "賦予固化聚脲優異的耐紫外線（UV）耐候性、耐光黃變性及極高低溫耐衝擊韌性。"
+          ],
+          "applications": [
+            "耐候型聚脲噴塗塗料",
+            "貨車斗耐磨襯墊（Truck bed liners）",
+            "戶外防腐耐候塗層",
+            "聚脲地坪頂漆。"
+          ]
+        },
+        {
+          "docId": "CHA-SING-02",
+          "filename": "TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
+          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 1030/TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "Unilink 1030 澆注彈性體",
+          "title": "Unilink® 1030 Catalyst for Cast Elastomers",
+          "titleEn": "TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
+          "origin": "Unilink® 1030 Catalyst for Cast Elastomers Application Data Sheet (Dorf Ketal, SC0029)",
+          "desc": "探討 Unilink 1030 專有鋯螯合物（溶解於反應性二醇溶劑中之無汞環保催化系統）在 TDI 及 MDI 澆注型聚胺酯彈性體（Cast Elastomers）製程中對活化期（Pot Life）與脫模時間之催化表現。",
+          "advantages": [
+            "具備獨特延遲催化反應特性，於注模初期黏度增長平緩，使膠料流動充模順暢、不易夾帶微氣泡。",
+            "加熱硫化階段反應活性迅速飆升，大幅縮短膠凝後硬化脫模週期，顯著提高模具周轉率與生產效率。",
+            "產出之彈性體製品具備優異回彈性、耐磨耗性、高抗撕裂強度與低壓縮永久變形率。"
+          ],
+          "applications": [
+            "澆注型聚胺酯彈性體（CPU）",
+            "工業膠輥",
+            "實心輪胎",
+            "採礦篩板",
+            "高耐磨機械密封零件。"
+          ]
+        },
+        {
+          "docId": "CHA-SING-03",
+          "filename": "TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
+          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "Unilink 4200 軟質泡棉",
+          "title": "Unilink® 4200 Chain Extender for Flexible Polyurethane Foams",
+          "titleEn": "TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
+          "origin": "Unilink® 4200 Aromatic Diamine - Chain Extender for Flexible Polyurethane Foams (Dorf Ketal, SC0027)",
+          "desc": "研究 Unilink 4200 芳香族二級二胺在標準 TDI 塊狀泡棉、高回彈（HR）泡棉及冷模塑泡棉中對泡孔微觀結構與力學承載性能的改善。",
+          "advantages": [
+            "液態芳香族二胺，比重 0.98–0.99，當量重約 153，羥值（胺值當量）362，低毒性（Ames negative）且對水分不敏感。",
+            "在高回彈泡棉配方中添加 1–5 php，可細化泡孔構造，減少發泡方向泡孔伸長率，顯著提高壓入硬度（IFD 25% 及65%）與支撐因子（Sag factor 自 2.5 提升至 2.9）。",
+            "在降低泡棉密度（由 43 kg/m³ 降至 35 kg/m³）的同時，維持或提升抗張強度與撕裂強度（自 367 N/m 增至 507 N/m）。"
+          ],
+          "applications": [
+            "塊狀高回彈軟質聚胺酯泡棉",
+            "冷模塑汽車座椅座墊",
+            "沙發家具軟墊",
+            "聚酯型軟泡。"
+          ]
+        },
+        {
+          "docId": "CHA-SING-04",
+          "filename": "TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
+          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "Unilink 4200 彈性體塗層",
+          "title": "Unilink® 4200 Chain Extender for Elastomeric Coatings",
+          "titleEn": "TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
+          "origin": "Unilink® 4200 Aromatic Diamine - Chain Extender for Elastomeric Coatings (Dorf Ketal, SC0028)",
+          "desc": "詳述 Unilink 4200 作為擴鏈劑在 TDI / MDI 彈性塗料與雙組分噴塗聚脲中調控膠凝時間、黏度與力學強度的應用數據。",
+          "advantages": [
+            "在聚脲噴塗配方中隨著 Unilink 4200 添加量由 3.3 php 提升至 60.8 php，膠凝時間由 2.3 秒平緩延長至 36.0 秒，不發黏時間由",
+            "5 秒延長至 70.0 秒。",
+            "低黏度液態特性能改善底材潤濕性與附著力，消弭快速噴塗產生的桔皮與針孔缺陷，形成平整鏡面外觀。",
+            "室溫固化後塗膜展現優異抗張強度（>1700–2400 psi）、伸長率（135–155%）與邵氏 D 硬度（56–65 Shore D）。"
+          ],
+          "applications": [
+            "雙組分彈性體噴塗塗料",
+            "防腐與防水聚脲塗層",
+            "自平彈性地坪",
+            "管道防腐內襯。"
+          ]
+        }
+      ]
+    }
+  },
+  "matting": {
+    "slug": "matting",
+    "hasData": true,
+    "tabs": {
+      "principles": [
+        {
+          "docId": "MAT-PRIN-01",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "消光原理",
+          "title": "消光粉技術手冊：消光原理",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 (Brochure No. 6) - 消光粉的消光原理",
+          "desc": "說明二氧化矽消光劑在漆膜成膜乾燥時的物理微觀機制，透過溶劑揮發與漆膜收縮使消光微粒均勻分佈並形成粗糙表面，促進入射光線散射以達到消光效果。",
+          "advantages": [
+            "在漆膜乾燥過程中，隨著溶劑的揮發，漆膜的收縮，消光粉會均勻分佈在整個漆膜當中，並形成了比較粗糙的表面。",
+            "光線照射在漆膜表面，由於表面粗糙，造成了散射效應，使光澤低於100度，因而產生了消光效果。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/消光原理.png"
+        },
+        {
+          "docId": "MAT-PRIN-02",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "平均粒徑",
+          "title": "消光粉技術手冊：平均粒徑",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：一、平均粒徑 (Average Particle Size)",
+          "desc": "分析消光劑平均粒徑大小與粒徑分佈寬窄對塗料消光效率、黏度負擔、塗膜手感外觀及透明性之平衡控制技術準則。",
+          "advantages": [
+            "消光粉平均粒徑越大則消光效率越高，但粒徑過大會導致漆膜表面過度粗糙並破壞手感與外觀；粒徑太細則消光效率較低且會增加塗料黏度，一般塗料建議平均粒徑以4–8 µm 為佳。",
+            "粒徑分佈越窄越好，過寬的粒徑分佈含有大量粗顆粒（造成過度粗糙）與細顆粒（造成體系增黏），需依乾膜厚薄匹配適當粒徑。",
+            "在相同添加量前提下，消光粉平均粒徑越小則漆膜透明性越佳，但相應消光效率也會隨之降低。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/Average Particle Size.png"
+        },
+        {
+          "docId": "MAT-PRIN-03",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "表面處理",
+          "title": "消光粉技術手冊：表面處理",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：二、表面處理",
+          "desc": "消光粉經表面處理可改善分散性，避免沉澱，並提升木器塗料漆膜的透明性、手感與耐刮性。",
+          "advantages": [
+            "由於消光粉有無表面處理，會影響與基料的潤濕分散性，進而會影響到漆膜的透明性。",
+            "一般木器塗料若使用未處理的消光粉，塗料中已有顏料，容易出現  沉澱現象。",
+            "用有機物質處理(主要是高分子蠟)進行表面處理得到容易分散的消光粉，可使漆膜手感滑爽，耐刮性更好。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/表面處理.png"
+        },
+        {
+          "docId": "MAT-PRIN-04",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "孔隙率",
+          "title": "消光粉技術手冊：孔隙率",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：三、孔隙率 (Pore Volume)",
+          "desc": "高孔隙率消光粉在相同粒徑下能提供更佳消光效果，使漆膜光澤度降低。",
+          "advantages": [
+            "消光粉的孔隙率越高，因此消光性能就會越好。",
+            "光澤度的降低是消光粉粒徑的效應，對於相同粒徑的消光粉來說，高孔隙率消光粉的消光效果更好。",
+            "因為高孔隙率消光粉所含粒子微孔容積大，其消光性越好，即漆膜光澤越低。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/孔隙率.png"
+        },
+        {
+          "docId": "MAT-PRIN-05",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "膜厚",
+          "title": "消光粉技術手冊：膜厚",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：四、膜厚 (Film Thickness)",
+          "desc": "有無表面處理消光粉在相同孔隙率及粒徑前提下，相同消光粉添加量，膜厚越厚，消光度越差。",
+          "advantages": [
+            "在相同孔隙率及粒徑前提下，消光劑添加量相同時，塗膜膜厚越厚，消光度越差（即表面光澤越高）。",
+            "無論消光粉是否有經有機化合物（如高分子蠟）表面處理，膜厚增加對消光度的負面影響規律均維持一致。",
+            "配方設計需根據乾膜厚薄精確選擇不同粒徑之消光粉，以在目標膜厚下達到最佳消光效果。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/膜厚.png"
+        },
+        {
+          "docId": "MAT-PRIN-06",
+          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "其他特化",
+          "shortLabel": "樹脂系統",
+          "title": "消光粉技術手冊：樹脂系統",
+          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
+          "origin": "技術手冊6 消光粉 2024-07 - 五、樹脂系統 (The Resin System) 及 行業應用",
+          "desc": "分析樹脂交聯機制、固成份、溶劑蒸發速率與乾燥方法對塗膜收縮消光之綜合影響，並彙總各樹脂塗料系統之建議消光劑添加量與高速分散工藝。",
+          "advantages": [
+            "消光粉之消光效果受樹脂系統（不同交聯機制）、固含量（揮發物溶劑比例）、溶劑類型（不同蒸發速度）及乾燥方法（快或慢）四大關鍵因素影響。",
+            "各體系建議添加量（按總配方量）：硝化棉（NC）系統為 1.0%–5.0%；聚胺酯（PU）及烤漆系統為 2.0%–12.0%；UV 光固化系統為",
+            "0%–12.0%；水性系統為 1.0%–12.0%（使用 TS 100 牌號用量可減少一半）；滑劑用途為 1.0%–5.0%。",
+            "分散工藝規範：使用高速攪拌機分散（約 1500 轉/min，時間 15–20 分鐘，溫度嚴格控制在 50°C以下），一般選用表面經有機處理（高分子蠟處理）之消光粉更易分散且不易產生硬沉澱。"
+          ],
+          "applications": [
+            "硝化棉（NC）塗料",
+            "聚胺酯（PU）塗料",
+            "金屬烤漆系統",
+            "UV 光固化塗料",
+            "水性塗料。"
+          ],
+          "mechImg": "techdatadb/7.Matting Agent/1.原理/樹脂系統.png"
+        }
+      ]
+    }
+  },
+  "tyzor": {
+    "slug": "tyzor",
+    "hasData": true,
+    "tabs": {
       "applications": [
         {
           "docId": "TYZ-APPL-01",
@@ -693,6 +1274,225 @@ const TECH_DATABASE = {
           ]
         }
       ],
+      "catalog": [
+        {
+          "docId": "TYZ-CATA-01",
+          "filename": "Brochure DK Tyzor General CN 202608.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor General CN 202608.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "CN (簡體中文)",
+          "version": "202608",
+          "brand": "Dorf Ketal",
+          "shortLabel": "綜合手冊 (中)",
+          "title": "Tyzor™ 有機鈦（鋯）酸酯 產品目錄",
+          "titleEn": "Brochure DK Tyzor General CN 202608.pdf",
+          "origin": "Dorf Ketal Tyzor™ 有機鈦（鋯）酸酯產品目錄（宏威應用材料發行）",
+          "desc": "全面介紹 Dorf Ketal 生產之 Tyzor 烷基鈦酸酯、鋯酸酯及螯合型鈦/鋯酸酯四大功能機制（催化劑、交聯劑、表面性能改質、密著促進劑）與完整產品物理特性。",
+          "advantages": [
+            "完整彙整烷氧基鈦（TnBT、TOT、TPT、BTP、ET）、螯合鈦（AA-75、AA-105、IAM、GBA、TLF 11010、LA、TE、OGT、726、9000、795、IBAY、KE 6、422、436、PC 64）及有機鋯（NBZ、NPZ、217）之系列產品特性與選型建議。",
+            "機制涵蓋路易斯酸催化、羥基/羧基高分子交聯、無機粉體表面有機偶聯修飾，以及高溫裂解生成高硬度緻密薄膜（TiO2 / ZrO2反射層或鈍化層）。",
+            "能取代具毒性或高污染性之重金屬觸媒（如錫、鉛），並大幅提高耐熱、耐水、耐溶劑及耐磨耗性能。"
+          ],
+          "applications": [
+            "印刷油墨（硝化棉/聚醯胺/PU）",
+            "塗料與油漆（醇酸/壓克力/烤漆/耐高溫塗料）",
+            "接著劑與密封膠（矽酮/MS/聚胺酯）",
+            "酯化觸媒",
+            "無機填料改質",
+            "玻璃熱端/冷端噴塗",
+            "電線絕緣漆。"
+          ]
+        },
+        {
+          "docId": "TYZ-CATA-02",
+          "filename": "Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "EN (英文)",
+          "version": "202512",
+          "brand": "Dorf Ketal",
+          "shortLabel": "膠黏劑與密封膠",
+          "title": "Tyzor® Adhesives and Sealants Application Guide",
+          "titleEn": "Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
+          "origin": "Tyzor® Adhesives and Sealants Application Guide (Dorf Ketal)",
+          "desc": "彙整 Tyzor 鈦酸酯與鋯酸酯系列（包括 Tyzor 726、795、KE-6、9000、BTP、TE、NBZ、TPT、TOT、LA、217等）應用於接著劑與密封膠系統之產品指南，涵蓋矽酮（RTV-1）、MS 聚合物、聚胺酯、壓克力、聚硫、天然橡膠與環氧等體系。",
+          "advantages": [
+            "提供多種固化時間與不發黏時間（Tack Free Time）調控，如 Tyzor 726 不發黏時間僅 2–5 分鐘、固化時間 <5 分鐘；Tyzor 795 不發黏時間 10–30 分鐘，固化時間 12–24 小時。",
+            "針對各類接著密封膠體系提供完整固化速率（Cure Rate）、濕氣敏感性（Moisture Sensitivity）與顏色影響評估，提供快速固化至耐濕氣穩定之多元觸媒選擇。",
+            "廣泛改善 RTV-1 矽酮與改質矽烷系統對玻璃、金屬、塑膠等基材之相對密著性（指標達 0.95–1.0），並耐受環境老化。"
+          ],
+          "applications": [
+            "RTV-1 矽酮密封膠",
+            "MS Polymer / STP 密封膠",
+            "聚胺酯接著劑",
+            "溶劑型與水性壓克力接著劑",
+            "聚硫接著劑",
+            "天然橡膠接著劑",
+            "環氧樹脂",
+            "車用與電子工業接著密封。"
+          ]
+        },
+        {
+          "docId": "TYZ-CATA-03",
+          "filename": "Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "EN (英文)",
+          "version": "202602",
+          "brand": "Dorf Ketal",
+          "shortLabel": "多元醇聚合物",
+          "title": "Tyzor® Catalysts for Polyols and Polymers Application Guide",
+          "titleEn": "Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
+          "origin": "Tyzor® Catalysts for Polyols and Polymers Application Guide (Dorf Ketal)",
+          "desc": "介紹 Tyzor 有機鈦觸媒在聚酯多元醇（Polyester Polyol）、可塑劑、丙烯酸酯單體以及PBT、PET、聚碳酸酯（PC）聚合物合成製程中的觸媒特性，涵蓋 Tyzor TE、9000、LA、TnBT、TPT、TOT、PC 64 及 ACtivate 422/436 等產品。",
+          "advantages": [
+            "Tyzor TE 與 Tyzor 9000 可在較低溫度下提供高反應速率，產出清澈無色之聚酯多元醇產品，並具備優異耐水性與極低水解副反應。",
+            "Tyzor LA 為水性乳酸鈦螯合物，對高水分原料具備耐受性，適合直接羧酸酯化與脂肪酸酯交換反應。",
+            "轉酯化反應可在 <100°C 低溫進行，直接酯化需 >180°C；在 PBT 與 PET 聚縮合製程中，Tyzor ACtivate 422/436 及 PC 64具備與銻相當之 SSP 固相聚合速率，並展現超低金屬殘留、高透明無霧度（haze-free）與低色相優勢。"
+          ],
+          "applications": [
+            "聚酯多元醇合成",
+            "可塑劑製造（如鄰苯二甲酸酯）",
+            "（甲基）丙烯酸酯單體合成",
+            "PBT 工程塑膠合成",
+            "PET 瓶級與薄膜樹脂合成",
+            "聚碳酸酯（PC）縮聚反應。"
+          ]
+        },
+        {
+          "docId": "TYZ-CATA-04",
+          "filename": "Brochure DK Tyzor Plus Coatings EN 202512.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Plus Coatings EN 202512.pdf",
+          "docType": "Brochure 總覽型錄",
+          "lang": "EN (英文)",
+          "version": "202512",
+          "brand": "Dorf Ketal",
+          "shortLabel": "塗料專用型錄",
+          "title": "Tyzor® Product Guide for Coatings",
+          "titleEn": "Brochure DK Tyzor Plus Coatings EN 202512.pdf",
+          "origin": "Tyzor® Product Guide - Coatings Application Notes (Dorf Ketal)",
+          "desc": "綜述 Tyzor 全系列鈦酸酯與鋯酸酯在塗料領域之作用，包括作為成膜樹脂的交聯劑、密著促進劑、耐溫金屬氧化物形成劑及溶膠凝膠（sol-gel）反應前驅物。",
+          "advantages": [
+            "Tyzor TnBT、TOT、OGT 等烷氧基鈦可與含 -OH 或 -COOH 官能基之聚合物交聯，提高塗膜表面硬度、耐化性與耐水性。",
+            "Tyzor TE、CLA、TEAZ 等胺螯合化合物具搖變性誘導效果，可作為高黏度搖變塗料中碳水化合物包覆乳膠粒子的有效交聯硬化劑。",
+            "水性螯合物 Tyzor LA、TLF 11010、217 能在水性體系中穩定存在，大幅提升塗層對金屬、玻璃、紙張等氧化表面的附著力與耐刮性。"
+          ],
+          "applications": [
+            "溶劑型與水性工業塗料",
+            "壓克力漆",
+            "搖變性乳膠漆",
+            "耐高溫塗膜",
+            "汽車底漆",
+            "電泳塗料",
+            "溶膠-凝膠無機塗層。"
+          ]
+        }
+      ],
+      "principles": [
+        {
+          "docId": "TYZ-PRIN-01",
+          "filename": "鈦（鋯）酸酯作為交聯劑.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為交聯劑.pdf",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "作為交聯劑",
+          "title": "鈦（鋯）酸酯作為交聯劑",
+          "titleEn": "鈦（鋯）酸酯作為交聯劑.pdf",
+          "origin": "鈦（鋯）酸酯作為交聯劑（Alan & Thomas Technologies）",
+          "desc": "說明 Tyzor 有機鈦（鋯）酸酯作為交聯劑在 100~250°C 下與聚合物活性基團反應，提高油漆、油墨、接著劑（膠黏劑）與聚合物（如PVA 等）的物理化學性能。",
+          "advantages": [
+            "在100~250°C加熱條件下，與羥基 (HO-polymer)發生反應形成交聯",
+            "提高聚合物與膠層的固化速度",
+            "顯著提高耐水性、耐熱性，並提升硬度與耐刮性能。"
+          ],
+          "applications": [
+            "油漆",
+            "油墨",
+            "接著劑（膠黏劑）",
+            "聚合物（如 PVA 等）。"
+          ],
+          "mechImg": "techdatadb/2.Tyzor/1.原理/crosslinker.webp"
+        },
+        {
+          "docId": "TYZ-PRIN-02",
+          "filename": "鈦（鋯）酸酯作為催化劑.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為催化劑.pdf",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "作為催化劑",
+          "title": "鈦（鋯）酸酯作為催化劑",
+          "titleEn": "鈦（鋯）酸酯作為催化劑.pdf",
+          "origin": "鈦（鋯）酸酯作為催化劑（Alan & Thomas Technologies）",
+          "desc": "介紹 Tyzor 有機鈦（鋯）酸酯在酯合成、酯交換、縮合和加成反應中作為高效觸媒（催化劑），為替代有機錫觸媒的環保方案。",
+          "advantages": [
+            "不含任何有機錫，最終產品具良好環保性，符合歐美環保標準。",
+            "克服普通鈦酸酯催化劑不耐水等缺陷，在280°C下依舊可以保持較高催化活性 (如Tyzor 422、Tyzor 436)",
+            "可縮短聚酯合成反應時間，且Tyzor 436具備低黃變特性"
+          ],
+          "applications": [
+            "可塑劑",
+            "（不）飽和聚酯",
+            "PET",
+            "PBT",
+            "聚酯多元醇等。"
+          ],
+          "mechImg": "techdatadb/2.Tyzor/1.原理/catalyst.webp"
+        },
+        {
+          "docId": "TYZ-PRIN-03",
+          "filename": "鈦（鋯）酸酯作為表面改性.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為表面改性.pdf",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "作為表面改性",
+          "title": "鈦（鋯）酸酯作為表面改性",
+          "titleEn": "鈦（鋯）酸酯作為表面改性.pdf",
+          "origin": "鈦（鋯）酸酯作為表面改性（Alan & Thomas Technologies）",
+          "desc": "說明 Tyzor 有機鈦（鋯）酸酯單獨或混合其他材料加入溶膠-凝膠（Sol-Gel）體系，經水解或熱解形成連續金屬氧化物塗層以進行表面改質（改性）。",
+          "advantages": [
+            "經水解（Hydrolysis）或大於350°C 熱解（Pyrolysis）轉化為緻密的二氧化鈦（TiO2）薄膜。",
+            "於基材表面形成連續的金屬氧化物塗層，顯著改善表面防腐性能。",
+            "有效改善基材表面的耐刮性能、耐熱性能、以及表面親水性能。"
+          ],
+          "applications": [
+            "紡織整理劑",
+            "鋁銀漿表面處理",
+            "顏料表面處理等。"
+          ],
+          "mechImg": "techdatadb/2.Tyzor/1.原理/surface_treatment.webp"
+        },
+        {
+          "docId": "TYZ-PRIN-04",
+          "filename": "鈦（鋯）酸酯提高附著力.pdf",
+          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯提高附著力.pdf",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "原廠發行版",
+          "brand": "Dorf Ketal",
+          "shortLabel": "作為附著力促進劑",
+          "title": "鈦（鋯）酸酯提高附著力",
+          "titleEn": "鈦（鋯）酸酯提高附著力.pdf",
+          "origin": "鈦（鋯）酸酯提高附著力（Alan & Thomas Technologies）",
+          "desc": "Tyzor 有機鈦（鋯）在無機底材與高分子材料間架橋鍵結，顯著提升各類油漆、塗料、油墨與密封膠對不同基材的附著力（密著性）。",
+          "advantages": [
+            "能與聚合物、玻璃和金屬塗層上的-OH及-COOH相互作用，促進塗層與底材的交聯",
+            "提高塗層耐高溫性、耐溶劑性、抗腐蝕性及耐刮性。",
+            "可顯著提高塗層的硬度、耐鹽霧性與耐腐蝕性，大幅強化塗膜密著力。"
+          ],
+          "applications": [
+            "塗料",
+            "油墨",
+            "密封膠"
+          ],
+          "mechImg": "techdatadb/2.Tyzor/1.原理/adhesion.webp"
+        }
+      ],
       "single": [
         {
           "docId": "TYZ-SING-01",
@@ -716,8 +1516,7 @@ const TECH_DATABASE = {
             "瓶級 PET 樹脂生產",
             "食品與飲料包裝容器",
             "高透光 PET 薄膜。"
-          ],
-          "productGroup": "Activate 專利耐水解系列"
+          ]
         },
         {
           "docId": "TYZ-SING-02",
@@ -742,8 +1541,7 @@ const TECH_DATABASE = {
             "熱成型食品托盤",
             "飲料瓶胚",
             "透明食品包裝薄膜。"
-          ],
-          "productGroup": "Activate 專利耐水解系列"
+          ]
         },
         {
           "docId": "TYZ-SING-03",
@@ -767,8 +1565,7 @@ const TECH_DATABASE = {
             "溶劑型凸版與凹版印刷油墨",
             "硝化棉（NC）油墨",
             "包裝印刷油墨（OPP/PET/PE 軟包裝薄膜）。"
-          ],
-          "productGroup": "IAM 油墨無黃變系列"
+          ]
         },
         {
           "docId": "TYZ-SING-04",
@@ -793,753 +1590,15 @@ const TECH_DATABASE = {
             "CPP 薄膜）",
             "高遮蓋白墨",
             "硝化棉基複合包裝油墨。"
-          ],
-          "productGroup": "IAM 油墨無黃變系列"
-        }
-      ],
-      "formulation": []
-    }
-  },
-  "carbon-black": {
-    "slug": "carbon-black",
-    "hasData": true,
-    "tabs": {
-      "principles": [
-        {
-          "docId": "CAR-PRIN-01",
-          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Orion",
-          "shortLabel": "平均原生粒徑",
-          "title": "平均原生粒徑(Average primary particle size)",
-          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 碳黑的重要技術指標：一、平均原生粒徑 (average primary particle size)",
-          "desc": "說明碳黑核心指標「平均原生粒徑」與比表面積（BET）、黑度（Jetness）及抗紫外線防護力之正相關物理機制。",
-          "advantages": [
-            "黑度直接取決於碳黑之平均原生粒徑；粒徑越小，比表面積愈大，所顯現之碳黑黑度越高。",
-            "原生粒子在生成時會聚集成原生凝聚體（Aggregate），原生粒子越小則凝聚體比表面積越大，其抗紫外線（防 UV）作用更佳。",
-            "碳黑比表面積透過 BET、",
-            "氮氣吸附方法測定，測定結果以每克樣品所具有之表面積（m²/g）定量表示。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/4.Orion/1.原理/property comparison chart.png"
-        },
-        {
-          "docId": "CAR-PRIN-02",
-          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Orion",
-          "shortLabel": "結構",
-          "title": "結構(Structure)",
-          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 二、結構 (Structure)",
-          "desc": "闡述色素碳黑聚集體之空間形態結構定義，解析原生粒子透過化學鍵熔結成鏈枝狀或葡萄狀之微觀構造與高低結構分類。",
-          "advantages": [
-            "色素碳黑粒子不僅以原生粒子形式存在，並且在生產過程中熔結成凝聚體；這種凝聚體是由原生粒子經化學鍵結而成。",
-            "碳黑的結構即碳黑聚集體的空間形態，是以碳黑粒子間聚集呈鏈狀或葡萄狀的程度來表示。",
-            "在凝聚過程中，由大量鏈枝之原生凝聚體構成的碳黑稱為高結構碳黑；而原生凝聚體由較少鏈枝原生粒子組成者，則稱為低結構碳黑。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/4.Orion/1.原理/particle size.png"
-        },
-        {
-          "docId": "CAR-PRIN-03",
-          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Orion",
-          "shortLabel": "表面處理",
-          "title": "表面處理(Surface treatment)",
-          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 三、表面處理 (Surface Treatment)",
-          "desc": "分析碳黑表面氧化後處理對改善微細粒子潤濕分散性之效應，並以揮發份（含氧官能基含量）、pH 值及極性評估表面化學改質程度。",
-          "advantages": [
-            "更細微原生粒子賦予碳黑更大的比表面積，同時增加分散難度，一般透過表面處理可調整碳黑潤濕性並改善分散性。",
-            "表面處理程度以揮發份多寡來表示，反映碳黑表面化學之含氧官能基（羧基、醌基、內酯基及羥基）多寡與極性強弱。",
-            "表面官能基直接決定酸鹼度：一般碳黑均呈鹼性（pH > 7）；只有經過後處理碳黑其 pH 值在 3–5 之間。"
-          ],
-          "applications": []
-        },
-        {
-          "docId": "CAR-PRIN-04",
-          "filename": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "pdfPath": "techdatadb/4.Orion/1.原理/技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Orion",
-          "shortLabel": "製程差異",
-          "title": "製程差異(Process difference)",
-          "titleEn": "技術手冊碳黑 CARBON BLACK 2026-07 V1.docx",
-          "origin": "技術手冊碳黑 CARBON BLACK 2026-07 V1 - 四、製程差異 (Manufacturing Process Differences)",
-          "desc": "比較爐法（Furnace Black）、氣黑/槽法（Gas Black）及燈黑（Lamp Black）三大生產製程在燃燒反應機制、原生粒徑範圍、表面處理程度及顏色色口差異。",
-          "advantages": [
-            "爐法製程於缺氧密閉爐中進行，粒徑可控範圍寬廣（15–80 nm，平均約 40 nm），未經後處理時表面化學呈弱鹼性，適合橡膠、塑膠行業應用。",
-            "氣黑/槽法製程藉由多束小扇形火焰於轉鼓沉積，高溫刮取時接觸空氣自發氧化生成大量酸性基團（呈酸性 pH），粒徑極細（10–30 nm，平均 13 nm），兼具高黑度、強著色力、易分散與純正藍底色調，適合塗料行業。",
-            "燈黑製程採用平坦敞開燃燒鐵盤於缺氧條件下進行熱裂解，生成粒徑分佈寬且顆粒粗大之特徵產品，易分散適合塗料調色用。"
-          ],
-          "applications": [
-            "高級天然皮革",
-            "合成皮革",
-            "合成纖維著色",
-            "塑膠製品",
-            "密封膠製品",
-            "農業用膜著色",
-            "塑膠色母粒",
-            "電線電纜",
-            "油漆",
-            "油墨。"
-          ],
-          "mechImg": "techdatadb/4.Orion/1.原理/processes_comparison.png"
-        }
-      ],
-      "catalog": [
-        {
-          "docId": "CAR-CATA-01",
-          "filename": "Brochure Orion Carbon Black CN.pdf",
-          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black CN.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "CN (簡體中文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "特種碳黑型錄 (中)",
-          "title": "Orion 特種碳黑 產品目錄（中文版）",
-          "titleEn": "Brochure Orion Carbon Black CN.pdf",
-          "origin": "Orion Engineered Carbons 特種碳黑綜合產品指南（中文版）",
-          "desc": "彙整 Orion 氣法碳黑（Gas Black）、爐法碳黑（Furnace Black）、燈黑（Lamp Black）、乙炔黑（Acetylene Black）及特種導電碳黑在塗料、塑膠與印刷油墨系統之產品分類、技術規格與核心性能指標。",
-          "advantages": [
-            "產品涵蓋 Colour Black（如 FW 310/255/171/200）、Special Black（如 6/5/4/4A/100）、Nerox（如 600/505）、Printex（如95/300/U/V）、HiBlack 系列、Lamp Black 101，以及超高導電碳黑 Printex XE2 B（比表面積 1000 m²/g）與 Printex kappa系列。",
-            "說明原生粒徑（11–95 nm）、BET 比表面積（26–1000 m²/g）、OAN 吸油值（42–420 ml/100g）與 950°C 揮發份含量（含氧酸性官能基，最高20%）對黑度（Jetness My 最高 310）、分散性、流變行為與底色相的決定性影響。",
-            "氣黑法氧化後處理產品表面富含羧基與酚羥基，在極性塗料與溶劑體系中具備優異潤濕相容性、儲存黏度穩定性與藍相高黑度。"
-          ],
-          "applications": [
-            "汽車 OEM 及修補漆",
-            "電泳塗料",
-            "一般工業塗料",
-            "粉末塗料；聚烯烴/工程塑膠/化纖母粒",
-            "電線電纜",
-            "管材",
-            "農膜；膠印",
-            "凹版",
-            "柔版包裝印刷油墨及UV/水性噴墨墨水。"
-          ]
-        },
-        {
-          "docId": "CAR-CATA-02",
-          "filename": "Brochure Orion Carbon Black EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black EN.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "特種碳黑型錄 (英)",
-          "title": "Orion Specialty Carbon Blacks Product Guide (English)",
-          "titleEn": "Brochure Orion Carbon Black EN.pdf",
-          "origin": "Specialty Carbon Blacks - Technical Data Asia Pacific (Orion Engineered Carbons)",
-          "desc": "彙整 Orion 亞太地區特種碳黑在塗料、塑膠與印刷油墨三大領域之技術規格（BET 比表面積、OAN 吸油值、揮發份、pH、黑度MY）、測試標準與產品選型指南。",
-          "advantages": [
-            "詳述物理規格參數關聯：較小原生粒徑提供更高黑度與著色力，但吸油量與比表面積增大導致分散黏度上升。",
-            "爐黑製程提供寬廣的結構度（OAN）調節空間，高結構碳黑易於分散且導電性高，低結構碳黑利於高固含量填充與流平。",
-            "產品系列包含 COLOUR BLACK、SPECIAL BLACK、PRINTEX、NEROX、HIBLACK、AROSPERSE、LAMP BLACK 等專利品牌等級。"
-          ],
-          "applications": [
-            "溶劑型與水性塗料",
-            "工業塗料",
-            "粉末塗料",
-            "平版與凹版油墨",
-            "噴墨墨水",
-            "合成纖維母粒。"
           ]
         }
-      ],
-      "applications": [
-        {
-          "docId": "CAR-APPL-01",
-          "filename": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "碳黑堅牢度 (TI 1460)",
-          "title": "Fastness Properties of Specialty Carbon Blacks",
-          "titleEn": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "origin": "Fastness and Resistance Properties of Specialty Carbon Blacks (Orion Engineered Carbons, Technical",
-          "desc": "分析特種碳黑顏料相較於有機黑色顏料在耐光性、耐候性、耐化學性、耐溫性及耐遷移性（Bleeding）等各項堅牢度（Fastness）指標的絕對優勢。",
-          "advantages": [
-            "爐黑與氣黑歸類為 Pigment Black #7（PBk7），燈黑歸類為 Pigment Black #6（PBk6），C.I. 結構編號均為 77266；耐光牢度達BSI 標準 7–8 級（優異 Excellent）。",
-            "耐水、耐酸、耐鹼、耐有機溶劑、可塑劑、油脂與熱蠟牢度均達最高級（No bleed or discoloration，完全不滲色、不變色）。",
-            "原文特別指出：若含碳黑塗料或油墨之耐性表現不良，其根本限制通常來自黏結劑樹脂系統（Binder system），而非特種碳黑本身。"
-          ],
-          "applications": [
-            "車輛外裝塗料",
-            "工程塑膠部件",
-            "建築外牆氟碳烤漆",
-            "農用防老化黑膜",
-            "耐高溫塗層。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-02",
-          "filename": "Application Note Orion Handling of Carbon Black EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Handling of Carbon Black EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "碳黑安全裝卸 (TI 1451)",
-          "title": "Safe and Effective Handling of Specialty Carbon Black",
-          "titleEn": "Application Note Orion Handling of Carbon Black EN.pdf",
-          "origin": "Handling of Carbon Black (Orion Engineered Carbons, Technical Information TI 1451, 32 pages)",
-          "desc": "全面指引特種碳黑（粉狀 Powder 與粒狀 Beads）在工廠物流、儲存、除塵、氣力輸送、開袋、下料及安全防爆方面的工程技術規範。",
-          "advantages": [
-            "比較粉狀（Powder，低堆積密度約 0.05–0.15 g/cm³，易起塵、分散較快）與珠狀/粒狀（Beads，堆積密度約 0.3–0.5 g/cm³，流動性佳、低粉塵）之物性差異與操作設備選型。",
-            "提供粉塵爆炸預防準則：最小點火能量（MIE）、粉塵雲爆炸指數（Kst）、下爆炸極限（LEL）分析，並規範適當之接地、除塵防爆閥與惰化措施。",
-            "規範密閉式氣力輸送（稀相/密相）、料斗排料防搭橋設計（振動器/破拱錐）及個人呼吸防護與通風要求。"
-          ],
-          "applications": [
-            "塗料工廠研磨配料系統",
-            "塑膠母粒擠出上料工程",
-            "油墨廠物料輸送",
-            "工廠安全防護與粉塵控制。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-03",
-          "filename": "Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "現代塗料系統 (0402)",
-          "title": "Specialty Carbon Blacks in Modern Coating Systems",
-          "titleEn": "Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
-          "origin": "Carbon Black Pigments in Modern Coating Systems (Orion Engineered Carbons, Industry Information 0402, 24",
-          "desc": "深入探討特種碳黑在現代環保塗料系統（高固含量、水性塗料、粉末塗料、UV 固化）中的色度學理論（My、dM）、分散安定化與流變學性能。",
-          "advantages": [
-            "詳細定義黑度數值 My（Jetness）與底色相 dM（Undertone，dM > 0 為藍底色，dM < 0 為棕/紅底色），說明微細粒徑產生高 My配合藍底色相帶來深邃視覺黑度。",
-            "比較研磨設備效能（砂磨機、三輥機、高速分散機）與研磨配方設計（顏基比、固含量、分散劑當量吸附量），避免過磨產生二次凝聚。",
-            "針對水性體系推薦後處理氧化型碳黑搭配高分子嵌段共聚物分散劑，解決水相中碳黑表面疏水難潤濕與絮凝返粗問題。"
-          ],
-          "applications": [
-            "汽車塗裝（OEM）面漆",
-            "汽車修補漆",
-            "水性工業金屬漆",
-            "卷鋼塗料",
-            "塑膠件裝飾塗料。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-04",
-          "filename": "Application Note Orion Special Black for Fibers EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Black for Fibers EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "纖維紡絲碳黑 (TI 1377)",
-          "title": "Specialty Carbon Blacks for Synthetic Fibers",
-          "titleEn": "Application Note Orion Special Black for Fibers EN.pdf",
-          "origin": "Specialty Carbon Blacks for Fibers (Orion Engineered Carbons, Technical Information TI 1377, 6 pages)",
-          "desc": "介紹符合 OEKO-TEX Standard 100 紡織品安全規範的化學纖維紡絲專用特種碳黑（Printex L6 SQ、Printex alpha SQ、Arosperse 11、Arosperse 138，以及 Arosperse 26）。",
-          "advantages": [
-            "Printex L6 SQ、Printex alpha SQ、Arosperse 11 與 Arosperse 138 符合重金屬、多環芳香烴（PAH）殘留限量標準及歐盟Directive 10/2011 規範，符合 OEKO-TEX Standard 100 第 I 類（嬰兒用品）至第 IV 類要求。",
-            "具備超低殘留粗粒（Residue on 325 mesh < 10 ppm）與低凝膠（Gel）生成率，極大化延長紡絲噴絲板與熔體過濾器壽命（Filter Pressure Value, FPV 極低）。",
-            "降低紡絲斷頭率（Low spin breaks）、減少高溫加工硫磺異味（Low olfactory effect），賦予化學纖維長絲均勻的高光澤黑度與柔軟手感。"
-          ],
-          "applications": [
-            "聚酯（PET）纖維原液著色",
-            "聚醯胺（PA/Nylon）紡絲母粒",
-            "聚丙烯（PP）無紡布與長絲",
-            "高端紡織服飾面料。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-05",
-          "filename": "Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "潤濕分散指引 (TI 1375)",
-          "title": "Dispersion Guideline for Specialty Carbon Blacks in Coatings",
-          "titleEn": "Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
-          "origin": "Short Dispersion Guideline for Specialty Carbon Blacks in Coatings (Orion Engineered Carbons, Technical",
-          "desc": "提供特種碳黑在塗料色漿中分散的三大物理步驟（潤濕、機械破碎/解聚、靜電與空間位阻安定化）之實用製程與工藝指引。",
-          "advantages": [
-            "研磨階段之剪切應力、珠磨機填珠率（建議 70–80% 氧化鋯珠，珠徑 0.4–0.8 mm）與研磨線速度（10–14 m/s）的精準控制要求。",
-            "說明分散劑需求量（DOP 法與吸油值關聯），高比表面積碳黑需添加足量高分子分散劑以達到單分子層飽和吸附，防止脫吸附導致絮凝。",
-            "制定黏度曲線、刮板細度計測定（Hegman 規要求 < 5 µm）與展色性（Rub-out 測試）等分散終點評估標準。"
-          ],
-          "applications": [
-            "塗料研磨色漿製備",
-            "萬能色漿",
-            "高色素碳黑研磨工藝",
-            "砂磨機製程優化。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-06",
-          "filename": "Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "工業防護塗料 (TI 1458)",
-          "title": "Specialty Carbon Blacks for Industrial Coatings",
-          "titleEn": "Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
-          "origin": "Specialty Carbon Blacks for Industrial Coatings (Orion Engineered Carbons, TI 1458, 12 pages)",
-          "desc": "系統評估 Orion 特種碳黑（Printex 200/300/35、Nerox 505/600、Special Black 4/100 等）在工業塗料本色/原色黑度（mass tone）應用中之黑度表現、流變行為與耐候特性。",
-          "advantages": [
-            "在環氧樹脂、醇酸樹脂、聚胺酯及壓克力工業底漆與面漆中評估黑度（My 220–260）與消色力（Tinting strength）。",
-            "涵蓋建築塗料、電泳漆（EDC）、耐高溫塗料、卷鋼塗料（Coil coating）與重防腐塗料五大工業體系，依膜厚與樹脂特性推薦對應之氣黑、爐黑或燈黑等級。",
-            "在重防腐底漆中，低吸油值、低可溶性鹽類含量的碳黑有助於降低塗膜滲透性，增強耐鹽霧與耐濕熱保護屏障。"
-          ],
-          "applications": [
-            "一般工業金屬塗漆",
-            "重防腐鋼結構塗料",
-            "農機與工程機械塗裝",
-            "家電烤漆",
-            "工業防腐底漆。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-07",
-          "filename": "Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "數位噴墨油墨 (TI 1482)",
-          "title": "Specialty Carbon Blacks for Inkjet Inks",
-          "titleEn": "Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
-          "origin": "Specialty Carbon Blacks for Superior Pigmented Inkjet Inks (Orion Engineered Carbons, Technical",
-          "desc": "針對數位噴墨（Inkjet）印刷要求，探討水性、溶劑型及 UV 固化噴墨墨水用特種碳黑的粒徑分佈、表面改質、分散穩定性與噴嘴相容性。",
-          "advantages": [
-            "噴墨專用碳黑要求超窄原生粒徑分佈（平均粒徑約 15–25 nm），研磨分散後粒徑（D99 < 150 nm）無大顆粒，確保無堵塞壓電式或熱發泡噴嘴。",
-            "水性噴墨推薦使用高氧化處理氣黑 NIPex IQ 系列（如 NIPex 180IQ/170IQ/160IQ），非水性與 UV 噴墨推薦 NIPex 150/90/60/35，提供高 Zeta 電位與長期儲存低沉降黏度穩定性。",
-            "列印於普通紙與相片紙上展現高光學密度（OD > 1.4–1.6）、極佳邊緣銳利度（Edge acuity）與高耐摩擦/耐水抗暈染性能。"
-          ],
-          "applications": [
-            "水性桌上型與商用噴墨墨水",
-            "工業陶瓷與標籤 UV 噴墨墨水",
-            "寬幅廣告溶劑型噴墨墨水",
-            "紡織數位印花墨水。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-08",
-          "filename": "Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "粉體塗料碳黑 (TI 1456)",
-          "title": "Specialty Carbon Blacks for Powder Coatings",
-          "titleEn": "Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
-          "origin": "Specialty Carbon Blacks for Powder Coatings (Orion Engineered Carbons, Technical Information TI 1293, 16",
-          "desc": "評估特種碳黑在聚酯/TGIC、聚酯/Primid（HAA）、環氧及聚酯/環氧混合型粉末塗料中，於雙螺桿擠出熔融混煉下的分散機制、光澤及色相。",
-          "advantages": [
-            "固態粉末混煉無溶劑研磨剪切力，推薦易分散型爐黑（如 Special Black 100、Printex 30/200/35），具備適度結構以促進樹脂熔融捏合解聚。",
-            "比較氣黑與爐黑對粉末塗料熔融流動性（Pellet Flow）與膠化時間的影響，氧化型碳黑之酸性官能基對部分胺催化系統具有輕微延遲膠化作用。",
-            "能在低添加量（0.5–2%）下達到優異黑度、高 60° 光澤度（>90 GU）或均勻消光織紋，且不影響靜電噴塗帶電性與抗衝擊柔韌性。"
-          ],
-          "applications": [
-            "建築鋁型材粉末塗料",
-            "家電粉末塗裝",
-            "汽車輪圈與底盤粉末塗料",
-            "工業通用金屬粉末塗料。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-09",
-          "filename": "Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "包裝印刷油墨 (TI 1452)",
-          "title": "Specialty Carbon Blacks for Printing Inks",
-          "titleEn": "Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
-          "origin": "Specialty Carbon Black for Printing Inks (Orion Engineered Carbons, Industry Information II 0401, 8",
-          "desc": "綜述 Orion 特種碳黑在各類傳統印刷油墨（平版膠印 Offset、凹版 Gravure、柔版 Flexo 及絲網印刷Screen）中的色度學、流變性與印刷適性。",
-          "advantages": [
-            "在膠印油墨中推薦使用中高結構爐黑（如 Printex 35/45），能快速建立油墨結構彈性（Tack）與屈服值，確保高速印刷油墨抗飛墨（Mist resistance）與水墨平衡。",
-            "在凹版與柔版包裝油墨中推薦低結構、易流動之碳黑（如 Special Black 4A、Printex 25），提供低黏度、高墨膜遮蓋力與高光澤度。",
-            "針對包裝印刷對溶劑釋放與乾燥速度之嚴格要求，碳黑適度吸油值可保證墨層快速固化乾燥與優異耐摩擦耐刮性。"
-          ],
-          "applications": [
-            "報刊與商業平版膠印油墨",
-            "塑膠薄膜凹版包裝油墨",
-            "水性柔版瓦楞紙箱油墨",
-            "絲網印刷厚膜油墨。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-10",
-          "filename": "Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "調色塗料碳黑 (TI 1459)",
-          "title": "Specialty Carbon Blacks for Tinting Coatings",
-          "titleEn": "Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
-          "origin": "Specialty Carbon Blacks for Tinting Applications (Orion Engineered Carbons, Technical Information TI",
-          "desc": "探討碳黑在與白色顏料（TiO2）調配灰色及複色塗料時的調色著色力（Tinting Strength）、灰度值（Greyness GY）、底色相（dG）及浮色發花行為（Floating behavior）。",
-          "advantages": [
-            "白稀釋時底色相發生反轉：粗粒徑碳黑（如 Lamp Black 101、Printex G、Special Black 100）呈現藍底色（Blue undertone），而細粒徑高色素碳黑則轉為紅/棕底色。",
-            "浮色評級以指研測試（Rub-out）評估，浮色指數 100% 代表無分離；大粒徑與經氧化表面改質之碳黑能縮小與 TiO2粒子之動態沉降差異，將浮色率維持在接近 100% 之完美穩定狀態。",
-            "比較 Printex 300、30、3 的 OAN 吸油值對調漆黏度的影響：低 OAN 結構之 Printex 300 具備較高著色力（113%）與較低研磨黏度（850 mPa·s）。"
-          ],
-          "applications": [
-            "建築調色色漿",
-            "汽車中塗漆（Primer Surfacer）",
-            "工業灰色調色漆",
-            "塑膠調色母粒。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-11",
-          "filename": "Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "食品包裝油墨 (TI 1453)",
-          "title": "Specialty Carbon Blacks in Food Packaging Printing Inks",
-          "titleEn": "Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
-          "origin": "Carbon Black Pigment for Food Packaging Printing Inks (Orion Engineered Carbons, Technical Information TI",
-          "desc": "說明特種碳黑在食品包裝印刷油墨中的法規合規性要求（歐盟 EU 10/2011、瑞士條例與法國AVIS），聚焦甲苯抽出物與苯駢芘（BaP）限量標準及油墨推薦型號。",
-          "advantages": [
-            "符合歐盟 EU 10/2011（FCM 411，甲苯抽出物 < 0.1%，苯駢芘 BaP < 0.25 ppm）、瑞士條例 SR 817.023.21 及法國 AVIS",
-            "1995（BaP ≤ 30 µg/kg）之嚴苛規範。",
-            "包裝油墨專用等級推薦：單張紙/膠印推薦 PRINTEX 45/35/Nature；溶劑型推薦 PRINTEX 35、SPECIAL BLACK 350/535；水性紙箱推薦PRINTEX 3/30/Nature；UV 系統推薦 SPECIAL BLACK 350。",
-            "具備高著色強度與優異流動分散性，確保包裝印刷層在超薄塗佈下仍具高遮蓋率且不會向食品內側發生化學品遷移。"
-          ],
-          "applications": [
-            "食品包裝紙箱與紙袋水性油墨",
-            "糖果與休閒食品軟包裝複合油墨",
-            "飲料標籤 UV 印刷油墨。"
-          ]
-        },
-        {
-          "docId": "CAR-APPL-12",
-          "filename": "Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "低 PAHs 環保碳黑 (TI 1483)",
-          "title": "Specialty Carbon Blacks with Low PAHs",
-          "titleEn": "Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
-          "origin": "Carbon Blacks with Low Amount of Polycyclic Aromatic Hydrocarbons (PAHs) (Orion Engineered Carbons,",
-          "desc": "深入分析特種碳黑中多環芳香烴（Polycyclic Aromatic Hydrocarbons, PAHs）之生成機理、檢測標準（AfPS GS 2019:01 PAK）與極低 PAH 系列產品特性。",
-          "advantages": [
-            "德國 GS Mark 認證將材料分為第 1 類（可放入口中或接觸兒童玩具，總 PAH < 1 mg/kg）至第 3 類；Orion 開發之專用爐黑具備工業領先之極低PAH 含量。",
-            "產品涵蓋 Low PAH 特殊等級（如 Printex nature、Arosperse 7 系列），原生粒徑 17–25 nm，嚴格控制 15 種關鍵 PAH物質含量均低於檢測限度。",
-            "保持優異物理性能：黑度高、著色力強、流變黏度低且高溫熱穩定性優異，完全無需犧牲著色效果即可達到嚴苛環保標準。"
-          ],
-          "applications": [
-            "兒童玩具塑膠與塗料",
-            "消費電子手持外殼",
-            "食品接觸塑膠製品",
-            "橡膠握把",
-            "環保運動器材。"
-          ]
-        }
-      ],
-      "single": [
-        {
-          "docId": "CAR-SING-01",
-          "filename": "TI Orion Colour Black FW 310 in Coating CN.pdf",
-          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating CN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "CN (簡體中文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "FW 310 超高黑度碳黑在水性及油性塗料中應用(中文版)",
-          "title": "Colour Black FW 310 在塗料中的應用技術資料（中文版）",
-          "titleEn": "TI Orion Colour Black FW 310 in Coating CN.pdf",
-          "origin": "Colour Black FW 310 水性和溶劑型塗料用超高黑度特種碳黑 (中文版, Orion Technical Information TI 1485, 8",
-          "desc": "Colour Black FW 310 在汽車面漆、高檔工業塗料及消費性電子產品中實現超深黑度（Ultra-High Jetness）與深藍相的特性。",
-          "advantages": [
-            "平均原生粒徑約 11 nm 且粒徑呈單峰分佈，賦予塗層無與倫比的超高黑度值（My > 310）與強烈深藍相（dM）。",
-            "表面富含官能基，展現絕佳的潤濕性與樹脂相容性，且能同時適用於水性體系與油性體系。",
-            "展現優異抗絮凝與耐光性，滿足頂級外觀面漆最嚴苛的光澤與鏡面黑度要求。"
-          ],
-          "applications": [
-            "汽車面漆",
-            "汽車修補漆",
-            "高端消費性電子產品",
-            "鋼琴裝飾塗料。"
-          ],
-          "productGroup": "Colour Black 超高色素氣黑系列"
-        },
-        {
-          "docId": "CAR-SING-02",
-          "filename": "TI Orion Colour Black FW 310 in Coating EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "FW 310 超高黑度碳黑在水性及油性塗料中應用(英文版)",
-          "title": "Colour Black FW 310 in Coatings Technical Information (English)",
-          "titleEn": "TI Orion Colour Black FW 310 in Coating EN.pdf",
-          "origin": "COLOUR BLACK FW 310 Specialty Carbon Black for Ultra-High Jetness in Water-borne and Solvent-borne",
-          "desc": "詳細測試 Colour Black FW 310 搭配商業潤濕分散劑（Efka PX 4701、PX 4320、Edaplan 935、Tego Dispers 673、Solsperse 37500、Borchi Gen 0451）於水性及溶劑型系統之研磨配方與色度學數據。",
-          "advantages": [
-            "測試證實分散劑之選擇對 FW 310 之黑度 My 與藍相 dM 具關鍵影響，配合優選分散劑（如 Efka PX 4701 或 Solsperse 37500）可完全釋放超過 320 的極限黑度。",
-            "於溶劑型研磨色漿配方中（以 Laropal A81 為研磨樹脂，10% 碳黑添加量），黏度維持在穩定流動區間，無假稠與反粗現象。",
-            "在水性鋁粉金屬漆對比測試中，多角度（15°/25°/45°/75°/110°）分光光度分析顯示 FW 310 提供較 FW 171 與 FW 255更溫暖、更獨特的金屬質感光澤擴展色域。"
-          ],
-          "applications": [
-            "奢華汽車面漆",
-            "高端工業鋼琴黑塗料",
-            "高光金屬閃光漆",
-            "水性與溶劑型高色素裝飾塗層。"
-          ],
-          "productGroup": "Colour Black 超高色素氣黑系列"
-        }
-      ],
-      "formulation": []
-    }
-  },
-  "maleic": {
-    "slug": "maleic",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
-    }
-  },
-  "px": {
-    "slug": "px",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
-    }
-  },
-  "silane": {
-    "slug": "silane",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
+      ]
     }
   },
   "wax": {
     "slug": "wax",
     "hasData": true,
     "tabs": {
-      "principles": [
-        {
-          "docId": "WAX-PRIN-01",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "作用原理",
-          "title": "微粉蠟技術資料：作用原理",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 作用原理",
-          "desc": "闡明微粉蠟於塗料與油墨成膜過程中之兩大核心物理機制：「漂浮理論」（成膜時向表面遷移聚集）與「球軸效應」（突顯於塗膜外提供滾珠摩擦防護）。",
-          "advantages": [
-            "漂浮理論：蠟粉分散在塗料中，在塗料施工後的塗膜乾燥或固化交聯成膜時，蠟會向塗膜表面漂移，遷移到塗膜表面，產生應有的效果。",
-            "球軸效應：此效應在於蠟本身的粒徑大小與塗層膜厚相近，甚至更大，因而顯露在外，使得蠟粉的耐刮、耐擦傷性能得以展現。",
-            "蠟可藉由塗層系統中不同化學品種、添加量或粒徑大小調控，精準影響並優化表面性能。"
-          ],
-          "applications": [
-            "塗料",
-            "印刷油墨。"
-          ],
-          "mechImg": "techdatadb/5. MPI/1.原理/作用原理.png"
-        },
-        {
-          "docId": "WAX-PRIN-02",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "微粉蠟品種及功能",
-          "title": "微粉蠟技術資料：微粉蠟品種及功能",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 一、微粉蠟品種及功能",
-          "desc": "整理四大常見微粉蠟化學品種類（PE蠟、PP蠟、PTFE蠟）之改質功能特徵與常規添加量標準。",
-          "advantages": [
-            "PE 蠟（聚乙烯蠟）特點為柔和、手感好、滑爽且具備優異經濟性。",
-            "PP 蠟（聚丙烯蠟）特點為具備消光效果、硬度高且耐刮性優良。",
-            "PTFE 蠟則提供滑爽、耐刮、耐磨擦、耐高溫與手感改善效果。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/5. MPI/1.原理/指標.png"
-        },
-        {
-          "docId": "WAX-PRIN-03",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "粒徑及粒徑分布",
-          "title": "微粉蠟技術資料：粒徑及粒徑分布",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 二、粒徑及粒徑分布",
-          "desc": "探討微粉蠟粒徑大小與粒徑分佈寬窄對漆膜光澤（全反射/漫反射消光作用）及表面觸感（細膩滑爽、柔感、特殊織紋）之影響規律。",
-          "advantages": [
-            "粒徑對光澤之影響：一般粒徑小於 1 µm，不影響光澤；當粒徑大於 1 µm 則對光澤會產生影響，即具備一定的消光效果。",
-            "粒徑對手感之影響：一般蠟粒徑大於 5 µm，會產生不同的手感，隨著粒徑增大則會產生由細膩滑爽到特殊織紋效果，柔感亦需要較大粒徑。",
-            "粒徑分佈之影響：粒徑分佈較寬的蠟粉消光性較強，與消光劑併用具協同效應，可降低消光粉使用量並呈現不同的表面手感；粒徑分佈窄則可產生較均勻手感。"
-          ],
-          "applications": []
-        },
-        {
-          "docId": "WAX-PRIN-04",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "分散性及應用方便性",
-          "title": "微粉蠟技術資料：分散性及應用方便性",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 三、分散性及應用方便性",
-          "desc": "說明微粉化蠟與蠟漿兩大商品形態之應用特徵，並規範塗料生產時微粉化蠟之低速潤濕與高速分散工藝要求。",
-          "advantages": [
-            "工業常用微粉蠟形態主要有兩種：一種是微粉化蠟，另一種是蠟漿。",
-            "塗料生產過程中，微粉蠟可按配方比例緩慢加入塗料體系中進行投料。",
-            "操作流程要求先以低速分散進行潤濕浸潤，隨後將攪拌速度提升至每分鐘 1200 轉進行高速分散，持續攪拌直至完全混合均勻。"
-          ],
-          "applications": []
-        },
-        {
-          "docId": "WAX-PRIN-05",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "熔點對其表面性能的影響",
-          "title": "微粉蠟技術資料：熔點對其表面性能的影響",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 四、熔點對其表面性能的影響",
-          "desc": "分析微粉蠟熔點高低（100–140°C 與 >140°C）對塗膜表面軟硬度、滑爽手感、抗刮傷、抗金屬劃痕及防滑耐磨機械性能之影響。",
-          "advantages": [
-            "當熔點介於 100～140°C 時，軟硬兼具、具備滑爽手感且可提高表面機械性能（如抗刮傷、抗金屬劃痕等）。",
-            "當熔點大於 140°C 時，蠟的防滑性較好，可抗滑、耐磨且抗刮傷。",
-            "熔點高低直接調控塗膜表面軟硬度、滑爽與防滑平衡，以及耐刮磨等表面機械改質效果。"
-          ],
-          "applications": []
-        },
-        {
-          "docId": "WAX-PRIN-06",
-          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
-          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "極性對其表面性能的影響",
-          "title": "微粉蠟技術資料：極性對其表面性能的影響",
-          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
-          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 五、極性對其表面性能的影響",
-          "desc": "剖析低極性、中極性與高極性微粉蠟（石蠟、棕櫚蠟、低密度與高密度聚乙烯蠟）在疏水性、抗結塊性、硬度與滑爽手感之差異表現。",
-          "advantages": [
-            "低極性微粉蠟疏水性佳、抗黏結性佳，如石蠟。",
-            "高極性的蠟相對滑爽且硬度高，如巴西棕櫚蠟。",
-            "中極性的蠟則兼具兩者性能，如低密度的聚乙烯蠟。"
-          ],
-          "applications": []
-        }
-      ],
-      "catalog": [
-        {
-          "docId": "WAX-CATA-01",
-          "filename": "Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "PTFE 無氟替代指南",
-          "title": "Micro Powders Industrial PTFE Alternatives Guide",
-          "titleEn": "Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
-          "origin": "Industrial PTFE Alternatives Guide (Micro Powders, Inc. 2026)",
-          "desc": "彙編 Micro Powders 針對 PFAS 禁用與環保法規所研發之全系列無氟（PFAS-Free / PTFE-Free）微粉蠟添加劑，全面替代傳統含氟聚合物。",
-          "advantages": [
-            "涵蓋改質聚乙烯、天然生質蠟、微粉高分子複合蠟及特殊聚烯烴產品（如 Polyglide 系列、MicroTex 950、Superslip系列、MPP-611AL）。",
-            "在塗層中提供等同甚至超越傳統 PTFE 蠟之滑爽性（動摩擦係數 COF 顯著降至 0.16–0.21）、鉛筆硬度（達 F/HB）與優異耐磨耗性。",
-            "具備全球食品接觸合規性與多國認證，部分耐高溫等級（如 NatureMatte C44、Spherex）耐熱溫度更高達 230–260°C 以上。"
-          ],
-          "applications": [
-            "卷鋼塗料（Coil Coatings）",
-            "罐頭與容器塗料",
-            "粉末塗料",
-            "工業木器漆",
-            "包裝印刷油墨。"
-          ]
-        },
-        {
-          "docId": "WAX-CATA-02",
-          "filename": "Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "2026",
-          "brand": "Micro Powders",
-          "shortLabel": "微粉蠟產品目錄總覽",
-          "title": "Micro Powders Specialty Wax Additives and Fine Powders Product Catalog",
-          "titleEn": "Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
-          "origin": "Specialty Wax Additives and Fine Powders Product Catalog (Micro Powders, Inc. 2026, 12 pages)",
-          "desc": "完整收錄 Micro Powders全產品線物理規格參數表，包含聚乙烯蠟（MPP）、費托合成蠟（MP）、聚丙烯蠟（PropylMatte）、天然生質蠟、微粉聚胺酯（MicroTouch）及水性蠟分散體（Microspersion）等微粉與分散體系列。",
-          "advantages": [
-            "提供微粉蠟之化學組成、熔點（54°C 至 >260°C）、密度（0.89–2.13 g/cm³）、平均粒徑（d50 由 3 µm 至 425 µm，粗織紋粉最大達841 µm）等完整物性參數。",
-            "產品依應用功能劃分：表面耐久改質（滑爽、耐磨耗、抗刮傷與抗結塊）、消光抗拋光、撥水性、織紋效果與軟觸感手感。",
-            "規範微粉蠟應用最佳實踐工藝：強調表面張力潤濕原則，建議預先製備高濃度濃縮分散漿（Concentrated dispersion）以避免乾粉直接投料結團。"
-          ],
-          "applications": [
-            "油漆與塗料（建築/工業/木器/車用）",
-            "印刷油墨（能量固化/膠印/凹版）",
-            "皮革與塑膠塗層",
-            "無機與有機粉末塗料。"
-          ]
-        }
-      ],
       "applications": [
         {
           "docId": "WAX-APPL-01",
@@ -1826,403 +1885,57 @@ const TECH_DATABASE = {
           ]
         }
       ],
-      "single": [
+      "catalog": [
         {
-          "docId": "WAX-SING-01",
-          "filename": "TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI Polyglide 1226 XF/TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
-          "docType": "I 單一產品技術資料",
+          "docId": "WAX-CATA-01",
+          "filename": "Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
+          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
+          "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
-          "version": "202407",
+          "version": "2026",
           "brand": "Micro Powders",
-          "shortLabel": "PolyGlide 1226XF",
-          "title": "PolyGlide 1226XF Product Performance Study",
-          "titleEn": "TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
-          "origin": "Product Performance Study - PolyGlide 1226XF (Micro Powders, Inc. 2024)",
-          "desc": "評估高分子無氟改質微粉蠟 PolyGlide 1226XF 在水性烤漆與卷鋼塗料中作為 PTFE 替代品之動摩擦係數（COF）與耐磨表現。",
+          "shortLabel": "PTFE 無氟替代指南",
+          "title": "Micro Powders Industrial PTFE Alternatives Guide",
+          "titleEn": "Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
+          "origin": "Industrial PTFE Alternatives Guide (Micro Powders, Inc. 2026)",
+          "desc": "彙編 Micro Powders 針對 PFAS 禁用與環保法規所研發之全系列無氟（PFAS-Free / PTFE-Free）微粉蠟添加劑，全面替代傳統含氟聚合物。",
           "advantages": [
-            "HDPE/雙陶瓷奈米複合微粉蠟，熔點 109–115°C，密度 0.99 g/cm³，平均粒徑 3.5–5.5 µm，最大粒徑 15.56 µm，為無氟替代Polyfluo 150/900 之首選。",
-            "於硬質水性聚胺酯塗料中添加 2% 時，動摩擦係數（COF）由無蠟原漆之 1.663 驟降至 0.297，具備媲美 PTFE 複合蠟 Polyfluo 150（0.243）之優異滑爽潤滑性。",
-            "ASTM D4060 Taber 耐磨測試（添加 1%，2500 轉）重量損失僅 27.0 mg（原漆 42.3 mg），耐磨耗性分別比純聚乙烯蠟 MPP-611XF提升 21%、比 PTFE 複合蠟 Polyfluo 150 提升 22%。"
+            "涵蓋改質聚乙烯、天然生質蠟、微粉高分子複合蠟及特殊聚烯烴產品（如 Polyglide 系列、MicroTex 950、Superslip系列、MPP-611AL）。",
+            "在塗層中提供等同甚至超越傳統 PTFE 蠟之滑爽性（動摩擦係數 COF 顯著降至 0.16–0.21）、鉛筆硬度（達 F/HB）與優異耐磨耗性。",
+            "具備全球食品接觸合規性與多國認證，部分耐高溫等級（如 NatureMatte C44、Spherex）耐熱溫度更高達 230–260°C 以上。"
           ],
           "applications": [
-            "水性卷鋼塗料",
-            "罐頭金屬塗層",
-            "工業五金烘烤漆",
-            "包裝印刷罩光清漆。"
-          ],
-          "productGroup": "PolyGlide 超滑無氟系列"
+            "卷鋼塗料（Coil Coatings）",
+            "罐頭與容器塗料",
+            "粉末塗料",
+            "工業木器漆",
+            "包裝印刷油墨。"
+          ]
         },
         {
-          "docId": "WAX-SING-02",
-          "filename": "TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI PropylMatte 31 HD/TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
-          "docType": "I 單一產品技術資料",
+          "docId": "WAX-CATA-02",
+          "filename": "Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
+          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
+          "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
-          "version": "原廠發行版",
+          "version": "2026",
           "brand": "Micro Powders",
-          "shortLabel": "PropylMatte 31 HD",
-          "title": "PropylMatte 31 HD and AquaMatte Matting Efficiency Study",
-          "titleEn": "TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
-          "origin": "Product Performance Study - PropylMatte 31 HD & AquaMatte 26HD (Micro Powders, Inc.)",
-          "desc": "比較高密度改質聚丙烯微粉 PropylMatte 31 HD 與高密度微粉化氧化聚乙烯蠟 AquaMatte 26HD在水性體系中之消光效率、防分層浮移特性與動摩擦係數（COF）。",
+          "shortLabel": "微粉蠟產品目錄總覽",
+          "title": "Micro Powders Specialty Wax Additives and Fine Powders Product Catalog",
+          "titleEn": "Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
+          "origin": "Specialty Wax Additives and Fine Powders Product Catalog (Micro Powders, Inc. 2026, 12 pages)",
+          "desc": "完整收錄 Micro Powders全產品線物理規格參數表，包含聚乙烯蠟（MPP）、費托合成蠟（MP）、聚丙烯蠟（PropylMatte）、天然生質蠟、微粉聚胺酯（MicroTouch）及水性蠟分散體（Microspersion）等微粉與分散體系列。",
           "advantages": [
-            "PropylMatte 31HD（熔點 160–170°C）與 AquaMatte 26HD 密度均經改質提升至 1.07 g/cm³（大於水），能徹底消除微粉蠟在水性與UV/EB 系統中之浮移分層問題。",
-            "添加 2% 聚合物蠟可達緞面半光效果（60° 光澤 45–50 GU），添加 5% 可達到均勻消光效果（60° 光澤 20–25 GU），其中PropylMatte 31HD 在 20°/60°/85° 所有角度下均展現最高消光效率。",
-            "動摩擦係數對比：AquaMatte 26HD 展現極低動態 COF（0.031，極高滑爽度），而 PropylMatte 31HD 則具備較高動態COF（0.242），提供聚丙烯特有的防滑手感。"
+            "提供微粉蠟之化學組成、熔點（54°C 至 >260°C）、密度（0.89–2.13 g/cm³）、平均粒徑（d50 由 3 µm 至 425 µm，粗織紋粉最大達841 µm）等完整物性參數。",
+            "產品依應用功能劃分：表面耐久改質（滑爽、耐磨耗、抗刮傷與抗結塊）、消光抗拋光、撥水性、織紋效果與軟觸感手感。",
+            "規範微粉蠟應用最佳實踐工藝：強調表面張力潤濕原則，建議預先製備高濃度濃縮分散漿（Concentrated dispersion）以避免乾粉直接投料結團。"
           ],
           "applications": [
-            "水性木器家具面漆",
-            "室內裝飾清漆",
-            "水性塑膠漆",
-            "透明金屬防護塗層。"
-          ],
-          "productGroup": "PropylMatte / AquaMatte 啞光系列"
-        },
-        {
-          "docId": "WAX-SING-03",
-          "filename": "TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MicroKlear 418 AL/TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Micro Powders",
-          "shortLabel": "MicroKlear 418AL",
-          "title": "MicroKlear 418AL Product Performance Study",
-          "titleEn": "TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
-          "origin": "Product Performance Study - MicroKlear 418AL (Micro Powders, Inc.)",
-          "desc": "測試天然巴西棕櫚蠟（Carnauba wax）與氧化鋁（Alumina）奈米複合物 MicroKlear 418AL 在高透光清漆與罐頭塗料中的抗刮耐磨特性。",
-          "advantages": [
-            "天然巴西棕櫚蠟基質複合 300 nm 氧化鋁奈米微粒（莫氏硬度 9），熔點 81–86°C，密度 1.04 g/cm³，平均粒徑 6.0–8.0µm（最大粒徑 22.0 µm）。",
-            "ASTM D3363 鉛筆刮痕測試中，添加 1% MKL-418AL 使軟質聚胺酯塗層硬度由 8B 躍升至 HB（比無蠟原漆大幅跨越提升 8個硬度等級，比純巴西棕櫚蠟提升 4 級）。",
-            "巴西棕櫚蠟提供優異表面光澤保留度與滑爽手感，符合 FDA 食品接觸規範，且完全不損害深色漆面之高透明度。"
-          ],
-          "applications": [
-            "罐頭金屬外裝塗料",
-            "汽車修補清漆",
-            "高級木器光澤漆",
-            "熱封食品包裝塗層。"
-          ],
-          "productGroup": "MicroKlear 棕櫚蠟複合系列"
-        },
-        {
-          "docId": "WAX-SING-04",
-          "filename": "TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Micromatte 1415 EZ/TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "2024",
-          "brand": "Micro Powders",
-          "shortLabel": "MicroMatte 1415-EZ",
-          "title": "MicroMatte 1415-EZ Product Performance Study",
-          "titleEn": "TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
-          "origin": "Product Performance Study - MicroMatte 1415-EZ (Micro Powders, Inc. 2024, 7 pages)",
-          "desc": "深度評估易分散型改質微粉蠟 MicroMatte 1415-EZ 在消光效率、摩擦係數、Taber 耐磨、抗拋光光澤上升（Burnish resistance）及耐污防沾（Soil release）之綜合性能。",
-          "advantages": [
-            "改質合成蠟易分散微粉，熔點 136–140°C，密度 1.06 g/cm³，平均粒徑 10.0–15.0 µm（最大粒徑 44.0 µm），具備優越的潤濕與易分散特性（EZ disperse）。",
-            "具備卓越抗拋光性能：ASTM D6736 經 400 次擦洗後，85° 光澤變化量僅 3.29 GU（高居所有 MPI 產品之冠）；動摩擦係數低至",
-            "167（媲美純 PTFE Fluo 300 之 0.164）。",
-            "展現優異抗髒污防沾性能（Soil release），耐污測試色差 ΔE 僅 2.8（顯著優於對照組的 22.1），Taber 磨耗減重僅 22.9 mg（2500 轉）。"
-          ],
-          "applications": [
-            "高級建築室內乳膠漆",
-            "水性工業金屬漆",
-            "木器家具面漆",
-            "耐磨消光地坪塗料。"
-          ],
-          "productGroup": "MicroMatte 易分散消光系列"
-        },
-        {
-          "docId": "WAX-SING-05",
-          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP 22 VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202208",
-          "brand": "Micro Powders",
-          "shortLabel": "MP-22 VF 油墨耐磨",
-          "title": "Comparison of Printing Ink Rub Resistance Using Synthetic and Polyethylene Waxes (MP-22 VF Focus)",
-          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
-          "desc": "評估在水性黑色壓克力印刷油墨中添加 1% 不同分子量聚乙烯蠟（MPP-620F、MPP-635F、MPP-230VF）與費托合成蠟（MP-22）的Sutherland 耐摩擦磨耗測試對比。",
-          "advantages": [
-            "測試添加劑平均粒徑均控制在 7–10 µm（最大粒徑 ≤ 31 µm），墨膜塗佈於 Leneta 卡紙上經 Sutherland 摩擦儀進行 50 次與200 次（4 磅重錘）摩擦試驗。",
-            "50 次與 200 次摩擦評級結果（1 最佳，5 最差）：MPP-620F 綜合表現最優（評級 1，墨轉移最少），MPP-635F 次之（評級2），MPP-230VF 居第三（評級 3），MP-22 居第四（評級 4），未添加蠟的空白對照組最差（評級 5）。",
-            "中等分子量高硬度聚乙烯蠟（MPP-620F）提供最佳耐擦傷保護；費托合成蠟（MP-22）則主要提供滑爽性與抗黏連，對耐強摩擦之抗性略遜於高分子量聚乙烯。"
-          ],
-          "applications": [
-            "水性印刷油墨",
-            "凹版與柔版包裝印刷墨",
-            "耐摩擦罩光油（OPV）",
-            "紙盒印刷面漆。"
-          ],
-          "productGroup": "MP-22 合成費托微粉系列"
-        },
-        {
-          "docId": "WAX-SING-06",
-          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP-22XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202208",
-          "brand": "Micro Powders",
-          "shortLabel": "MP-22XF 薄膜耐磨",
-          "title": "MP-22XF and Polyethylene Waxes Rub Resistance Study",
-          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
-          "desc": "研究費托合成蠟超細規格 MP-22XF 與聚乙烯蠟在水性油墨薄膜中對耐磨耗、墨層轉移阻抗及表面滑性的效能對比。",
-          "advantages": [
-            "MP-22 微粉蠟基於合成費托蠟，熔點 102°C，密度 0.93 g/cm³，與各聚乙烯蠟受測樣品維持相近之平均粒徑分佈（7–10 µm）。",
-            "雖然在高承載 Sutherland 耐磨測試中高分子量聚乙烯（MPP-620/635 系列）耐擦阻力更高，但 MP-22具備優越的薄膜滑爽手感、高光澤保留度與極低刮板細度。",
-            "易於在低剪切條件下迅速混入油墨體系中，有效防止印張堆疊時的背面擦髒與黏頁（Anti-blocking）。"
-          ],
-          "applications": [
-            "高速平版膠印油墨",
-            "包裝柔版水性油墨",
-            "凹版塑膠印刷油墨",
-            "金屬印刷塗料。"
-          ],
-          "productGroup": "MP-22 合成費托微粉系列"
-        },
-        {
-          "docId": "WAX-SING-07",
-          "filename": "TI MPI MPP-611AL Performance Study EN 202407.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-611AL/TI MPI MPP-611AL Performance Study EN 202407.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202407",
-          "brand": "Micro Powders",
-          "shortLabel": "MPP-611AL 氧化鋁耐磨",
-          "title": "MPP-611AL Product Performance Study",
-          "titleEn": "TI MPI MPP-611AL Performance Study EN 202407.pdf",
-          "origin": "Product Performance Study - MPP-611AL (Micro Powders, Inc. 2024)",
-          "desc": "評估高分子量聚乙烯蠟與奈米氧化鋁複合微粉 MPP-611AL 在工業塗料、罐頭塗層及無氟配方中的耐磨耗與抗劃痕硬化表現。",
-          "advantages": [
-            "HDPE 基質複合 300 nm 氧化鋁奈米微粒（莫氏硬度 9），熔點 110–116°C，密度 0.99 g/cm³，平均粒徑 3.5–5.5 µm（最大粒徑",
-            "56 µm）。",
-            "ASTM D3363 鉛筆刮痕測試（Taber 線性耐磨儀）中，添加 1% MPP-611AL 使軟質聚胺酯塗膜硬度由 8B 躍升至 B（大幅提升 7個等級，比未加氧化鋁之純 PE 蠟 MPP-611XF 提升 4 級）。",
-            "以安全、易分散之非奈米微粉顆粒形態賦予塗層頂級抗刮擦效能，並具備優化密度以確保最大表面效率並消除奈米氧化鋁沉降問題。"
-          ],
-          "applications": [
-            "工業金屬烘烤漆",
-            "卷鋼塗料",
-            "罐頭外壁保護漆",
-            "木器耐磨地板面漆",
-            "重防腐工業設備塗料。"
-          ],
-          "productGroup": "MPP 聚乙烯氧化鋁複合系列"
-        },
-        {
-          "docId": "WAX-SING-08",
-          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620F/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202208",
-          "brand": "Micro Powders",
-          "shortLabel": "MPP-620F 油墨耐磨",
-          "title": "MPP-620F Printing Ink Rub Resistance Study",
-          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
-          "desc": "聚焦 MPP-620F 中等分子量特製聚乙烯微粉蠟在印刷油墨中展現全場最優耐擦抗性的性能測試與機理解析。",
-          "advantages": [
-            "MPP-620F 熔點約 114–118°C，密度 0.94 g/cc，平均粒徑 7.0–9.0 µm，最大粒徑 31.0 µm。",
-            "在水性黑色壓克力印刷油墨的 Sutherland 耐磨測試中，於 50 次與 200 次磨耗下墨轉移量均評定為全組最佳之第 1 名。",
-            "特製聚乙烯結晶度與分子量分佈賦予墨膜表面極高的韌性與耐剪切性，杜絕包裝紙盒在運輸振動過程中的掉色與刮損。"
-          ],
-          "applications": [
-            "水性包裝瓦楞紙油墨",
-            "溶劑型塑膠凹印油墨",
-            "書刊平版膠印油墨",
-            "各類印刷罩光油。"
-          ],
-          "productGroup": "MPP 高耐磨聚乙烯系列"
-        },
-        {
-          "docId": "WAX-SING-09",
-          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202208",
-          "brand": "Micro Powders",
-          "shortLabel": "MPP-620XF 超細耐磨",
-          "title": "MPP-620XF Printing Ink Rub Resistance and Thin-Film Performance Study",
-          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
-          "desc": "探討 MPP-620 的超細規格 MPP-620XF 在超薄印刷墨層與精密印刷中的耐磨擦、高透明度與表面滑爽表現。",
-          "advantages": [
-            "MPP-620 體系微粉蠟熔點 116°C（120–124°C），密度 0.96 g/cm³，以獨特聚乙烯結晶度與分子量分佈專注於極限耐磨擦改質。",
-            "專為薄膜印刷（乾膜厚度 < 5 µm）設計，微粒完全包埋於墨層中且迅速浮於表面，消除大顆粒微粉引發的印刷光澤失真或版輥刮傷。",
-            "證實 MPP-620 體系在水性墨中添加 1% 即達到 Sutherland 耐磨測試第 1 名（評級 1，墨轉移最少），提供頂級之耐磨耗、抗黏連與耐刮痕保護。"
-          ],
-          "applications": [
-            "精密軟包裝印刷油墨",
-            "金屬罐薄層印刷油墨",
-            "高光澤印刷罩光清漆（OPV）",
-            "UV 光固化印刷墨。"
-          ],
-          "productGroup": "MPP 高耐磨聚乙烯系列"
-        },
-        {
-          "docId": "WAX-SING-10",
-          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-635VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202208",
-          "brand": "Micro Powders",
-          "shortLabel": "MPP-635VF 高分子量耐磨",
-          "title": "MPP-635VF Higher Molecular Weight Polyethylene Wax Rub Resistance Study",
-          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
-          "desc": "評估高分子量高硬度聚乙烯微粉蠟 MPP-635VF 在印刷油墨中抵抗重度磨損與高剪切刮擦的性能測試。",
-          "advantages": [
-            "採用更高分子量聚乙烯（Higher Molecular Weight HDPE），熔點 123–125°C，密度 0.97 g/cm³，具備極高結晶硬度與熱穩定性。",
-            "在 Sutherland 耐磨擦試驗中排名第 2（優於低分子量 PE 蠟及合成蠟），耐高壓摩擦性能卓越。",
-            "具備更高的熔點與熱穩定性，適用於需要高溫烘乾或高摩擦熱環境之印刷製程，且抗結塊性極強。"
-          ],
-          "applications": [
-            "溶劑型與水性包裝油墨",
-            "高耐磨工業塗層",
-            "紙箱柔版油墨",
-            "金屬裝飾烘烤印刷。"
-          ],
-          "productGroup": "MPP 高耐磨聚乙烯系列"
-        },
-        {
-          "docId": "WAX-SING-11",
-          "filename": "TI MPI PolyTuf 1229 Performance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PolyTuf 1229/TI MPI PolyTuf 1229 Performance Study EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Micro Powders",
-          "shortLabel": "PolyTuf 1229 耐磨衝擊",
-          "title": "PolyTuf 1229 Product Performance Study",
-          "titleEn": "TI MPI PolyTuf 1229 Performance Study EN.pdf",
-          "origin": "Product Performance Study - PolyTuf 1229 (Micro Powders, Inc.)",
-          "desc": "測試高分子量抗衝擊微粉聚合物 PolyTuf 1229 在耐磨地坪塗料與重防腐塗層中提升 Taber 耐磨損與抗劃痕衝擊之表現。",
-          "advantages": [
-            "LDPE 基質複合雙陶瓷奈米微粒，熔點 110–113°C，密度 0.97 g/cm³，平均粒徑 9.0–12.0 µm（最大粒徑 31.11 µm），為無氟替代Polyfluo 190/900 之旗艦產品。",
-            "ASTM D4060 Taber 耐磨耗測試（添加 1%，2500 轉）重量損失僅 22.30 mg（原漆 42.30 mg），耐磨耗性高居 MPI 所有細微粉產品之冠，比含PTFE 陶瓷複合蠟 Polyfluo 900 再改善 10.8%。",
-            "ASTM D3363 鉛筆刮痕測試中，塗膜硬度由 6B 躍升至 B 級，展現媲美 Polyfluo 190 之優異耐刮傷保護能力。"
-          ],
-          "applications": [
-            "工業重載環氧地坪",
-            "聚胺酯防滑地坪塗層",
-            "耐磨工業設備漆",
-            "船舶甲板塗料。"
-          ],
-          "productGroup": "PolyTuf 抗衝擊高韌性系列"
-        },
-        {
-          "docId": "WAX-SING-12",
-          "filename": "TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PropylMatte 31/TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Micro Powders",
-          "shortLabel": "AquaMatte 水性消光",
-          "title": "AquaMatte and PropylMatte Matting Efficiency Study",
-          "titleEn": "TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
-          "origin": "Product Performance Study - AquaMatte & PropylMatte Matting Efficiency (Micro Powders, Inc.)",
-          "desc": "深入研究聚丙烯微粉 PropylMatte 31HD 與微粉化氧化聚乙烯蠟 AquaMatte 系列在水性塗料中的消光曲線、防分層特性與動摩擦係數（COF）。",
-          "advantages": [
-            "PropylMatte 31HD（熔點 160–170°C）與 AquaMatte 26HD 密度均經重質化改質提升至 1.07 g/cm³（大於水），徹底消除微粉蠟在水性與UV/EB 系統中之浮移分層。",
-            "添加 2% 聚合物蠟可達緞面半光（60° 光澤 45–50 GU），添加 5% 達消光效果（60° 光澤 20–25 GU），其中 PropylMatte 31HD 在20°/60°/85° 全角度消光效率均居首位。",
-            "動態摩擦係數（COF）對比：AquaMatte 26HD 展現極低動態 COF（0.031，極高滑爽度），而 PropylMatte 31HD 具備較高動態COF（0.242），提供聚丙烯特有之防滑特性。"
-          ],
-          "applications": [
-            "木器家具塗料",
-            "皮革頂層塗飾",
-            "塑膠消光漆",
-            "自平地坪塗層。"
-          ],
-          "productGroup": "PropylMatte / AquaMatte 啞光系列"
-        },
-        {
-          "docId": "WAX-SING-13",
-          "filename": "TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Superslip 6515 AL/TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202412",
-          "brand": "Micro Powders",
-          "shortLabel": "Superslip 6515AL 超滑爽",
-          "title": "Superslip 6515AL and Superslip 6515AL-EZ Product Performance Study",
-          "titleEn": "TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
-          "origin": "Product Performance Study - Superslip 6515AL & Superslip 6515AL-EZ (Micro Powders, Inc. 2024)",
-          "desc": "評估無氟高滑爽耐磨複合微粉蠟 Superslip 6515AL 與易分散型 6515AL-EZ 在水性工業烤漆與罐頭塗料中替代含 PTFE添加劑的優異表現。",
-          "advantages": [
-            "HDPE / 醯胺蠟 / 奈米氧化鋁複合微粉，熔點 139–145°C，密度 0.99 g/cm³，平均粒徑 3.50–5.50 µm（最大粒徑 15.56 µm）；EZ版本經表面改質，在水性體系中極易潤濕分散。",
-            "ASTM D1894 動摩擦係數（COF）在硬質聚胺酯添加 2% 下達到 0.280（原漆 1.663），滑爽潤滑性完全媲美 PTFE 複合蠟Polyfluo 150（0.243）。",
-            "耐刮擦與耐磨損卓越：添加 1% 使鉛筆刮痕硬度由 6B 躍升至 B 級（優於 Superslip 6515 之 3B）；Taber 耐磨損（2500 轉）減重僅",
-            "9 mg，耐磨性比 Polyfluo 150（34.4 mg）再提升 10%。"
-          ],
-          "applications": [
-            "罐頭與金屬容器塗料",
-            "卷鋼工業塗層",
-            "五金工具烤漆",
-            "無氟耐磨工業漆。"
-          ],
-          "productGroup": "Superslip 超滑爽耐磨系列"
-        },
-        {
-          "docId": "WAX-SING-14",
-          "filename": "TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Fluo 300XF/TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Micro Powders",
-          "shortLabel": "Polyfluo 190 / Fluo 300",
-          "title": "Polyfluo 190 and Fluo 300 Abrasion Resistance Study",
-          "titleEn": "TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
-          "origin": "Product Performance Study - Polyfluo 190 and Fluo 300 Abrasion Resistance (Micro Powders, Inc.)",
-          "desc": "比較高密度聚乙烯/PTFE 複合微粉 Polyfluo 190 與 100% 純微粉 PTFE（Fluo 300）在工業塗料中對 Taber耐磨耗減重之性能與成本效益對比。",
-          "advantages": [
-            "Polyfluo 190 為微粉 PTFE 改質聚乙烯複合蠟（熔點 121–132°C，密度 0.99 g/cm³，平均粒徑 9.0–12.0 µm）；Fluo 300 為100% 純微粉 PTFE（熔點 >316°C，密度 2.20 g/cm³，平均粒徑 5.0–6.0 µm）。",
-            "Taber 耐磨測試數據：未加蠟空白組磨耗減重 14.3 mg；添加 0.5% Polyfluo 190 減重降至 10.8 mg；添加 1.0% Polyfluo 190 減重僅 7.8 mg，其耐磨減重改善效果顯著優於 1.0% Fluo 300（8.9 mg）。",
-            "最佳建議添加量約為 1.0%，Polyfluo 190 不僅耐磨耗性能超越純 PTFE 微粉，且因密度較低與聚乙烯複合特性，原料成本大幅降低。"
-          ],
-          "applications": [
-            "工業金屬塗漆",
-            "卷鋼塗料",
-            "罐頭塗層",
-            "熱固性粉末塗料",
-            "重防腐耐磨面漆。"
-          ],
-          "productGroup": "Polyfluo / Fluo 微粉系列"
-        },
-        {
-          "docId": "WAX-SING-15",
-          "filename": "TI MPI MicroTex 950 Performance Study EN 202504.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Microtex 950/TI MPI MicroTex 950 Performance Study EN 202504.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "202504",
-          "brand": "Micro Powders",
-          "shortLabel": "MicroTex 950 紋理防滑",
-          "title": "MicroTex® 950 Product Performance Study",
-          "titleEn": "TI MPI MicroTex 950 Performance Study EN 202504.pdf",
-          "origin": "Product Performance Study - MicroTex® 950 (Micro Powders, Inc. 2025, 5 pages)",
-          "desc": "評估無氟（PFAS-Free）改質聚烯烴織紋劑 MicroTex 950 在多種粉末塗料體系（Hybrid 環氧/聚酯、PE/TGIC、PE/HAA）中替代PTFE 織紋粉（如 Fluo 750TX）之消光、織紋形成與機械性能。",
-          "advantages": [
-            "改質聚烯烴材質，無氟環保，熔點 135–140°C，密度 1.22 g/cc（遠低於 PTFE 的 2.20 g/cc），最大粒徑 74 µm。",
-            "建議添加量為 4.0–6.0 wt%，在 200°C 烘烤 15 分鐘條件下，60° 光澤在 Hybrid 降至 5.3–10.9 GU，PE/TGIC 降至 4.0–9.5 GU，PE/HAA 降至 2.3–7.1 GU，成功形成均勻細緻砂紋外觀。",
-            "機械性能卓越：劃格密著性保持最佳 5B，正向/反向耐衝擊性達到 60–160 in-lb，錐軸彎曲（Mandrel Bend）100%通過，且熔融微粒流（Pellet Flow）穩定，提供優異邊角覆蓋保護。"
-          ],
-          "applications": [
-            "無氟環保粉末塗料（聚酯/TGIC",
-            "聚酯/HAA",
-            "環氧/聚酯混合型）",
-            "五金儀器砂紋塗裝",
-            "戶外建材鋁門窗防護塗層",
-            "金屬傢俱織紋烤漆。"
-          ],
-          "productGroup": "MicroTex 砂紋紋理助劑系列"
+            "油漆與塗料（建築/工業/木器/車用）",
+            "印刷油墨（能量固化/膠印/凹版）",
+            "皮革與塑膠塗層",
+            "無機與有機粉末塗料。"
+          ]
         }
       ],
       "formulation": [
@@ -2252,334 +1965,522 @@ const TECH_DATABASE = {
             "高檔紙盒與包裝觸感塗佈。"
           ]
         }
-      ]
-    }
-  },
-  "adhesion": {
-    "slug": "adhesion",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
-    }
-  },
-  "polyester": {
-    "slug": "polyester",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
-    }
-  },
-  "chain": {
-    "slug": "chain",
-    "hasData": true,
-    "tabs": {
-      "principles": [],
-      "catalog": [
-        {
-          "docId": "CHA-CATA-01",
-          "filename": "Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
-          "pdfPath": "techdatadb/3.unilink/2.Unilink Clearlink擴鏈劑目錄/Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
-          "docType": "Brochure 總覽型錄",
-          "lang": "EN (英文)",
-          "version": "202512",
-          "brand": "Dorf Ketal",
-          "shortLabel": "Unilink & Clearlink 型錄",
-          "title": "Clearlink® and Unilink® Chain Extenders Application Guide",
-          "titleEn": "Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
-          "origin": "Clearlink® and Unilink® Chain Extenders Application Guide (Dorf Ketal)",
-          "desc": "介紹 Dorf Ketal 旗下 Unilink 4200 系列（芳香族二級二胺）、Clearlink 1000/1100 系列（脂肪族二級二胺）、Unilink 1080/1136/2130/2200/2500 系列多元醇/胺預聚物擴鏈劑，以及 Unilink 1030 鋯觸媒，在聚脲、聚胺酯彈性塗層、自平地坪、彈性體及結構密封膠之全系列應用技術。",
-          "advantages": [
-            "二級胺（Secondary Diamine）受立體阻障效應調控，反應活性適度降低，能將聚脲噴塗膠凝時間由數秒延長至可控加工範圍（操作適用期延長至數分鐘），賦予優異流平性與基材潤濕。",
-            "構建線性聚合物主鏈網絡，賦予塗膜優異拉伸強度、斷裂伸長率及耐衝擊韌性，並具備優良的配方相容性。",
-            "Clearlink 1000/1100 具備卓越耐光性與抗黃變性；Unilink 4200 則提供極高性價比、高模數與極佳抗水解老化性能；Unilink 1030 可作為無汞環保催化劑替代有機汞。"
-          ],
-          "applications": [
-            "噴塗聚脲（Truck Bed Liners",
-            "屋頂防水",
-            "儲槽內襯）",
-            "聚胺酯自平地坪",
-            "彈性塗料",
-            "澆注型彈性體",
-            "接著劑與密封膠。"
-          ]
-        }
       ],
-      "applications": [],
-      "single": [
-        {
-          "docId": "CHA-SING-01",
-          "filename": "TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Clearlink 1000/TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "201707",
-          "brand": "Dorf Ketal",
-          "shortLabel": "Clearlink 1000 聚脲塗層",
-          "title": "Clearlink® 1000 Aliphatic Diamine Chain Extender for Polyurea Coatings",
-          "titleEn": "TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
-          "origin": "Clearlink® 1000 Aliphatic Amine for Polyurea Coatings Application Data Sheet (Dorf Ketal, SC0031)",
-          "desc": "說明 Clearlink 1000 脂肪族受阻二級二胺在脂肪族與芳香族聚脲噴塗系統中作為擴鏈劑的物理化學規格與膠凝時間調控特性。",
-          "advantages": [
-            "液態透明無色外觀，分子量 322，當量重 161，黏度極低（25°C 下約 25–35 mPa·s），25°C 比重 0.89–0.90，閃火點（Pensky-Martens閉杯）最低 60.6°C（141°F）。",
-            "顯著延長異氰酸酯預聚體與多胺反應之膠凝時間（Gel time），使噴塗施工時塗膜具備更佳的流動性、光澤平整度與無氣泡缺陷表面。",
-            "賦予固化聚脲優異的耐紫外線（UV）耐候性、耐光黃變性及極高低溫耐衝擊韌性。"
-          ],
-          "applications": [
-            "耐候型聚脲噴塗塗料",
-            "貨車斗耐磨襯墊（Truck bed liners）",
-            "戶外防腐耐候塗層",
-            "聚脲地坪頂漆。"
-          ],
-          "productGroup": "Clearlink 耐候脂肪族系列"
-        },
-        {
-          "docId": "CHA-SING-02",
-          "filename": "TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 1030/TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "Unilink 1030 澆注彈性體",
-          "title": "Unilink® 1030 Catalyst for Cast Elastomers",
-          "titleEn": "TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
-          "origin": "Unilink® 1030 Catalyst for Cast Elastomers Application Data Sheet (Dorf Ketal, SC0029)",
-          "desc": "探討 Unilink 1030 專有鋯螯合物（溶解於反應性二醇溶劑中之無汞環保催化系統）在 TDI 及 MDI 澆注型聚胺酯彈性體（Cast Elastomers）製程中對活化期（Pot Life）與脫模時間之催化表現。",
-          "advantages": [
-            "具備獨特延遲催化反應特性，於注模初期黏度增長平緩，使膠料流動充模順暢、不易夾帶微氣泡。",
-            "加熱硫化階段反應活性迅速飆升，大幅縮短膠凝後硬化脫模週期，顯著提高模具周轉率與生產效率。",
-            "產出之彈性體製品具備優異回彈性、耐磨耗性、高抗撕裂強度與低壓縮永久變形率。"
-          ],
-          "applications": [
-            "澆注型聚胺酯彈性體（CPU）",
-            "工業膠輥",
-            "實心輪胎",
-            "採礦篩板",
-            "高耐磨機械密封零件。"
-          ],
-          "productGroup": "Unilink 催化系統"
-        },
-        {
-          "docId": "CHA-SING-03",
-          "filename": "TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "Unilink 4200 軟質泡棉",
-          "title": "Unilink® 4200 Chain Extender for Flexible Polyurethane Foams",
-          "titleEn": "TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
-          "origin": "Unilink® 4200 Aromatic Diamine - Chain Extender for Flexible Polyurethane Foams (Dorf Ketal, SC0027)",
-          "desc": "研究 Unilink 4200 芳香族二級二胺在標準 TDI 塊狀泡棉、高回彈（HR）泡棉及冷模塑泡棉中對泡孔微觀結構與力學承載性能的改善。",
-          "advantages": [
-            "液態芳香族二胺，比重 0.98–0.99，當量重約 153，羥值（胺值當量）362，低毒性（Ames negative）且對水分不敏感。",
-            "在高回彈泡棉配方中添加 1–5 php，可細化泡孔構造，減少發泡方向泡孔伸長率，顯著提高壓入硬度（IFD 25% 及65%）與支撐因子（Sag factor 自 2.5 提升至 2.9）。",
-            "在降低泡棉密度（由 43 kg/m³ 降至 35 kg/m³）的同時，維持或提升抗張強度與撕裂強度（自 367 N/m 增至 507 N/m）。"
-          ],
-          "applications": [
-            "塊狀高回彈軟質聚胺酯泡棉",
-            "冷模塑汽車座椅座墊",
-            "沙發家具軟墊",
-            "聚酯型軟泡。"
-          ],
-          "productGroup": "Unilink 芳香族擴鏈劑系列"
-        },
-        {
-          "docId": "CHA-SING-04",
-          "filename": "TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
-          "docType": "I 單一產品技術資料",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Dorf Ketal",
-          "shortLabel": "Unilink 4200 彈性體塗層",
-          "title": "Unilink® 4200 Chain Extender for Elastomeric Coatings",
-          "titleEn": "TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
-          "origin": "Unilink® 4200 Aromatic Diamine - Chain Extender for Elastomeric Coatings (Dorf Ketal, SC0028)",
-          "desc": "詳述 Unilink 4200 作為擴鏈劑在 TDI / MDI 彈性塗料與雙組分噴塗聚脲中調控膠凝時間、黏度與力學強度的應用數據。",
-          "advantages": [
-            "在聚脲噴塗配方中隨著 Unilink 4200 添加量由 3.3 php 提升至 60.8 php，膠凝時間由 2.3 秒平緩延長至 36.0 秒，不發黏時間由",
-            "5 秒延長至 70.0 秒。",
-            "低黏度液態特性能改善底材潤濕性與附著力，消弭快速噴塗產生的桔皮與針孔缺陷，形成平整鏡面外觀。",
-            "室溫固化後塗膜展現優異抗張強度（>1700–2400 psi）、伸長率（135–155%）與邵氏 D 硬度（56–65 Shore D）。"
-          ],
-          "applications": [
-            "雙組分彈性體噴塗塗料",
-            "防腐與防水聚脲塗層",
-            "自平彈性地坪",
-            "管道防腐內襯。"
-          ],
-          "productGroup": "Unilink 芳香族擴鏈劑系列"
-        }
-      ],
-      "formulation": []
-    }
-  },
-  "matting": {
-    "slug": "matting",
-    "hasData": true,
-    "tabs": {
       "principles": [
         {
-          "docId": "MAT-PRIN-01",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
+          "docId": "WAX-PRIN-01",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
           "docType": "原理機制",
           "lang": "TW (繁體中文)",
           "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "消光原理",
-          "title": "消光粉技術手冊：消光原理",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 (Brochure No. 6) - 消光粉的消光原理",
-          "desc": "說明二氧化矽消光劑在漆膜成膜乾燥時的物理微觀機制，透過溶劑揮發與漆膜收縮使消光微粒均勻分佈並形成粗糙表面，促進入射光線散射以達到消光效果。",
+          "brand": "Micro Powders",
+          "shortLabel": "作用原理",
+          "title": "微粉蠟技術資料：作用原理",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 作用原理",
+          "desc": "闡明微粉蠟於塗料與油墨成膜過程中之兩大核心物理機制：「漂浮理論」（成膜時向表面遷移聚集）與「球軸效應」（突顯於塗膜外提供滾珠摩擦防護）。",
           "advantages": [
-            "在漆膜乾燥過程中，隨著溶劑的揮發，漆膜的收縮，消光粉會均勻分佈在整個漆膜當中，並形成了比較粗糙的表面。",
-            "光線照射在漆膜表面，由於表面粗糙，造成了散射效應，使光澤低於100度，因而產生了消光效果。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/消光原理.png"
-        },
-        {
-          "docId": "MAT-PRIN-02",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "平均粒徑",
-          "title": "消光粉技術手冊：平均粒徑",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：一、平均粒徑 (Average Particle Size)",
-          "desc": "分析消光劑平均粒徑大小與粒徑分佈寬窄對塗料消光效率、黏度負擔、塗膜手感外觀及透明性之平衡控制技術準則。",
-          "advantages": [
-            "消光粉平均粒徑越大則消光效率越高，但粒徑過大會導致漆膜表面過度粗糙並破壞手感與外觀；粒徑太細則消光效率較低且會增加塗料黏度，一般塗料建議平均粒徑以4–8 µm 為佳。",
-            "粒徑分佈越窄越好，過寬的粒徑分佈含有大量粗顆粒（造成過度粗糙）與細顆粒（造成體系增黏），需依乾膜厚薄匹配適當粒徑。",
-            "在相同添加量前提下，消光粉平均粒徑越小則漆膜透明性越佳，但相應消光效率也會隨之降低。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/Average Particle Size.png"
-        },
-        {
-          "docId": "MAT-PRIN-03",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "表面處理",
-          "title": "消光粉技術手冊：表面處理",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：二、表面處理",
-          "desc": "消光粉經表面處理可改善分散性，避免沉澱，並提升木器塗料漆膜的透明性、手感與耐刮性。",
-          "advantages": [
-            "由於消光粉有無表面處理，會影響與基料的潤濕分散性，進而會影響到漆膜的透明性。",
-            "一般木器塗料若使用未處理的消光粉，塗料中已有顏料，容易出現  沉澱現象。",
-            "用有機物質處理(主要是高分子蠟)進行表面處理得到容易分散的消光粉，可使漆膜手感滑爽，耐刮性更好。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/表面處理.png"
-        },
-        {
-          "docId": "MAT-PRIN-04",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "孔隙率",
-          "title": "消光粉技術手冊：孔隙率",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：三、孔隙率 (Pore Volume)",
-          "desc": "高孔隙率消光粉在相同粒徑下能提供更佳消光效果，使漆膜光澤度降低。",
-          "advantages": [
-            "消光粉的孔隙率越高，因此消光性能就會越好。",
-            "光澤度的降低是消光粉粒徑的效應，對於相同粒徑的消光粉來說，高孔隙率消光粉的消光效果更好。",
-            "因為高孔隙率消光粉所含粒子微孔容積大，其消光性越好，即漆膜光澤越低。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/孔隙率.png"
-        },
-        {
-          "docId": "MAT-PRIN-05",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "膜厚",
-          "title": "消光粉技術手冊：膜厚",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 - 消光粉選擇重要技術指標：四、膜厚 (Film Thickness)",
-          "desc": "有無表面處理消光粉在相同孔隙率及粒徑前提下，相同消光粉添加量，膜厚越厚，消光度越差。",
-          "advantages": [
-            "在相同孔隙率及粒徑前提下，消光劑添加量相同時，塗膜膜厚越厚，消光度越差（即表面光澤越高）。",
-            "無論消光粉是否有經有機化合物（如高分子蠟）表面處理，膜厚增加對消光度的負面影響規律均維持一致。",
-            "配方設計需根據乾膜厚薄精確選擇不同粒徑之消光粉，以在目標膜厚下達到最佳消光效果。"
-          ],
-          "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/膜厚.png"
-        },
-        {
-          "docId": "MAT-PRIN-06",
-          "filename": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "pdfPath": "techdatadb/7.Matting Agent/1.原理/技術手冊6 消光粉 2026.07.16 v4.docx",
-          "docType": "原理機制",
-          "lang": "TW (繁體中文)",
-          "version": "2026",
-          "brand": "其他特化",
-          "shortLabel": "樹脂系統",
-          "title": "消光粉技術手冊：樹脂系統",
-          "titleEn": "技術手冊6 消光粉 2026.07.16 v4.docx",
-          "origin": "技術手冊6 消光粉 2024-07 - 五、樹脂系統 (The Resin System) 及 行業應用",
-          "desc": "分析樹脂交聯機制、固成份、溶劑蒸發速率與乾燥方法對塗膜收縮消光之綜合影響，並彙總各樹脂塗料系統之建議消光劑添加量與高速分散工藝。",
-          "advantages": [
-            "消光粉之消光效果受樹脂系統（不同交聯機制）、固含量（揮發物溶劑比例）、溶劑類型（不同蒸發速度）及乾燥方法（快或慢）四大關鍵因素影響。",
-            "各體系建議添加量（按總配方量）：硝化棉（NC）系統為 1.0%–5.0%；聚胺酯（PU）及烤漆系統為 2.0%–12.0%；UV 光固化系統為",
-            "0%–12.0%；水性系統為 1.0%–12.0%（使用 TS 100 牌號用量可減少一半）；滑劑用途為 1.0%–5.0%。",
-            "分散工藝規範：使用高速攪拌機分散（約 1500 轉/min，時間 15–20 分鐘，溫度嚴格控制在 50°C以下），一般選用表面經有機處理（高分子蠟處理）之消光粉更易分散且不易產生硬沉澱。"
+            "漂浮理論：蠟粉分散在塗料中，在塗料施工後的塗膜乾燥或固化交聯成膜時，蠟會向塗膜表面漂移，遷移到塗膜表面，產生應有的效果。",
+            "球軸效應：此效應在於蠟本身的粒徑大小與塗層膜厚相近，甚至更大，因而顯露在外，使得蠟粉的耐刮、耐擦傷性能得以展現。",
+            "蠟可藉由塗層系統中不同化學品種、添加量或粒徑大小調控，精準影響並優化表面性能。"
           ],
           "applications": [
-            "硝化棉（NC）塗料",
-            "聚胺酯（PU）塗料",
-            "金屬烤漆系統",
-            "UV 光固化塗料",
-            "水性塗料。"
+            "塗料",
+            "印刷油墨。"
           ],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/樹脂系統.png"
+          "mechImg": "techdatadb/5. MPI/1.原理/作用原理.png"
+        },
+        {
+          "docId": "WAX-PRIN-02",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Micro Powders",
+          "shortLabel": "微粉蠟品種及功能",
+          "title": "微粉蠟技術資料：微粉蠟品種及功能",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 一、微粉蠟品種及功能",
+          "desc": "整理四大常見微粉蠟化學品種類（PE蠟、PP蠟、PTFE蠟）之改質功能特徵與常規添加量標準。",
+          "advantages": [
+            "PE 蠟（聚乙烯蠟）特點為柔和、手感好、滑爽且具備優異經濟性。",
+            "PP 蠟（聚丙烯蠟）特點為具備消光效果、硬度高且耐刮性優良。",
+            "PTFE 蠟則提供滑爽、耐刮、耐磨擦、耐高溫與手感改善效果。"
+          ],
+          "applications": [],
+          "mechImg": "techdatadb/5. MPI/1.原理/指標.png"
+        },
+        {
+          "docId": "WAX-PRIN-03",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Micro Powders",
+          "shortLabel": "粒徑及粒徑分布",
+          "title": "微粉蠟技術資料：粒徑及粒徑分布",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 二、粒徑及粒徑分布",
+          "desc": "探討微粉蠟粒徑大小與粒徑分佈寬窄對漆膜光澤（全反射/漫反射消光作用）及表面觸感（細膩滑爽、柔感、特殊織紋）之影響規律。",
+          "advantages": [
+            "粒徑對光澤之影響：一般粒徑小於 1 µm，不影響光澤；當粒徑大於 1 µm 則對光澤會產生影響，即具備一定的消光效果。",
+            "粒徑對手感之影響：一般蠟粒徑大於 5 µm，會產生不同的手感，隨著粒徑增大則會產生由細膩滑爽到特殊織紋效果，柔感亦需要較大粒徑。",
+            "粒徑分佈之影響：粒徑分佈較寬的蠟粉消光性較強，與消光劑併用具協同效應，可降低消光粉使用量並呈現不同的表面手感；粒徑分佈窄則可產生較均勻手感。"
+          ],
+          "applications": []
+        },
+        {
+          "docId": "WAX-PRIN-04",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Micro Powders",
+          "shortLabel": "分散性及應用方便性",
+          "title": "微粉蠟技術資料：分散性及應用方便性",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 三、分散性及應用方便性",
+          "desc": "說明微粉化蠟與蠟漿兩大商品形態之應用特徵，並規範塗料生產時微粉化蠟之低速潤濕與高速分散工藝要求。",
+          "advantages": [
+            "工業常用微粉蠟形態主要有兩種：一種是微粉化蠟，另一種是蠟漿。",
+            "塗料生產過程中，微粉蠟可按配方比例緩慢加入塗料體系中進行投料。",
+            "操作流程要求先以低速分散進行潤濕浸潤，隨後將攪拌速度提升至每分鐘 1200 轉進行高速分散，持續攪拌直至完全混合均勻。"
+          ],
+          "applications": []
+        },
+        {
+          "docId": "WAX-PRIN-05",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Micro Powders",
+          "shortLabel": "熔點對其表面性能的影響",
+          "title": "微粉蠟技術資料：熔點對其表面性能的影響",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 四、熔點對其表面性能的影響",
+          "desc": "分析微粉蠟熔點高低（100–140°C 與 >140°C）對塗膜表面軟硬度、滑爽手感、抗刮傷、抗金屬劃痕及防滑耐磨機械性能之影響。",
+          "advantages": [
+            "當熔點介於 100～140°C 時，軟硬兼具、具備滑爽手感且可提高表面機械性能（如抗刮傷、抗金屬劃痕等）。",
+            "當熔點大於 140°C 時，蠟的防滑性較好，可抗滑、耐磨且抗刮傷。",
+            "熔點高低直接調控塗膜表面軟硬度、滑爽與防滑平衡，以及耐刮磨等表面機械改質效果。"
+          ],
+          "applications": []
+        },
+        {
+          "docId": "WAX-PRIN-06",
+          "filename": "技術手冊  微粉蠟 2026-08-14.docx",
+          "pdfPath": "techdatadb/5. MPI/1.原理/技術手冊  微粉蠟 2026-08-14.docx",
+          "docType": "原理機制",
+          "lang": "TW (繁體中文)",
+          "version": "2026",
+          "brand": "Micro Powders",
+          "shortLabel": "極性對其表面性能的影響",
+          "title": "微粉蠟技術資料：極性對其表面性能的影響",
+          "titleEn": "技術手冊  微粉蠟 2026-08-14.docx",
+          "origin": "宏威應用材料 技術資料:蠟粉 微粉蠟 - 五、極性對其表面性能的影響",
+          "desc": "剖析低極性、中極性與高極性微粉蠟（石蠟、棕櫚蠟、低密度與高密度聚乙烯蠟）在疏水性、抗結塊性、硬度與滑爽手感之差異表現。",
+          "advantages": [
+            "低極性微粉蠟疏水性佳、抗黏結性佳，如石蠟。",
+            "高極性的蠟相對滑爽且硬度高，如巴西棕櫚蠟。",
+            "中極性的蠟則兼具兩者性能，如低密度的聚乙烯蠟。"
+          ],
+          "applications": []
         }
       ],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
-    }
-  },
-  "powder": {
-    "slug": "powder",
-    "hasData": false,
-    "tabs": {
-      "principles": [],
-      "catalog": [],
-      "applications": [],
-      "single": [],
-      "formulation": []
+      "single": [
+        {
+          "docId": "WAX-SING-01",
+          "filename": "TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI Polyglide 1226 XF/TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202407",
+          "brand": "Micro Powders",
+          "shortLabel": "PolyGlide 1226XF",
+          "title": "PolyGlide 1226XF Product Performance Study",
+          "titleEn": "TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
+          "origin": "Product Performance Study - PolyGlide 1226XF (Micro Powders, Inc. 2024)",
+          "desc": "評估高分子無氟改質微粉蠟 PolyGlide 1226XF 在水性烤漆與卷鋼塗料中作為 PTFE 替代品之動摩擦係數（COF）與耐磨表現。",
+          "advantages": [
+            "HDPE/雙陶瓷奈米複合微粉蠟，熔點 109–115°C，密度 0.99 g/cm³，平均粒徑 3.5–5.5 µm，最大粒徑 15.56 µm，為無氟替代Polyfluo 150/900 之首選。",
+            "於硬質水性聚胺酯塗料中添加 2% 時，動摩擦係數（COF）由無蠟原漆之 1.663 驟降至 0.297，具備媲美 PTFE 複合蠟 Polyfluo 150（0.243）之優異滑爽潤滑性。",
+            "ASTM D4060 Taber 耐磨測試（添加 1%，2500 轉）重量損失僅 27.0 mg（原漆 42.3 mg），耐磨耗性分別比純聚乙烯蠟 MPP-611XF提升 21%、比 PTFE 複合蠟 Polyfluo 150 提升 22%。"
+          ],
+          "applications": [
+            "水性卷鋼塗料",
+            "罐頭金屬塗層",
+            "工業五金烘烤漆",
+            "包裝印刷罩光清漆。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-02",
+          "filename": "TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI PropylMatte 31 HD/TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Micro Powders",
+          "shortLabel": "PropylMatte 31 HD",
+          "title": "PropylMatte 31 HD and AquaMatte Matting Efficiency Study",
+          "titleEn": "TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
+          "origin": "Product Performance Study - PropylMatte 31 HD & AquaMatte 26HD (Micro Powders, Inc.)",
+          "desc": "比較高密度改質聚丙烯微粉 PropylMatte 31 HD 與高密度微粉化氧化聚乙烯蠟 AquaMatte 26HD在水性體系中之消光效率、防分層浮移特性與動摩擦係數（COF）。",
+          "advantages": [
+            "PropylMatte 31HD（熔點 160–170°C）與 AquaMatte 26HD 密度均經改質提升至 1.07 g/cm³（大於水），能徹底消除微粉蠟在水性與UV/EB 系統中之浮移分層問題。",
+            "添加 2% 聚合物蠟可達緞面半光效果（60° 光澤 45–50 GU），添加 5% 可達到均勻消光效果（60° 光澤 20–25 GU），其中PropylMatte 31HD 在 20°/60°/85° 所有角度下均展現最高消光效率。",
+            "動摩擦係數對比：AquaMatte 26HD 展現極低動態 COF（0.031，極高滑爽度），而 PropylMatte 31HD 則具備較高動態COF（0.242），提供聚丙烯特有的防滑手感。"
+          ],
+          "applications": [
+            "水性木器家具面漆",
+            "室內裝飾清漆",
+            "水性塑膠漆",
+            "透明金屬防護塗層。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-03",
+          "filename": "TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MicroKlear 418 AL/TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Micro Powders",
+          "shortLabel": "MicroKlear 418AL",
+          "title": "MicroKlear 418AL Product Performance Study",
+          "titleEn": "TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
+          "origin": "Product Performance Study - MicroKlear 418AL (Micro Powders, Inc.)",
+          "desc": "測試天然巴西棕櫚蠟（Carnauba wax）與氧化鋁（Alumina）奈米複合物 MicroKlear 418AL 在高透光清漆與罐頭塗料中的抗刮耐磨特性。",
+          "advantages": [
+            "天然巴西棕櫚蠟基質複合 300 nm 氧化鋁奈米微粒（莫氏硬度 9），熔點 81–86°C，密度 1.04 g/cm³，平均粒徑 6.0–8.0µm（最大粒徑 22.0 µm）。",
+            "ASTM D3363 鉛筆刮痕測試中，添加 1% MKL-418AL 使軟質聚胺酯塗層硬度由 8B 躍升至 HB（比無蠟原漆大幅跨越提升 8個硬度等級，比純巴西棕櫚蠟提升 4 級）。",
+            "巴西棕櫚蠟提供優異表面光澤保留度與滑爽手感，符合 FDA 食品接觸規範，且完全不損害深色漆面之高透明度。"
+          ],
+          "applications": [
+            "罐頭金屬外裝塗料",
+            "汽車修補清漆",
+            "高級木器光澤漆",
+            "熱封食品包裝塗層。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-04",
+          "filename": "TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Micromatte 1415 EZ/TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "2024",
+          "brand": "Micro Powders",
+          "shortLabel": "MicroMatte 1415-EZ",
+          "title": "MicroMatte 1415-EZ Product Performance Study",
+          "titleEn": "TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
+          "origin": "Product Performance Study - MicroMatte 1415-EZ (Micro Powders, Inc. 2024, 7 pages)",
+          "desc": "深度評估易分散型改質微粉蠟 MicroMatte 1415-EZ 在消光效率、摩擦係數、Taber 耐磨、抗拋光光澤上升（Burnish resistance）及耐污防沾（Soil release）之綜合性能。",
+          "advantages": [
+            "改質合成蠟易分散微粉，熔點 136–140°C，密度 1.06 g/cm³，平均粒徑 10.0–15.0 µm（最大粒徑 44.0 µm），具備優越的潤濕與易分散特性（EZ disperse）。",
+            "具備卓越抗拋光性能：ASTM D6736 經 400 次擦洗後，85° 光澤變化量僅 3.29 GU（高居所有 MPI 產品之冠）；動摩擦係數低至",
+            "167（媲美純 PTFE Fluo 300 之 0.164）。",
+            "展現優異抗髒污防沾性能（Soil release），耐污測試色差 ΔE 僅 2.8（顯著優於對照組的 22.1），Taber 磨耗減重僅 22.9 mg（2500 轉）。"
+          ],
+          "applications": [
+            "高級建築室內乳膠漆",
+            "水性工業金屬漆",
+            "木器家具面漆",
+            "耐磨消光地坪塗料。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-05",
+          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP 22 VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202208",
+          "brand": "Micro Powders",
+          "shortLabel": "MP-22 VF 油墨耐磨",
+          "title": "Comparison of Printing Ink Rub Resistance Using Synthetic and Polyethylene Waxes (MP-22 VF Focus)",
+          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
+          "desc": "評估在水性黑色壓克力印刷油墨中添加 1% 不同分子量聚乙烯蠟（MPP-620F、MPP-635F、MPP-230VF）與費托合成蠟（MP-22）的Sutherland 耐摩擦磨耗測試對比。",
+          "advantages": [
+            "測試添加劑平均粒徑均控制在 7–10 µm（最大粒徑 ≤ 31 µm），墨膜塗佈於 Leneta 卡紙上經 Sutherland 摩擦儀進行 50 次與200 次（4 磅重錘）摩擦試驗。",
+            "50 次與 200 次摩擦評級結果（1 最佳，5 最差）：MPP-620F 綜合表現最優（評級 1，墨轉移最少），MPP-635F 次之（評級2），MPP-230VF 居第三（評級 3），MP-22 居第四（評級 4），未添加蠟的空白對照組最差（評級 5）。",
+            "中等分子量高硬度聚乙烯蠟（MPP-620F）提供最佳耐擦傷保護；費托合成蠟（MP-22）則主要提供滑爽性與抗黏連，對耐強摩擦之抗性略遜於高分子量聚乙烯。"
+          ],
+          "applications": [
+            "水性印刷油墨",
+            "凹版與柔版包裝印刷墨",
+            "耐摩擦罩光油（OPV）",
+            "紙盒印刷面漆。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-06",
+          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP-22XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202208",
+          "brand": "Micro Powders",
+          "shortLabel": "MP-22XF 薄膜耐磨",
+          "title": "MP-22XF and Polyethylene Waxes Rub Resistance Study",
+          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
+          "desc": "研究費托合成蠟超細規格 MP-22XF 與聚乙烯蠟在水性油墨薄膜中對耐磨耗、墨層轉移阻抗及表面滑性的效能對比。",
+          "advantages": [
+            "MP-22 微粉蠟基於合成費托蠟，熔點 102°C，密度 0.93 g/cm³，與各聚乙烯蠟受測樣品維持相近之平均粒徑分佈（7–10 µm）。",
+            "雖然在高承載 Sutherland 耐磨測試中高分子量聚乙烯（MPP-620/635 系列）耐擦阻力更高，但 MP-22具備優越的薄膜滑爽手感、高光澤保留度與極低刮板細度。",
+            "易於在低剪切條件下迅速混入油墨體系中，有效防止印張堆疊時的背面擦髒與黏頁（Anti-blocking）。"
+          ],
+          "applications": [
+            "高速平版膠印油墨",
+            "包裝柔版水性油墨",
+            "凹版塑膠印刷油墨",
+            "金屬印刷塗料。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-07",
+          "filename": "TI MPI MPP-611AL Performance Study EN 202407.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-611AL/TI MPI MPP-611AL Performance Study EN 202407.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202407",
+          "brand": "Micro Powders",
+          "shortLabel": "MPP-611AL 氧化鋁耐磨",
+          "title": "MPP-611AL Product Performance Study",
+          "titleEn": "TI MPI MPP-611AL Performance Study EN 202407.pdf",
+          "origin": "Product Performance Study - MPP-611AL (Micro Powders, Inc. 2024)",
+          "desc": "評估高分子量聚乙烯蠟與奈米氧化鋁複合微粉 MPP-611AL 在工業塗料、罐頭塗層及無氟配方中的耐磨耗與抗劃痕硬化表現。",
+          "advantages": [
+            "HDPE 基質複合 300 nm 氧化鋁奈米微粒（莫氏硬度 9），熔點 110–116°C，密度 0.99 g/cm³，平均粒徑 3.5–5.5 µm（最大粒徑",
+            "56 µm）。",
+            "ASTM D3363 鉛筆刮痕測試（Taber 線性耐磨儀）中，添加 1% MPP-611AL 使軟質聚胺酯塗膜硬度由 8B 躍升至 B（大幅提升 7個等級，比未加氧化鋁之純 PE 蠟 MPP-611XF 提升 4 級）。",
+            "以安全、易分散之非奈米微粉顆粒形態賦予塗層頂級抗刮擦效能，並具備優化密度以確保最大表面效率並消除奈米氧化鋁沉降問題。"
+          ],
+          "applications": [
+            "工業金屬烘烤漆",
+            "卷鋼塗料",
+            "罐頭外壁保護漆",
+            "木器耐磨地板面漆",
+            "重防腐工業設備塗料。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-08",
+          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620F/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202208",
+          "brand": "Micro Powders",
+          "shortLabel": "MPP-620F 油墨耐磨",
+          "title": "MPP-620F Printing Ink Rub Resistance Study",
+          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
+          "desc": "聚焦 MPP-620F 中等分子量特製聚乙烯微粉蠟在印刷油墨中展現全場最優耐擦抗性的性能測試與機理解析。",
+          "advantages": [
+            "MPP-620F 熔點約 114–118°C，密度 0.94 g/cc，平均粒徑 7.0–9.0 µm，最大粒徑 31.0 µm。",
+            "在水性黑色壓克力印刷油墨的 Sutherland 耐磨測試中，於 50 次與 200 次磨耗下墨轉移量均評定為全組最佳之第 1 名。",
+            "特製聚乙烯結晶度與分子量分佈賦予墨膜表面極高的韌性與耐剪切性，杜絕包裝紙盒在運輸振動過程中的掉色與刮損。"
+          ],
+          "applications": [
+            "水性包裝瓦楞紙油墨",
+            "溶劑型塑膠凹印油墨",
+            "書刊平版膠印油墨",
+            "各類印刷罩光油。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-09",
+          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202208",
+          "brand": "Micro Powders",
+          "shortLabel": "MPP-620XF 超細耐磨",
+          "title": "MPP-620XF Printing Ink Rub Resistance and Thin-Film Performance Study",
+          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
+          "desc": "探討 MPP-620 的超細規格 MPP-620XF 在超薄印刷墨層與精密印刷中的耐磨擦、高透明度與表面滑爽表現。",
+          "advantages": [
+            "MPP-620 體系微粉蠟熔點 116°C（120–124°C），密度 0.96 g/cm³，以獨特聚乙烯結晶度與分子量分佈專注於極限耐磨擦改質。",
+            "專為薄膜印刷（乾膜厚度 < 5 µm）設計，微粒完全包埋於墨層中且迅速浮於表面，消除大顆粒微粉引發的印刷光澤失真或版輥刮傷。",
+            "證實 MPP-620 體系在水性墨中添加 1% 即達到 Sutherland 耐磨測試第 1 名（評級 1，墨轉移最少），提供頂級之耐磨耗、抗黏連與耐刮痕保護。"
+          ],
+          "applications": [
+            "精密軟包裝印刷油墨",
+            "金屬罐薄層印刷油墨",
+            "高光澤印刷罩光清漆（OPV）",
+            "UV 光固化印刷墨。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-10",
+          "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-635VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202208",
+          "brand": "Micro Powders",
+          "shortLabel": "MPP-635VF 高分子量耐磨",
+          "title": "MPP-635VF Higher Molecular Weight Polyethylene Wax Rub Resistance Study",
+          "titleEn": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "origin": "Application Study 1402 - Printing Ink Rub Resistance Study (Micro Powders, Inc.)",
+          "desc": "評估高分子量高硬度聚乙烯微粉蠟 MPP-635VF 在印刷油墨中抵抗重度磨損與高剪切刮擦的性能測試。",
+          "advantages": [
+            "採用更高分子量聚乙烯（Higher Molecular Weight HDPE），熔點 123–125°C，密度 0.97 g/cm³，具備極高結晶硬度與熱穩定性。",
+            "在 Sutherland 耐磨擦試驗中排名第 2（優於低分子量 PE 蠟及合成蠟），耐高壓摩擦性能卓越。",
+            "具備更高的熔點與熱穩定性，適用於需要高溫烘乾或高摩擦熱環境之印刷製程，且抗結塊性極強。"
+          ],
+          "applications": [
+            "溶劑型與水性包裝油墨",
+            "高耐磨工業塗層",
+            "紙箱柔版油墨",
+            "金屬裝飾烘烤印刷。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-11",
+          "filename": "TI MPI PolyTuf 1229 Performance Study EN.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PolyTuf 1229/TI MPI PolyTuf 1229 Performance Study EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Micro Powders",
+          "shortLabel": "PolyTuf 1229 耐磨衝擊",
+          "title": "PolyTuf 1229 Product Performance Study",
+          "titleEn": "TI MPI PolyTuf 1229 Performance Study EN.pdf",
+          "origin": "Product Performance Study - PolyTuf 1229 (Micro Powders, Inc.)",
+          "desc": "測試高分子量抗衝擊微粉聚合物 PolyTuf 1229 在耐磨地坪塗料與重防腐塗層中提升 Taber 耐磨損與抗劃痕衝擊之表現。",
+          "advantages": [
+            "LDPE 基質複合雙陶瓷奈米微粒，熔點 110–113°C，密度 0.97 g/cm³，平均粒徑 9.0–12.0 µm（最大粒徑 31.11 µm），為無氟替代Polyfluo 190/900 之旗艦產品。",
+            "ASTM D4060 Taber 耐磨耗測試（添加 1%，2500 轉）重量損失僅 22.30 mg（原漆 42.30 mg），耐磨耗性高居 MPI 所有細微粉產品之冠，比含PTFE 陶瓷複合蠟 Polyfluo 900 再改善 10.8%。",
+            "ASTM D3363 鉛筆刮痕測試中，塗膜硬度由 6B 躍升至 B 級，展現媲美 Polyfluo 190 之優異耐刮傷保護能力。"
+          ],
+          "applications": [
+            "工業重載環氧地坪",
+            "聚胺酯防滑地坪塗層",
+            "耐磨工業設備漆",
+            "船舶甲板塗料。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-12",
+          "filename": "TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PropylMatte 31/TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Micro Powders",
+          "shortLabel": "AquaMatte 水性消光",
+          "title": "AquaMatte and PropylMatte Matting Efficiency Study",
+          "titleEn": "TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
+          "origin": "Product Performance Study - AquaMatte & PropylMatte Matting Efficiency (Micro Powders, Inc.)",
+          "desc": "深入研究聚丙烯微粉 PropylMatte 31HD 與微粉化氧化聚乙烯蠟 AquaMatte 系列在水性塗料中的消光曲線、防分層特性與動摩擦係數（COF）。",
+          "advantages": [
+            "PropylMatte 31HD（熔點 160–170°C）與 AquaMatte 26HD 密度均經重質化改質提升至 1.07 g/cm³（大於水），徹底消除微粉蠟在水性與UV/EB 系統中之浮移分層。",
+            "添加 2% 聚合物蠟可達緞面半光（60° 光澤 45–50 GU），添加 5% 達消光效果（60° 光澤 20–25 GU），其中 PropylMatte 31HD 在20°/60°/85° 全角度消光效率均居首位。",
+            "動態摩擦係數（COF）對比：AquaMatte 26HD 展現極低動態 COF（0.031，極高滑爽度），而 PropylMatte 31HD 具備較高動態COF（0.242），提供聚丙烯特有之防滑特性。"
+          ],
+          "applications": [
+            "木器家具塗料",
+            "皮革頂層塗飾",
+            "塑膠消光漆",
+            "自平地坪塗層。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-13",
+          "filename": "TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Superslip 6515 AL/TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202412",
+          "brand": "Micro Powders",
+          "shortLabel": "Superslip 6515AL 超滑爽",
+          "title": "Superslip 6515AL and Superslip 6515AL-EZ Product Performance Study",
+          "titleEn": "TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
+          "origin": "Product Performance Study - Superslip 6515AL & Superslip 6515AL-EZ (Micro Powders, Inc. 2024)",
+          "desc": "評估無氟高滑爽耐磨複合微粉蠟 Superslip 6515AL 與易分散型 6515AL-EZ 在水性工業烤漆與罐頭塗料中替代含 PTFE添加劑的優異表現。",
+          "advantages": [
+            "HDPE / 醯胺蠟 / 奈米氧化鋁複合微粉，熔點 139–145°C，密度 0.99 g/cm³，平均粒徑 3.50–5.50 µm（最大粒徑 15.56 µm）；EZ版本經表面改質，在水性體系中極易潤濕分散。",
+            "ASTM D1894 動摩擦係數（COF）在硬質聚胺酯添加 2% 下達到 0.280（原漆 1.663），滑爽潤滑性完全媲美 PTFE 複合蠟Polyfluo 150（0.243）。",
+            "耐刮擦與耐磨損卓越：添加 1% 使鉛筆刮痕硬度由 6B 躍升至 B 級（優於 Superslip 6515 之 3B）；Taber 耐磨損（2500 轉）減重僅",
+            "9 mg，耐磨性比 Polyfluo 150（34.4 mg）再提升 10%。"
+          ],
+          "applications": [
+            "罐頭與金屬容器塗料",
+            "卷鋼工業塗層",
+            "五金工具烤漆",
+            "無氟耐磨工業漆。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-14",
+          "filename": "TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Fluo 300XF/TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Micro Powders",
+          "shortLabel": "Polyfluo 190 / Fluo 300",
+          "title": "Polyfluo 190 and Fluo 300 Abrasion Resistance Study",
+          "titleEn": "TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
+          "origin": "Product Performance Study - Polyfluo 190 and Fluo 300 Abrasion Resistance (Micro Powders, Inc.)",
+          "desc": "比較高密度聚乙烯/PTFE 複合微粉 Polyfluo 190 與 100% 純微粉 PTFE（Fluo 300）在工業塗料中對 Taber耐磨耗減重之性能與成本效益對比。",
+          "advantages": [
+            "Polyfluo 190 為微粉 PTFE 改質聚乙烯複合蠟（熔點 121–132°C，密度 0.99 g/cm³，平均粒徑 9.0–12.0 µm）；Fluo 300 為100% 純微粉 PTFE（熔點 >316°C，密度 2.20 g/cm³，平均粒徑 5.0–6.0 µm）。",
+            "Taber 耐磨測試數據：未加蠟空白組磨耗減重 14.3 mg；添加 0.5% Polyfluo 190 減重降至 10.8 mg；添加 1.0% Polyfluo 190 減重僅 7.8 mg，其耐磨減重改善效果顯著優於 1.0% Fluo 300（8.9 mg）。",
+            "最佳建議添加量約為 1.0%，Polyfluo 190 不僅耐磨耗性能超越純 PTFE 微粉，且因密度較低與聚乙烯複合特性，原料成本大幅降低。"
+          ],
+          "applications": [
+            "工業金屬塗漆",
+            "卷鋼塗料",
+            "罐頭塗層",
+            "熱固性粉末塗料",
+            "重防腐耐磨面漆。"
+          ]
+        },
+        {
+          "docId": "WAX-SING-15",
+          "filename": "TI MPI MicroTex 950 Performance Study EN 202504.pdf",
+          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Microtex 950/TI MPI MicroTex 950 Performance Study EN 202504.pdf",
+          "docType": "I 單一產品技術資料",
+          "lang": "EN (英文)",
+          "version": "202504",
+          "brand": "Micro Powders",
+          "shortLabel": "MicroTex 950 紋理防滑",
+          "title": "MicroTex® 950 Product Performance Study",
+          "titleEn": "TI MPI MicroTex 950 Performance Study EN 202504.pdf",
+          "origin": "Product Performance Study - MicroTex® 950 (Micro Powders, Inc. 2025, 5 pages)",
+          "desc": "評估無氟（PFAS-Free）改質聚烯烴織紋劑 MicroTex 950 在多種粉末塗料體系（Hybrid 環氧/聚酯、PE/TGIC、PE/HAA）中替代PTFE 織紋粉（如 Fluo 750TX）之消光、織紋形成與機械性能。",
+          "advantages": [
+            "改質聚烯烴材質，無氟環保，熔點 135–140°C，密度 1.22 g/cc（遠低於 PTFE 的 2.20 g/cc），最大粒徑 74 µm。",
+            "建議添加量為 4.0–6.0 wt%，在 200°C 烘烤 15 分鐘條件下，60° 光澤在 Hybrid 降至 5.3–10.9 GU，PE/TGIC 降至 4.0–9.5 GU，PE/HAA 降至 2.3–7.1 GU，成功形成均勻細緻砂紋外觀。",
+            "機械性能卓越：劃格密著性保持最佳 5B，正向/反向耐衝擊性達到 60–160 in-lb，錐軸彎曲（Mandrel Bend）100%通過，且熔融微粒流（Pellet Flow）穩定，提供優異邊角覆蓋保護。"
+          ],
+          "applications": [
+            "無氟環保粉末塗料（聚酯/TGIC",
+            "聚酯/HAA",
+            "環氧/聚酯混合型）",
+            "五金儀器砂紋塗裝",
+            "戶外建材鋁門窗防護塗層",
+            "金屬傢俱織紋烤漆。"
+          ]
+        }
+      ]
     }
   }
 };
+
 const TechState = {
   activeCategory: 'tyzor',
   activeSubTab: 'principles', // 'principles', 'catalog', 'applications', 'single'
