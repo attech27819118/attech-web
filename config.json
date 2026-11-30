@@ -143,6 +143,17 @@
     "brandName": "Others",
     "files": [
       {
+        "key": "kuller_polymer",
+        "jsonPath": "./json/kuller/polymer.json",
+        "titleZh": "Kuller 聚酯樹脂",
+        "titleEn": "Kuller Polyester Resin",
+        "categoryMap": {
+          "低分子量聚酯樹脂": "Low Molecular Weight Polyester Resin",
+          "改性多元醇": "Modified Polyols",
+          "高分子量聚酯樹脂": "High Molecular Weight Polyester Resin"
+        }
+      },
+      {
         "key": "polyester_resin",
         "jsonPath": "./json/others/polyester_resin.json",
         "titleZh": "聚酯樹脂",

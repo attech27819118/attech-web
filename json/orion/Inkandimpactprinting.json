@@ -1,31 +1,19 @@
 [
   {
+    "product_id": "orion_hiblack-890-6607fc",
     "product_name": "HIBLACK® 890",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "非水性噴墨油墨",
       "碳粉"
     ],
     "production_method": "HCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 1
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "264",
@@ -37,36 +25,30 @@
       "bet_surface_area": "270",
       "average_primary_particle_size_nm": "15"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      },
+      "toner": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-40l-ec5a59",
     "product_name": "HIBLACK® 40L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "249",
@@ -78,35 +60,29 @@
       "bet_surface_area": "118",
       "average_primary_particle_size_nm": "22"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-30-59831b",
     "product_name": "HIBLACK® 30",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "溶劑型液態油墨"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "245",
@@ -118,12 +94,17 @@
       "bet_surface_area": "110",
       "average_primary_particle_size_nm": "23"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-30l-8fedfd",
     "product_name": "HIBLACK® 30L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -132,24 +113,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "242",
@@ -161,12 +128,26 @@
       "bet_surface_area": "95",
       "average_primary_particle_size_nm": "24"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-21lb-958de5-2",
     "product_name": "HIBLACK® 21LB",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -174,24 +155,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "117",
@@ -202,12 +169,23 @@
       "bet_surface_area": "85",
       "average_primary_particle_size_nm": "26"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-20l-ab1688",
     "product_name": "HIBLACK® 20L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -215,24 +193,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "241",
@@ -244,36 +208,33 @@
       "bet_surface_area": "81",
       "average_primary_particle_size_nm": "28"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-20-414337",
     "product_name": "HIBLACK® 20",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "冷固性油墨",
       "水性液態油墨"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 1,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "241",
@@ -285,12 +246,20 @@
       "bet_surface_area": "79",
       "average_primary_particle_size_nm": "27"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "coldset": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-200l-35e551-2",
     "product_name": "HIBLACK® 200L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -298,24 +267,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "115",
@@ -326,12 +281,23 @@
       "bet_surface_area": "76",
       "average_primary_particle_size_nm": "28"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-5l-8f3569",
     "product_name": "HIBLACK® 5L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -339,24 +305,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 1,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "243",
@@ -368,36 +320,33 @@
       "bet_surface_area": "68",
       "average_primary_particle_size_nm": "30"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "coldset": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-10-7e4c3c",
     "product_name": "HIBLACK® 10",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "冷固性油墨",
       "水性液態油墨"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 1,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "238",
@@ -409,12 +358,20 @@
       "bet_surface_area": "66",
       "average_primary_particle_size_nm": "30"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "coldset": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-125l-9a5f30",
     "product_name": "HIBLACK® 125L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -426,24 +383,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 1,
-      "publication_gravure_inks": 1,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "92",
@@ -454,12 +397,35 @@
       "bet_surface_area": "58",
       "average_primary_particle_size_nm": "35"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "coldset": {
+        "featured": true
+      },
+      "publication_gravure_inks": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-160-a47906-2",
     "product_name": "HIBLACK® 160",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "冷固性油墨",
       "溶劑型液態油墨",
@@ -467,24 +433,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 1,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "60",
@@ -495,36 +447,33 @@
       "bet_surface_area": "36",
       "average_primary_particle_size_nm": "55"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "coldset": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-600-06368b-2",
     "product_name": "NEROX® 600",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "溶劑型液態油墨",
       "絲網印刷油墨"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "256",
@@ -536,12 +485,20 @@
       "bet_surface_area": "130",
       "average_primary_particle_size_nm": "22"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-605-588226-2",
     "product_name": "NEROX® 605",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -550,24 +507,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 1,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "138",
@@ -578,12 +521,26 @@
       "bet_surface_area": "118",
       "average_primary_particle_size_nm": "22"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-505-6b569c-2",
     "product_name": "NEROX® 505",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -591,24 +548,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "255",
@@ -620,12 +563,23 @@
       "bet_surface_area": "100",
       "average_primary_particle_size_nm": "24"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-555-1c3712",
     "product_name": "NEROX® 555",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -636,24 +590,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 1,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "130",
@@ -664,12 +604,32 @@
       "bet_surface_area": "94",
       "average_primary_particle_size_nm": "26"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-305-6028c8",
     "product_name": "NEROX® 305",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -679,24 +639,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "127",
@@ -707,12 +653,29 @@
       "bet_surface_area": "85",
       "average_primary_particle_size_nm": "28"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-545-2a1b52",
     "product_name": "NEROX® 545",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -722,24 +685,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "122",
@@ -750,12 +699,29 @@
       "bet_surface_area": "80",
       "average_primary_particle_size_nm": "29"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-3500-16bbb3",
     "product_name": "NEROX® 3500",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "溶劑型液態油墨",
@@ -765,24 +731,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 1,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "104",
@@ -793,12 +745,29 @@
       "bet_surface_area": "60",
       "average_primary_particle_size_nm": "31"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-2500-903159",
     "product_name": "NEROX® 2500",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "溶劑型液態油墨",
       "UV 固化油墨",
@@ -807,24 +776,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "90",
@@ -835,35 +790,35 @@
       "bet_surface_area": "50",
       "average_primary_particle_size_nm": "48"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      },
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-180iq-a6a99c",
     "product_name": "Nipex® 180IQ",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "水性噴墨油墨"
     ],
     "production_method": "HCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 1,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "273",
@@ -874,35 +829,26 @@
       "bet_surface_area": "260",
       "average_primary_particle_size_nm": "15"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "aquous_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-170iq-76dadf",
     "product_name": "Nipex® 170IQ",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "水性噴墨油墨"
     ],
     "production_method": "MCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 1,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "270",
@@ -913,35 +859,26 @@
       "bet_surface_area": "238",
       "average_primary_particle_size_nm": "17"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "aquous_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-160iq-da4af5",
     "product_name": "Nipex® 160IQ",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "水性噴墨油墨"
     ],
     "production_method": "MCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 1,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "263",
@@ -952,12 +889,17 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "20"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "aquous_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-150-504299",
     "product_name": "Nipex® 150",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "非水性噴墨油墨",
       "碳粉"
@@ -965,24 +907,10 @@
     "production_method": "RCG",
     "non_impact_printing_requirements": "•",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 1
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "volatile_matter_950c": "9.0",
@@ -992,12 +920,20 @@
       "bet_surface_area": "175",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      },
+      "toner": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-60-e766ca",
     "product_name": "Nipex® 60",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "非水性噴墨油墨",
       "碳粉"
@@ -1005,24 +941,10 @@
     "production_method": "RCF",
     "non_impact_printing_requirements": "•",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 1
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "244",
@@ -1033,12 +955,20 @@
       "bet_surface_area": "115",
       "average_primary_particle_size_nm": "21"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      },
+      "toner": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nipex-35-eb916b",
     "product_name": "Nipex® 35",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "非水性噴墨油墨",
       "碳粉"
@@ -1046,24 +976,10 @@
     "production_method": "LCF",
     "non_impact_printing_requirements": "•",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 1
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "236",
@@ -1074,37 +990,42 @@
       "bet_surface_area": "60",
       "average_primary_particle_size_nm": "31"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      },
+      "toner": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-u-d88b9b-2",
     "product_name": "PRINTEX® U",
     "brand_code": "orion",
+    "erp_no": "B124",
+    "category_letter": "B",
     "featured_categories": [
       "溶劑型液態油墨",
       "水性液態油墨",
       "絲網印刷油墨"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "RCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "246",
@@ -1116,22 +1037,23 @@
       "bet_surface_area": "92",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": "B124",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-45-dcebb4",
     "product_name": "PRINTEX® 45",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -1140,24 +1062,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 1,
-      "liquid_inks_solvent_based": 0,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 0,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "246",
@@ -1169,12 +1077,26 @@
       "bet_surface_area": "90",
       "average_primary_particle_size_nm": "26"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "publication_gravure_inks": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-35-6dd447",
     "product_name": "PRINTEX® 35",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -1185,24 +1107,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 1,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "236",
@@ -1214,12 +1122,32 @@
       "bet_surface_area": "60",
       "average_primary_particle_size_nm": "31"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "publication_gravure_inks": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-165-5f8eb7",
     "product_name": "PRINTEX® 165",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -1230,24 +1158,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 1,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "90",
@@ -1258,12 +1172,32 @@
       "bet_surface_area": "57",
       "average_primary_particle_size_nm": "35"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "publication_gravure_inks": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-25-00f8ba",
     "product_name": "PRINTEX® 25",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "熱固性油墨",
@@ -1273,24 +1207,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 1,
-      "coldset": 0,
-      "publication_gravure_inks": 1,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "230",
@@ -1302,12 +1222,29 @@
       "bet_surface_area": "48",
       "average_primary_particle_size_nm": "47"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "heatset": {
+        "featured": true
+      },
+      "publication_gravure_inks": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-4-2",
     "product_name": "SPECIAL BLACK 4",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "溶劑型液態油墨",
       "水性液態油墨",
@@ -1316,24 +1253,10 @@
     ],
     "production_method": "RCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "244",
@@ -1345,37 +1268,48 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-4a-2",
     "product_name": "SPECIAL BLACK 4A",
     "brand_code": "orion",
+    "erp_no": "B003",
+    "category_letter": "B",
     "featured_categories": [
       "溶劑型液態油墨",
       "水性液態油墨",
       "絲網印刷油墨"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "RCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 1,
-      "screen_inks": 1,
-      "uv_curing_inks": 0,
-      "uv_curing_inkjet_inks": 0,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "247",
@@ -1387,22 +1321,23 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": "B003",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "liquid_inks_water_based": {
+        "featured": true
+      },
+      "screen_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-550",
     "product_name": "SPECIAL BLACK 550",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "溶劑型液態油墨",
@@ -1411,24 +1346,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "247",
@@ -1440,12 +1361,26 @@
       "bet_surface_area": "112",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-350",
     "product_name": "SPECIAL BLACK 350",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "單張紙凸版油墨",
       "溶劑型液態油墨",
@@ -1454,24 +1389,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 1,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 0,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "232",
@@ -1483,12 +1404,26 @@
       "bet_surface_area": "62",
       "average_primary_particle_size_nm": "31"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "sheetfed_letterpress": {
+        "featured": true
+      },
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-250-2",
     "product_name": "SPECIAL BLACK 250",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "溶劑型液態油墨",
       "UV 固化油墨",
@@ -1497,24 +1432,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "sheetfed_letterpress": 0,
-      "heatset": 0,
-      "coldset": 0,
-      "publication_gravure_inks": 0,
-      "liquid_inks_solvent_based": 1,
-      "liquid_inks_water_based": 0,
-      "screen_inks": 0,
-      "uv_curing_inks": 1,
-      "uv_curing_inkjet_inks": 1,
-      "aquous_inkjet_inks": 0,
-      "non-aquous_inkjet_inks": 1,
-      "toner": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "220",
@@ -1526,7 +1447,19 @@
       "bet_surface_area": "48",
       "average_primary_particle_size_nm": "47"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "liquid_inks_solvent_based": {
+        "featured": true
+      },
+      "uv_curing_inks": {
+        "featured": true
+      },
+      "uv_curing_inkjet_inks": {
+        "featured": true
+      },
+      "non-aquous_inkjet_inks": {
+        "featured": true
+      }
+    }
   }
 ]

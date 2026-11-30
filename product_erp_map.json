@@ -1,877 +1,2466 @@
 {
-  "Unilink 4100": {
+  "dorfketal_unilink-4100": {
+    "product_id": "dorfketal_unilink-4100",
+    "brand_code": "dorfketal",
+    "product_name": "Unilink 4100",
     "erp_no": "A066",
-    "category_letter": "A",
-    "master_name": "Unilink 4100"
+    "composite_key": "dorfketal::unilink4100"
   },
-  "unilink 4100": {
-    "erp_no": "A066",
-    "category_letter": "A",
-    "master_name": "Unilink 4100"
-  },
-  "Unilink 4200": {
+  "dorfketal_unilink-4200": {
+    "product_id": "dorfketal_unilink-4200",
+    "brand_code": "dorfketal",
+    "product_name": "Unilink 4200",
     "erp_no": "A044",
-    "category_letter": "A",
-    "master_name": "Unilink 4200"
+    "composite_key": "dorfketal::unilink4200"
   },
-  "unilink 4200": {
-    "erp_no": "A044",
-    "category_letter": "A",
-    "master_name": "Unilink 4200"
-  },
-  "ClearLink 1000": {
+  "dorfketal_clearlink-1000": {
+    "product_id": "dorfketal_clearlink-1000",
+    "brand_code": "dorfketal",
+    "product_name": "ClearLink 1000",
     "erp_no": "A045",
-    "category_letter": "A",
-    "master_name": "Clearlink 1000"
+    "composite_key": "dorfketal::clearlink1000"
   },
-  "clearlink 1000": {
-    "erp_no": "A045",
-    "category_letter": "A",
-    "master_name": "Clearlink 1000"
-  },
-  "ClearLink 1080": {
+  "dorfketal_clearlink-1080": {
+    "product_id": "dorfketal_clearlink-1080",
+    "brand_code": "dorfketal",
+    "product_name": "ClearLink 1080",
     "erp_no": "A046",
-    "category_letter": "A",
-    "master_name": "Clearlink 1080"
+    "composite_key": "dorfketal::clearlink1080"
   },
-  "clearlink 1080": {
-    "erp_no": "A046",
-    "category_letter": "A",
-    "master_name": "Clearlink 1080"
+  "dorfketal_clearlink-1136": {
+    "product_id": "dorfketal_clearlink-1136",
+    "brand_code": "dorfketal",
+    "product_name": "Clearlink 1136",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::clearlink1136"
   },
-  "Unilink 1030": {
+  "dorfketal_unilink-1030": {
+    "product_id": "dorfketal_unilink-1030",
+    "brand_code": "dorfketal",
+    "product_name": "Unilink 1030",
     "erp_no": "A043",
-    "category_letter": "A",
-    "master_name": "Unilink 1030"
+    "composite_key": "dorfketal::unilink1030"
   },
-  "unilink 1030": {
-    "erp_no": "A043",
-    "category_letter": "A",
-    "master_name": "Unilink 1030"
+  "dorfketal_unilink-2000": {
+    "product_id": "dorfketal_unilink-2000",
+    "brand_code": "dorfketal",
+    "product_name": "Unilink 2000",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::unilink2000"
   },
-  "Tyzor AA 105": {
+  "dorfketal_tyzor-aa-105": {
+    "product_id": "dorfketal_tyzor-aa-105",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor AA 105",
     "erp_no": "A081",
-    "category_letter": "A",
-    "master_name": "Tyzor AA-105"
+    "composite_key": "dorfketal::tyzoraa105"
   },
-  "tyzor aa 105": {
+  "dorfketal_tyzor-9000": {
+    "product_id": "dorfketal_tyzor-9000",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 9000",
+    "erp_no": "A103",
+    "composite_key": "dorfketal::tyzor9000"
+  },
+  "dorfketal_px-3237": {
+    "product_id": "dorfketal_px-3237",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3237",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3237"
+  },
+  "dorfketal_px-3239": {
+    "product_id": "dorfketal_px-3239",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3239",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3239"
+  },
+  "dorfketal_px-3806": {
+    "product_id": "dorfketal_px-3806",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3806",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3806"
+  },
+  "dorfketal_px-3807": {
+    "product_id": "dorfketal_px-3807",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3807",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3807"
+  },
+  "dorfketal_px-3811": {
+    "product_id": "dorfketal_px-3811",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3811",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3811"
+  },
+  "dorfketal_px-3812": {
+    "product_id": "dorfketal_px-3812",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3812",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3812"
+  },
+  "dorfketal_px-3822": {
+    "product_id": "dorfketal_px-3822",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3822",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3822"
+  },
+  "dorfketal_px-3823": {
+    "product_id": "dorfketal_px-3823",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3823",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3823"
+  },
+  "dorfketal_px-3824": {
+    "product_id": "dorfketal_px-3824",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3824",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3824"
+  },
+  "dorfketal_px-3825": {
+    "product_id": "dorfketal_px-3825",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3825",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3825"
+  },
+  "dorfketal_px-3827": {
+    "product_id": "dorfketal_px-3827",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3827",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3827"
+  },
+  "dorfketal_px-3830": {
+    "product_id": "dorfketal_px-3830",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3830",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3830"
+  },
+  "dorfketal_px-3841": {
+    "product_id": "dorfketal_px-3841",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3841",
+    "erp_no": "A101",
+    "composite_key": "dorfketal::px3841"
+  },
+  "dorfketal_px-3843": {
+    "product_id": "dorfketal_px-3843",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3843",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3843"
+  },
+  "dorfketal_px-3845": {
+    "product_id": "dorfketal_px-3845",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3845",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3845"
+  },
+  "dorfketal_px-3846": {
+    "product_id": "dorfketal_px-3846",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3846",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3846"
+  },
+  "dorfketal_px-3847": {
+    "product_id": "dorfketal_px-3847",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3847",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3847"
+  },
+  "dorfketal_px-3849": {
+    "product_id": "dorfketal_px-3849",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3849",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3849"
+  },
+  "dorfketal_px-3861": {
+    "product_id": "dorfketal_px-3861",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3861",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3861"
+  },
+  "dorfketal_px-3862": {
+    "product_id": "dorfketal_px-3862",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3862",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3862"
+  },
+  "dorfketal_px-3863": {
+    "product_id": "dorfketal_px-3863",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3863",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3863"
+  },
+  "dorfketal_px-3864": {
+    "product_id": "dorfketal_px-3864",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3864",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3864"
+  },
+  "dorfketal_px-3865": {
+    "product_id": "dorfketal_px-3865",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3865",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3865"
+  },
+  "dorfketal_px-3871": {
+    "product_id": "dorfketal_px-3871",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3871",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3871"
+  },
+  "dorfketal_px-3872": {
+    "product_id": "dorfketal_px-3872",
+    "brand_code": "dorfketal",
+    "product_name": "PX 3872",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px3872"
+  },
+  "dorfketal_px-4005": {
+    "product_id": "dorfketal_px-4005",
+    "brand_code": "dorfketal",
+    "product_name": "PX 4005",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px4005"
+  },
+  "dorfketal_px-4006": {
+    "product_id": "dorfketal_px-4006",
+    "brand_code": "dorfketal",
+    "product_name": "PX 4006",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::px4006"
+  },
+  "dorfketal_tyzor-436": {
+    "product_id": "dorfketal_tyzor-436",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 436",
+    "erp_no": "A057",
+    "composite_key": "dorfketal::tyzor436"
+  },
+  "dorfketal_tyzor-ac-422": {
+    "product_id": "dorfketal_tyzor-ac-422",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor AC 422",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::tyzorac422"
+  },
+  "dorfketal_tyzor-pc-64": {
+    "product_id": "dorfketal_tyzor-pc-64",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor PC 64",
+    "erp_no": "A049",
+    "composite_key": "dorfketal::tyzorpc64"
+  },
+  "dorfketal_tyzor-btp": {
+    "product_id": "dorfketal_tyzor-btp",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor BTP",
+    "erp_no": "A048",
+    "composite_key": "dorfketal::tyzorbtp"
+  },
+  "dorfketal_tyzor-tnbt-lc": {
+    "product_id": "dorfketal_tyzor-tnbt-lc",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TnBT LC",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::tyzortnbtlc"
+  },
+  "dorfketal_tyzor-d-140": {
+    "product_id": "dorfketal_tyzor-d-140",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor D 140",
+    "erp_no": "A058",
+    "composite_key": "dorfketal::tyzord140"
+  },
+  "dorfketal_tyzor-9000-2": {
+    "product_id": "dorfketal_tyzor-9000-2",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 9000",
+    "erp_no": "A103",
+    "composite_key": "dorfketal::tyzor9000"
+  },
+  "dorfketal_tyzor-tnbt": {
+    "product_id": "dorfketal_tyzor-tnbt",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TnBT",
+    "erp_no": "A040",
+    "composite_key": "dorfketal::tyzortnbt"
+  },
+  "dorfketal_tyzor-tot": {
+    "product_id": "dorfketal_tyzor-tot",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TOT",
+    "erp_no": "A067",
+    "composite_key": "dorfketal::tyzortot"
+  },
+  "dorfketal_tyzor-tpt": {
+    "product_id": "dorfketal_tyzor-tpt",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TPT",
+    "erp_no": "A038",
+    "composite_key": "dorfketal::tyzortpt"
+  },
+  "dorfketal_tyzor-138-lc": {
+    "product_id": "dorfketal_tyzor-138-lc",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 138 LC",
+    "erp_no": "A104",
+    "composite_key": "dorfketal::tyzor138lc"
+  },
+  "dorfketal_tyzor-te": {
+    "product_id": "dorfketal_tyzor-te",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TE",
+    "erp_no": "A042",
+    "composite_key": "dorfketal::tyzorte"
+  },
+  "dorfketal_tyzor-la": {
+    "product_id": "dorfketal_tyzor-la",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor LA",
+    "erp_no": "A055",
+    "composite_key": "dorfketal::tyzorla"
+  },
+  "dorfketal_tyzor-tlf-11010": {
+    "product_id": "dorfketal_tyzor-tlf-11010",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor TLF 11010",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::tyzortlf11010"
+  },
+  "dorfketal_tyzor-726": {
+    "product_id": "dorfketal_tyzor-726",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 726",
+    "erp_no": "A052",
+    "composite_key": "dorfketal::tyzor726"
+  },
+  "dorfketal_tyzor-ke-6": {
+    "product_id": "dorfketal_tyzor-ke-6",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor KE 6",
+    "erp_no": "A102",
+    "composite_key": "dorfketal::tyzorke6"
+  },
+  "dorfketal_tyzor-217": {
+    "product_id": "dorfketal_tyzor-217",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 217",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::tyzor217"
+  },
+  "dorfketal_tyzor-aa-75": {
+    "product_id": "dorfketal_tyzor-aa-75",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor AA 75",
+    "erp_no": "A077",
+    "composite_key": "dorfketal::tyzoraa75"
+  },
+  "dorfketal_tyzor-aa-105-2": {
+    "product_id": "dorfketal_tyzor-aa-105-2",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor AA 105",
     "erp_no": "A081",
-    "category_letter": "A",
-    "master_name": "Tyzor AA-105"
+    "composite_key": "dorfketal::tyzoraa105"
   },
-  "Tyzor 9000": {
-    "erp_no": "A103",
-    "category_letter": "A",
-    "master_name": "Tyzor 9000"
-  },
-  "tyzor 9000": {
-    "erp_no": "A103",
-    "category_letter": "A",
-    "master_name": "Tyzor 9000"
-  },
-  "PX 3841": {
-    "erp_no": "A101",
-    "category_letter": "A",
-    "master_name": "PX-3841"
-  },
-  "px 3841": {
-    "erp_no": "A101",
-    "category_letter": "A",
-    "master_name": "PX-3841"
-  },
-  "Tyzor 436": {
-    "erp_no": "A057",
-    "category_letter": "A",
-    "master_name": "Tyzor Activate 436"
-  },
-  "tyzor 436": {
-    "erp_no": "A057",
-    "category_letter": "A",
-    "master_name": "Tyzor Activate 436"
-  },
-  "Tyzor PC 64": {
-    "erp_no": "A049",
-    "category_letter": "A",
-    "master_name": "Tyzor PC-64"
-  },
-  "tyzor pc 64": {
-    "erp_no": "A049",
-    "category_letter": "A",
-    "master_name": "Tyzor PC-64"
-  },
-  "Tyzor BTP": {
-    "erp_no": "A048",
-    "category_letter": "A",
-    "master_name": "Tyzor BTP"
-  },
-  "tyzor btp": {
-    "erp_no": "A048",
-    "category_letter": "A",
-    "master_name": "Tyzor BTP"
-  },
-  "Tyzor D 140": {
-    "erp_no": "A058",
-    "category_letter": "A",
-    "master_name": "Tyzor D-140"
-  },
-  "tyzor d 140": {
-    "erp_no": "A058",
-    "category_letter": "A",
-    "master_name": "Tyzor D-140"
-  },
-  "Tyzor TnBT": {
-    "erp_no": "A040",
-    "category_letter": "A",
-    "master_name": "Tyzor TnBT"
-  },
-  "tyzor tnbt": {
-    "erp_no": "A040",
-    "category_letter": "A",
-    "master_name": "Tyzor TnBT"
-  },
-  "Tyzor TOT": {
-    "erp_no": "A067",
-    "category_letter": "A",
-    "master_name": "Tyzor TOT"
-  },
-  "tyzor tot": {
-    "erp_no": "A067",
-    "category_letter": "A",
-    "master_name": "Tyzor TOT"
-  },
-  "Tyzor TPT": {
-    "erp_no": "A038",
-    "category_letter": "A",
-    "master_name": "Tyzor TPT"
-  },
-  "tyzor tpt": {
-    "erp_no": "A038",
-    "category_letter": "A",
-    "master_name": "Tyzor TPT"
-  },
-  "Tyzor TE": {
-    "erp_no": "A042",
-    "category_letter": "A",
-    "master_name": "Tyzor TE"
-  },
-  "tyzor te": {
-    "erp_no": "A042",
-    "category_letter": "A",
-    "master_name": "Tyzor TE"
-  },
-  "Tyzor LA": {
-    "erp_no": "A055",
-    "category_letter": "A",
-    "master_name": "Tyzor LA"
-  },
-  "tyzor la": {
-    "erp_no": "A055",
-    "category_letter": "A",
-    "master_name": "Tyzor LA"
-  },
-  "Tyzor 726": {
-    "erp_no": "A052",
-    "category_letter": "A",
-    "master_name": "Tyzor 726"
-  },
-  "tyzor 726": {
-    "erp_no": "A052",
-    "category_letter": "A",
-    "master_name": "Tyzor 726"
-  },
-  "Tyzor KE 6": {
-    "erp_no": "A102",
-    "category_letter": "A",
-    "master_name": "Tyzor KE 6"
-  },
-  "tyzor ke 6": {
-    "erp_no": "A102",
-    "category_letter": "A",
-    "master_name": "Tyzor KE 6"
-  },
-  "Tyzor AA 75": {
-    "erp_no": "A077",
-    "category_letter": "A",
-    "master_name": "Tyzor AA-75"
-  },
-  "tyzor aa 75": {
-    "erp_no": "A077",
-    "category_letter": "A",
-    "master_name": "Tyzor AA-75"
-  },
-  "Tyzor IAM": {
+  "dorfketal_tyzor-iam": {
+    "product_id": "dorfketal_tyzor-iam",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor IAM",
     "erp_no": "A050",
-    "category_letter": "A",
-    "master_name": "Tyzor IAM"
+    "composite_key": "dorfketal::tyzoriam"
   },
-  "tyzor iam": {
-    "erp_no": "A050",
-    "category_letter": "A",
-    "master_name": "Tyzor IAM"
-  },
-  "Tyzor GBA": {
+  "dorfketal_tyzor-gba": {
+    "product_id": "dorfketal_tyzor-gba",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor GBA",
     "erp_no": "A041",
-    "category_letter": "A",
-    "master_name": "Tyzor GBA"
+    "composite_key": "dorfketal::tyzorgba"
   },
-  "tyzor gba": {
-    "erp_no": "A041",
-    "category_letter": "A",
-    "master_name": "Tyzor GBA"
+  "dorfketal_tyzor-212": {
+    "product_id": "dorfketal_tyzor-212",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor 212",
+    "erp_no": "待編",
+    "composite_key": "dorfketal::tyzor212"
   },
-  "Tyzor NBZ": {
+  "dorfketal_tyzor-nbz": {
+    "product_id": "dorfketal_tyzor-nbz",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor NBZ",
     "erp_no": "A060",
-    "category_letter": "A",
-    "master_name": "Tyzor NBZ"
+    "composite_key": "dorfketal::tyzornbz"
   },
-  "tyzor nbz": {
-    "erp_no": "A060",
-    "category_letter": "A",
-    "master_name": "Tyzor NBZ"
-  },
-  "Tyzor NPZ": {
+  "dorfketal_tyzor-npz": {
+    "product_id": "dorfketal_tyzor-npz",
+    "brand_code": "dorfketal",
+    "product_name": "Tyzor NPZ",
     "erp_no": "A047",
-    "category_letter": "A",
-    "master_name": "Tyzor NPZ"
+    "composite_key": "dorfketal::tyzornpz"
   },
-  "tyzor npz": {
-    "erp_no": "A047",
-    "category_letter": "A",
-    "master_name": "Tyzor NPZ"
+  "kuller_rs-6059": {
+    "product_id": "kuller_rs-6059",
+    "brand_code": "kuller",
+    "product_name": "RS 6059",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6059"
   },
-  "MP-28AL": {
+  "kuller_rs-6067": {
+    "product_id": "kuller_rs-6067",
+    "brand_code": "kuller",
+    "product_name": "RS 6067",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6067"
+  },
+  "kuller_rs-6069": {
+    "product_id": "kuller_rs-6069",
+    "brand_code": "kuller",
+    "product_name": "RS 6069",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6069"
+  },
+  "kuller_rs-6073": {
+    "product_id": "kuller_rs-6073",
+    "brand_code": "kuller",
+    "product_name": "RS 6073",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6073"
+  },
+  "kuller_rs-6078": {
+    "product_id": "kuller_rs-6078",
+    "brand_code": "kuller",
+    "product_name": "RS 6078",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6078"
+  },
+  "kuller_rs-6131": {
+    "product_id": "kuller_rs-6131",
+    "brand_code": "kuller",
+    "product_name": "RS 6131",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6131"
+  },
+  "kuller_rs-6128": {
+    "product_id": "kuller_rs-6128",
+    "brand_code": "kuller",
+    "product_name": "RS 6128",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6128"
+  },
+  "kuller_rs-6119": {
+    "product_id": "kuller_rs-6119",
+    "brand_code": "kuller",
+    "product_name": "RS 6119",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6119"
+  },
+  "kuller_rs-6071": {
+    "product_id": "kuller_rs-6071",
+    "brand_code": "kuller",
+    "product_name": "RS 6071",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6071"
+  },
+  "kuller_rs-6108": {
+    "product_id": "kuller_rs-6108",
+    "brand_code": "kuller",
+    "product_name": "RS 6108",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6108"
+  },
+  "kuller_rs-6183": {
+    "product_id": "kuller_rs-6183",
+    "brand_code": "kuller",
+    "product_name": "RS 6183",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6183"
+  },
+  "kuller_rs-6184": {
+    "product_id": "kuller_rs-6184",
+    "brand_code": "kuller",
+    "product_name": "RS 6184",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6184"
+  },
+  "kuller_rs-6173": {
+    "product_id": "kuller_rs-6173",
+    "brand_code": "kuller",
+    "product_name": "RS 6173",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6173"
+  },
+  "kuller_rs-6193": {
+    "product_id": "kuller_rs-6193",
+    "brand_code": "kuller",
+    "product_name": "RS 6193",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6193"
+  },
+  "kuller_rs-6194": {
+    "product_id": "kuller_rs-6194",
+    "brand_code": "kuller",
+    "product_name": "RS 6194",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6194"
+  },
+  "kuller_rs-6195": {
+    "product_id": "kuller_rs-6195",
+    "brand_code": "kuller",
+    "product_name": "RS 6195",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6195"
+  },
+  "kuller_rs-6197": {
+    "product_id": "kuller_rs-6197",
+    "brand_code": "kuller",
+    "product_name": "RS 6197",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6197"
+  },
+  "kuller_rs-6198": {
+    "product_id": "kuller_rs-6198",
+    "brand_code": "kuller",
+    "product_name": "RS 6198",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6198"
+  },
+  "kuller_rs-6248": {
+    "product_id": "kuller_rs-6248",
+    "brand_code": "kuller",
+    "product_name": "RS 6248",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6248"
+  },
+  "kuller_rs-6168": {
+    "product_id": "kuller_rs-6168",
+    "brand_code": "kuller",
+    "product_name": "RS 6168",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6168"
+  },
+  "kuller_rs-6163": {
+    "product_id": "kuller_rs-6163",
+    "brand_code": "kuller",
+    "product_name": "RS 6163",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6163"
+  },
+  "kuller_rs-6164": {
+    "product_id": "kuller_rs-6164",
+    "brand_code": "kuller",
+    "product_name": "RS 6164",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6164"
+  },
+  "kuller_rs-6217": {
+    "product_id": "kuller_rs-6217",
+    "brand_code": "kuller",
+    "product_name": "RS 6217",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6217"
+  },
+  "kuller_rs-6227": {
+    "product_id": "kuller_rs-6227",
+    "brand_code": "kuller",
+    "product_name": "RS 6227",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6227"
+  },
+  "kuller_rs-6331": {
+    "product_id": "kuller_rs-6331",
+    "brand_code": "kuller",
+    "product_name": "RS 6331",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6331"
+  },
+  "kuller_rs-5806": {
+    "product_id": "kuller_rs-5806",
+    "brand_code": "kuller",
+    "product_name": "RS 5806",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs5806"
+  },
+  "kuller_rs-5807": {
+    "product_id": "kuller_rs-5807",
+    "brand_code": "kuller",
+    "product_name": "RS 5807",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs5807"
+  },
+  "kuller_rs-5800": {
+    "product_id": "kuller_rs-5800",
+    "brand_code": "kuller",
+    "product_name": "RS 5800",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs5800"
+  },
+  "kuller_rs-6204": {
+    "product_id": "kuller_rs-6204",
+    "brand_code": "kuller",
+    "product_name": "RS 6204",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6204"
+  },
+  "kuller_rs-6208": {
+    "product_id": "kuller_rs-6208",
+    "brand_code": "kuller",
+    "product_name": "RS 6208",
+    "erp_no": "待編",
+    "composite_key": "kuller::rs6208"
+  },
+  "kuller_cp-711": {
+    "product_id": "kuller_cp-711",
+    "brand_code": "kuller",
+    "product_name": "CP 711",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp711"
+  },
+  "kuller_cp-710": {
+    "product_id": "kuller_cp-710",
+    "brand_code": "kuller",
+    "product_name": "CP 710",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp710"
+  },
+  "kuller_cp-708": {
+    "product_id": "kuller_cp-708",
+    "brand_code": "kuller",
+    "product_name": "CP 708",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp708"
+  },
+  "kuller_cp-706": {
+    "product_id": "kuller_cp-706",
+    "brand_code": "kuller",
+    "product_name": "CP 706",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp706"
+  },
+  "kuller_cp-705": {
+    "product_id": "kuller_cp-705",
+    "brand_code": "kuller",
+    "product_name": "CP 705",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp705"
+  },
+  "kuller_cp-752": {
+    "product_id": "kuller_cp-752",
+    "brand_code": "kuller",
+    "product_name": "CP 752",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp752"
+  },
+  "kuller_cp-712": {
+    "product_id": "kuller_cp-712",
+    "brand_code": "kuller",
+    "product_name": "CP 712",
+    "erp_no": "待編",
+    "composite_key": "kuller::cp712"
+  },
+  "mpi_mp-28al": {
+    "product_id": "mpi_mp-28al",
+    "brand_code": "mpi",
+    "product_name": "MP-28AL",
     "erp_no": "E185",
-    "category_letter": "E",
-    "master_name": "MP-28AL"
+    "composite_key": "mpi::mp28al"
   },
-  "mp-28al": {
-    "erp_no": "E185",
-    "category_letter": "E",
-    "master_name": "MP-28AL"
+  "mpi_mp-28al-xf": {
+    "product_id": "mpi_mp-28al-xf",
+    "brand_code": "mpi",
+    "product_name": "MP-28AL-XF",
+    "erp_no": "待編",
+    "composite_key": "mpi::mp28alxf"
   },
-  "MPP-611AL": {
+  "mpi_mp-28al-g": {
+    "product_id": "mpi_mp-28al-g",
+    "brand_code": "mpi",
+    "product_name": "MP-28AL-G",
+    "erp_no": "待編",
+    "composite_key": "mpi::mp28alg"
+  },
+  "mpi_mpp-611al": {
+    "product_id": "mpi_mpp-611al",
+    "brand_code": "mpi",
+    "product_name": "MPP-611AL",
     "erp_no": "E203",
-    "category_letter": "E",
-    "master_name": "MPP-611AL"
+    "composite_key": "mpi::mpp611al"
   },
-  "mpp-611al": {
-    "erp_no": "E203",
-    "category_letter": "E",
-    "master_name": "MPP-611AL"
+  "mpi_mpp-620al-xf": {
+    "product_id": "mpi_mpp-620al-xf",
+    "brand_code": "mpi",
+    "product_name": "MPP-620AL-XF",
+    "erp_no": "待編",
+    "composite_key": "mpi::mpp620alxf"
   },
-  "MicroKlear 418AL": {
+  "mpi_microklear-418al": {
+    "product_id": "mpi_microklear-418al",
+    "brand_code": "mpi",
+    "product_name": "MicroKlear 418AL",
     "erp_no": "E201",
-    "category_letter": "E",
-    "master_name": "MicroKlear 418 AL"
+    "composite_key": "mpi::microklear418al"
   },
-  "microklear 418al": {
-    "erp_no": "E201",
-    "category_letter": "E",
-    "master_name": "MicroKlear 418 AL"
-  },
-  "Superslip 6515AL": {
+  "mpi_superslip-6515al": {
+    "product_id": "mpi_superslip-6515al",
+    "brand_code": "mpi",
+    "product_name": "Superslip 6515AL",
     "erp_no": "E220",
-    "category_letter": "E",
-    "master_name": "Superslip 6515 AL"
+    "composite_key": "mpi::superslip6515al"
   },
-  "superslip 6515al": {
-    "erp_no": "E220",
-    "category_letter": "E",
-    "master_name": "Superslip 6515 AL"
-  },
-  "PolyGlide 1226XF": {
+  "mpi_polyglide-1226xf": {
+    "product_id": "mpi_polyglide-1226xf",
+    "brand_code": "mpi",
+    "product_name": "PolyGlide 1226XF",
     "erp_no": "E168",
-    "category_letter": "E",
-    "master_name": "PolyGlide 1226 XF"
+    "composite_key": "mpi::polyglide1226xf"
   },
-  "polyglide 1226xf": {
-    "erp_no": "E168",
-    "category_letter": "E",
-    "master_name": "PolyGlide 1226 XF"
+  "mpi_superglide-1231": {
+    "product_id": "mpi_superglide-1231",
+    "brand_code": "mpi",
+    "product_name": "SuperGlide 1231",
+    "erp_no": "待編",
+    "composite_key": "mpi::superglide1231"
   },
-  "MP-22VF": {
+  "mpi_polytuf-1229": {
+    "product_id": "mpi_polytuf-1229",
+    "brand_code": "mpi",
+    "product_name": "PolyTuf 1229",
+    "erp_no": "待編",
+    "composite_key": "mpi::polytuf1229"
+  },
+  "mpi_spherex-200": {
+    "product_id": "mpi_spherex-200",
+    "brand_code": "mpi",
+    "product_name": "Spherex 200",
+    "erp_no": "待編",
+    "composite_key": "mpi::spherex200"
+  },
+  "mpi_spherex-200xf": {
+    "product_id": "mpi_spherex-200xf",
+    "brand_code": "mpi",
+    "product_name": "Spherex 200XF",
+    "erp_no": "待編",
+    "composite_key": "mpi::spherex200xf"
+  },
+  "mpi_mp-22vf": {
+    "product_id": "mpi_mp-22vf",
+    "brand_code": "mpi",
+    "product_name": "MP-22VF",
     "erp_no": "E115",
-    "category_letter": "E",
-    "master_name": "MP-22VF"
+    "composite_key": "mpi::mp22vf"
   },
-  "mp-22vf": {
-    "erp_no": "E115",
-    "category_letter": "E",
-    "master_name": "MP-22VF"
-  },
-  "MP-22XF": {
+  "mpi_mp-22xf": {
+    "product_id": "mpi_mp-22xf",
+    "brand_code": "mpi",
+    "product_name": "MP-22XF",
     "erp_no": "E116",
-    "category_letter": "E",
-    "master_name": "MP-22XF"
+    "composite_key": "mpi::mp22xf"
   },
-  "mp-22xf": {
-    "erp_no": "E116",
-    "category_letter": "E",
-    "master_name": "MP-22XF"
-  },
-  "MPP-611XF": {
+  "mpi_mpp-611xf": {
+    "product_id": "mpi_mpp-611xf",
+    "brand_code": "mpi",
+    "product_name": "MPP-611XF",
     "erp_no": "E204",
-    "category_letter": "E",
-    "master_name": "MPP-611 XF"
+    "composite_key": "mpi::mpp611xf"
   },
-  "mpp-611xf": {
-    "erp_no": "E204",
-    "category_letter": "E",
-    "master_name": "MPP-611 XF"
-  },
-  "MPP-620VF": {
+  "mpi_mpp-620vf": {
+    "product_id": "mpi_mpp-620vf",
+    "brand_code": "mpi",
+    "product_name": "MPP-620VF",
     "erp_no": "E120",
-    "category_letter": "E",
-    "master_name": "MPP-620VF"
+    "composite_key": "mpi::mpp620vf"
   },
-  "mpp-620vf": {
-    "erp_no": "E120",
-    "category_letter": "E",
-    "master_name": "MPP-620VF"
-  },
-  "MPP-620XF": {
+  "mpi_mpp-620xf": {
+    "product_id": "mpi_mpp-620xf",
+    "brand_code": "mpi",
+    "product_name": "MPP-620XF",
     "erp_no": "E121",
-    "category_letter": "E",
-    "master_name": "MPP-620XF"
+    "composite_key": "mpi::mpp620xf"
   },
-  "mpp-620xf": {
-    "erp_no": "E121",
-    "category_letter": "E",
-    "master_name": "MPP-620XF"
-  },
-  "MPP-635VF": {
+  "mpi_mpp-635vf": {
+    "product_id": "mpi_mpp-635vf",
+    "brand_code": "mpi",
+    "product_name": "MPP-635VF",
     "erp_no": "E190",
-    "category_letter": "E",
-    "master_name": "MPP-635 VF"
+    "composite_key": "mpi::mpp635vf"
   },
-  "mpp-635vf": {
-    "erp_no": "E190",
-    "category_letter": "E",
-    "master_name": "MPP-635 VF"
-  },
-  "PropylMatte 31": {
+  "mpi_propylmatte-31": {
+    "product_id": "mpi_propylmatte-31",
+    "brand_code": "mpi",
+    "product_name": "PropylMatte 31",
     "erp_no": "E140",
-    "category_letter": "E",
-    "master_name": "Propylmatte 31"
+    "composite_key": "mpi::propylmatte31"
   },
-  "propylmatte 31": {
-    "erp_no": "E140",
-    "category_letter": "E",
-    "master_name": "Propylmatte 31"
-  },
-  "Micropro 400": {
+  "mpi_micropro-400": {
+    "product_id": "mpi_micropro-400",
+    "brand_code": "mpi",
+    "product_name": "Micropro 400",
     "erp_no": "E131",
-    "category_letter": "E",
-    "master_name": "Micropro 400"
+    "composite_key": "mpi::micropro400"
   },
-  "micropro 400": {
-    "erp_no": "E131",
-    "category_letter": "E",
-    "master_name": "Micropro 400"
-  },
-  "Micromide 520": {
+  "mpi_micromide-520": {
+    "product_id": "mpi_micromide-520",
+    "brand_code": "mpi",
+    "product_name": "Micromide 520",
     "erp_no": "E137",
-    "category_letter": "E",
-    "master_name": "Micromide 520"
+    "composite_key": "mpi::micromide520"
   },
-  "micromide 520": {
-    "erp_no": "E137",
-    "category_letter": "E",
-    "master_name": "Micromide 520"
-  },
-  "MicroTouch 800XF": {
+  "mpi_microtouch-800xf": {
+    "product_id": "mpi_microtouch-800xf",
+    "brand_code": "mpi",
+    "product_name": "MicroTouch 800XF",
     "erp_no": "E147",
-    "category_letter": "E",
-    "master_name": "MicroTouch 800 XF"
+    "composite_key": "mpi::microtouch800xf"
   },
-  "microtouch 800xf": {
-    "erp_no": "E147",
-    "category_letter": "E",
-    "master_name": "MicroTouch 800 XF"
-  },
-  "MicroTouch 800F": {
+  "mpi_microtouch-800f": {
+    "product_id": "mpi_microtouch-800f",
+    "brand_code": "mpi",
+    "product_name": "MicroTouch 800F",
     "erp_no": "E145",
-    "category_letter": "E",
-    "master_name": "MicroTouch 800F"
+    "composite_key": "mpi::microtouch800f"
   },
-  "microtouch 800f": {
-    "erp_no": "E145",
-    "category_letter": "E",
-    "master_name": "MicroTouch 800F"
-  },
-  "MicroTex 580": {
+  "mpi_microtex-580": {
+    "product_id": "mpi_microtex-580",
+    "brand_code": "mpi",
+    "product_name": "MicroTex 580",
     "erp_no": "E138",
-    "category_letter": "E",
-    "master_name": "Microtex 580"
+    "composite_key": "mpi::microtex580"
   },
-  "microtex 580": {
-    "erp_no": "E138",
-    "category_letter": "E",
-    "master_name": "Microtex 580"
-  },
-  "MicroTex 950": {
+  "mpi_microtex-950": {
+    "product_id": "mpi_microtex-950",
+    "brand_code": "mpi",
+    "product_name": "MicroTex 950",
     "erp_no": "E142",
-    "category_letter": "E",
-    "master_name": "MicroTex 950"
+    "composite_key": "mpi::microtex950"
   },
-  "microtex 950": {
-    "erp_no": "E142",
-    "category_letter": "E",
-    "master_name": "MicroTex 950"
+  "mpi_microtex-975": {
+    "product_id": "mpi_microtex-975",
+    "brand_code": "mpi",
+    "product_name": "MicroTex 975",
+    "erp_no": "待編",
+    "composite_key": "mpi::microtex975"
   },
-  "PropylTex 100S": {
+  "mpi_graphshield-730": {
+    "product_id": "mpi_graphshield-730",
+    "brand_code": "mpi",
+    "product_name": "GraphShield 730",
+    "erp_no": "待編",
+    "composite_key": "mpi::graphshield730"
+  },
+  "mpi_propyltex-100s": {
+    "product_id": "mpi_propyltex-100s",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 100S",
     "erp_no": "E122",
-    "category_letter": "E",
-    "master_name": "PropylTex 100S"
+    "composite_key": "mpi::propyltex100s"
   },
-  "propyltex 100s": {
-    "erp_no": "E122",
-    "category_letter": "E",
-    "master_name": "PropylTex 100S"
-  },
-  "PropylTex 140S": {
+  "mpi_propyltex-140s": {
+    "product_id": "mpi_propyltex-140s",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 140S",
     "erp_no": "E123",
-    "category_letter": "E",
-    "master_name": "PropylTex 140S"
+    "composite_key": "mpi::propyltex140s"
   },
-  "propyltex 140s": {
-    "erp_no": "E123",
-    "category_letter": "E",
-    "master_name": "PropylTex 140S"
-  },
-  "PropylTex 200S": {
+  "mpi_propyltex-200s": {
+    "product_id": "mpi_propyltex-200s",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 200S",
     "erp_no": "E124",
-    "category_letter": "E",
-    "master_name": "PropylTex 200S"
+    "composite_key": "mpi::propyltex200s"
   },
-  "propyltex 200s": {
-    "erp_no": "E124",
-    "category_letter": "E",
-    "master_name": "PropylTex 200S"
-  },
-  "PropylTex 200SF": {
+  "mpi_propyltex-200sf": {
+    "product_id": "mpi_propyltex-200sf",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 200SF",
     "erp_no": "E125",
-    "category_letter": "E",
-    "master_name": "PropylTex 200SF"
+    "composite_key": "mpi::propyltex200sf"
   },
-  "propyltex 200sf": {
-    "erp_no": "E125",
-    "category_letter": "E",
-    "master_name": "PropylTex 200SF"
-  },
-  "PropylTex 270S": {
+  "mpi_propyltex-270s": {
+    "product_id": "mpi_propyltex-270s",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 270S",
     "erp_no": "E126",
-    "category_letter": "E",
-    "master_name": "PropylTex 270S"
+    "composite_key": "mpi::propyltex270s"
   },
-  "propyltex 270s": {
-    "erp_no": "E126",
-    "category_letter": "E",
-    "master_name": "PropylTex 270S"
+  "mpi_propyltex-270s-1518": {
+    "product_id": "mpi_propyltex-270s-1518",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 270S-1518",
+    "erp_no": "待編",
+    "composite_key": "mpi::propyltex270s1518"
   },
-  "PropylTex 325S": {
+  "mpi_propyltex-325s": {
+    "product_id": "mpi_propyltex-325s",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 325S",
     "erp_no": "E127",
-    "category_letter": "E",
-    "master_name": "PropylTex 325S"
+    "composite_key": "mpi::propyltex325s"
   },
-  "propyltex 325s": {
-    "erp_no": "E127",
-    "category_letter": "E",
-    "master_name": "PropylTex 325S"
-  },
-  "PropylTex 50": {
+  "mpi_propyltex-50": {
+    "product_id": "mpi_propyltex-50",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 50",
     "erp_no": "E128",
-    "category_letter": "E",
-    "master_name": "PropylTex 50"
+    "composite_key": "mpi::propyltex50"
   },
-  "propyltex 50": {
-    "erp_no": "E128",
-    "category_letter": "E",
-    "master_name": "PropylTex 50"
-  },
-  "PropylTex 20": {
+  "mpi_propyltex-20": {
+    "product_id": "mpi_propyltex-20",
+    "brand_code": "mpi",
+    "product_name": "PropylTex 20",
     "erp_no": "E129",
-    "category_letter": "E",
-    "master_name": "PropylTex 20"
+    "composite_key": "mpi::propyltex20"
   },
-  "propyltex 20": {
-    "erp_no": "E129",
-    "category_letter": "E",
-    "master_name": "PropylTex 20"
+  "mpi_nylotex-50": {
+    "product_id": "mpi_nylotex-50",
+    "brand_code": "mpi",
+    "product_name": "NyloTex 50",
+    "erp_no": "待編",
+    "composite_key": "mpi::nylotex50"
   },
-  "MicroKlear 116": {
+  "mpi_nylotex-100": {
+    "product_id": "mpi_nylotex-100",
+    "brand_code": "mpi",
+    "product_name": "NyloTex 100",
+    "erp_no": "待編",
+    "composite_key": "mpi::nylotex100"
+  },
+  "mpi_nylotex-140": {
+    "product_id": "mpi_nylotex-140",
+    "brand_code": "mpi",
+    "product_name": "NyloTex 140",
+    "erp_no": "待編",
+    "composite_key": "mpi::nylotex140"
+  },
+  "mpi_nylotex-200": {
+    "product_id": "mpi_nylotex-200",
+    "brand_code": "mpi",
+    "product_name": "NyloTex 200",
+    "erp_no": "待編",
+    "composite_key": "mpi::nylotex200"
+  },
+  "mpi_microklear-116": {
+    "product_id": "mpi_microklear-116",
+    "brand_code": "mpi",
+    "product_name": "MicroKlear 116",
     "erp_no": "E130",
-    "category_letter": "E",
-    "master_name": "MicroKlear 116"
+    "composite_key": "mpi::microklear116"
   },
-  "microklear 116": {
-    "erp_no": "E130",
-    "category_letter": "E",
-    "master_name": "MicroKlear 116"
-  },
-  "MicroKlear 418": {
+  "mpi_microklear-418": {
+    "product_id": "mpi_microklear-418",
+    "brand_code": "mpi",
+    "product_name": "MicroKlear 418",
     "erp_no": "E200",
-    "category_letter": "E",
-    "master_name": "MicroKlear 418"
+    "composite_key": "mpi::microklear418"
   },
-  "microklear 418": {
-    "erp_no": "E200",
-    "category_letter": "E",
-    "master_name": "MicroKlear 418"
-  },
-  "PropylMatte 31HD": {
+  "mpi_propylmatte-31hd": {
+    "product_id": "mpi_propylmatte-31hd",
+    "brand_code": "mpi",
+    "product_name": "PropylMatte 31HD",
     "erp_no": "E141",
-    "category_letter": "E",
-    "master_name": "Propylmatte 31 HD"
+    "composite_key": "mpi::propylmatte31hd"
   },
-  "propylmatte 31hd": {
-    "erp_no": "E141",
-    "category_letter": "E",
-    "master_name": "Propylmatte 31 HD"
-  },
-  "Micropro 440W": {
+  "mpi_micropro-440w": {
+    "product_id": "mpi_micropro-440w",
+    "brand_code": "mpi",
+    "product_name": "Micropro 440W",
     "erp_no": "E132",
-    "category_letter": "E",
-    "master_name": "Micropro 440W"
+    "composite_key": "mpi::micropro440w"
   },
-  "micropro 440w": {
-    "erp_no": "E132",
-    "category_letter": "E",
-    "master_name": "Micropro 440W"
+  "mpi_aquapoly-511": {
+    "product_id": "mpi_aquapoly-511",
+    "brand_code": "mpi",
+    "product_name": "AquaPoly 511",
+    "erp_no": "待編",
+    "composite_key": "mpi::aquapoly511"
   },
-  "Polysilk 750": {
+  "mpi_aquapoly-250": {
+    "product_id": "mpi_aquapoly-250",
+    "brand_code": "mpi",
+    "product_name": "AquaPoly 250",
+    "erp_no": "待編",
+    "composite_key": "mpi::aquapoly250"
+  },
+  "mpi_polysilk-750": {
+    "product_id": "mpi_polysilk-750",
+    "brand_code": "mpi",
+    "product_name": "Polysilk 750",
     "erp_no": "E175",
-    "category_letter": "E",
-    "master_name": "Polysilk 750"
+    "composite_key": "mpi::polysilk750"
   },
-  "polysilk 750": {
-    "erp_no": "E175",
-    "category_letter": "E",
-    "master_name": "Polysilk 750"
-  },
-  "MicroMatte 1415-EZ": {
+  "mpi_micromatte-1415-ez": {
+    "product_id": "mpi_micromatte-1415-ez",
+    "brand_code": "mpi",
+    "product_name": "MicroMatte 1415-EZ",
     "erp_no": "E136",
-    "category_letter": "E",
-    "master_name": "MicroMatte 1415 EZ"
+    "composite_key": "mpi::micromatte1415ez"
   },
-  "micromatte 1415-ez": {
-    "erp_no": "E136",
-    "category_letter": "E",
-    "master_name": "MicroMatte 1415 EZ"
-  },
-  "AquaBead 519": {
+  "mpi_aquabead-519": {
+    "product_id": "mpi_aquabead-519",
+    "brand_code": "mpi",
+    "product_name": "AquaBead 519",
     "erp_no": "E180",
-    "category_letter": "E",
-    "master_name": "Aquabead 519"
+    "composite_key": "mpi::aquabead519"
   },
-  "aquabead 519": {
-    "erp_no": "E180",
-    "category_letter": "E",
-    "master_name": "Aquabead 519"
+  "orion_colour-black-fw-171": {
+    "product_id": "orion_colour-black-fw-171",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 171",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw171"
   },
-  "COLOUR BLACK FW 310": {
+  "orion_colour-black-fw-255": {
+    "product_id": "orion_colour-black-fw-255",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 255",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw255"
+  },
+  "orion_colour-black-fw-310": {
+    "product_id": "orion_colour-black-fw-310",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 310",
     "erp_no": "B005",
-    "category_letter": "B",
-    "master_name": "Colour Black  FW 310 碳黑"
+    "composite_key": "orion::colourblackfw310"
   },
-  "colour black fw 310": {
-    "erp_no": "B005",
-    "category_letter": "B",
-    "master_name": "Colour Black  FW 310 碳黑"
-  },
-  "COLOUR BLACK FW 200": {
+  "orion_colour-black-fw-200": {
+    "product_id": "orion_colour-black-fw-200",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 200",
     "erp_no": "B001",
-    "category_letter": "B",
-    "master_name": "Colour Black FW200 碳黑"
+    "composite_key": "orion::colourblackfw200"
   },
-  "colour black fw 200": {
-    "erp_no": "B001",
-    "category_letter": "B",
-    "master_name": "Colour Black FW200 碳黑"
+  "orion_colour-black-fw-2": {
+    "product_id": "orion_colour-black-fw-2",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 2",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw2"
   },
-  "COLOUR BLACK S 160": {
+  "orion_colour-black-fw-285": {
+    "product_id": "orion_colour-black-fw-285",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 285",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw285"
+  },
+  "orion_colour-black-fw-1": {
+    "product_id": "orion_colour-black-fw-1",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 1",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw1"
+  },
+  "orion_colour-black-fw-18": {
+    "product_id": "orion_colour-black-fw-18",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK FW 18",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblackfw18"
+  },
+  "orion_colour-black-s-170": {
+    "product_id": "orion_colour-black-s-170",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK S 170",
+    "erp_no": "待編",
+    "composite_key": "orion::colourblacks170"
+  },
+  "orion_colour-black-s-160": {
+    "product_id": "orion_colour-black-s-160",
+    "brand_code": "orion",
+    "product_name": "COLOUR BLACK S 160",
     "erp_no": "B004",
-    "category_letter": "B",
-    "master_name": "Colour Black  S160 碳黑"
+    "composite_key": "orion::colourblacks160"
   },
-  "colour black s 160": {
-    "erp_no": "B004",
-    "category_letter": "B",
-    "master_name": "Colour Black  S160 碳黑"
+  "orion_printex-95-ca0697": {
+    "product_id": "orion_printex-95-ca0697",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 95",
+    "erp_no": "待編",
+    "composite_key": "orion::printex95"
   },
-  "LAMP BLACK 101": {
+  "orion_hiblack-930l-5e615a": {
+    "product_id": "orion_hiblack-930l-5e615a",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 930L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack930l"
+  },
+  "orion_hiblack-600l-ef05e2": {
+    "product_id": "orion_hiblack-600l-ef05e2",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 600L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack600l"
+  },
+  "orion_hiblack-21lb-958de5": {
+    "product_id": "orion_hiblack-21lb-958de5",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 21LB",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack21lb"
+  },
+  "orion_hiblack-200l-35e551": {
+    "product_id": "orion_hiblack-200l-35e551",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 200L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack200l"
+  },
+  "orion_hiblack-160-a47906": {
+    "product_id": "orion_hiblack-160-a47906",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 160",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack160"
+  },
+  "orion_lamp-black-101": {
+    "product_id": "orion_lamp-black-101",
+    "brand_code": "orion",
+    "product_name": "LAMP BLACK 101",
     "erp_no": "B045",
-    "category_letter": "B",
-    "master_name": "Lamp Black 101 碳黑"
+    "composite_key": "orion::lampblack101"
   },
-  "lamp black 101": {
-    "erp_no": "B045",
-    "category_letter": "B",
-    "master_name": "Lamp Black 101 碳黑"
+  "orion_nerox-600-06368b": {
+    "product_id": "orion_nerox-600-06368b",
+    "brand_code": "orion",
+    "product_name": "NEROX® 600",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox600"
   },
-  "PRINTEX® U": {
+  "orion_nerox-605-588226": {
+    "product_id": "orion_nerox-605-588226",
+    "brand_code": "orion",
+    "product_name": "NEROX® 605",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox605"
+  },
+  "orion_nerox-505-6b569c": {
+    "product_id": "orion_nerox-505-6b569c",
+    "brand_code": "orion",
+    "product_name": "NEROX® 505",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox505"
+  },
+  "orion_nerox-510-8f447e": {
+    "product_id": "orion_nerox-510-8f447e",
+    "brand_code": "orion",
+    "product_name": "NEROX® 510",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox510"
+  },
+  "orion_nerox-1000-0cfc1f": {
+    "product_id": "orion_nerox-1000-0cfc1f",
+    "brand_code": "orion",
+    "product_name": "NEROX® 1000",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox1000"
+  },
+  "orion_printex-xe2-b-d0e72e": {
+    "product_id": "orion_printex-xe2-b-d0e72e",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® XE2 B",
+    "erp_no": "待編",
+    "composite_key": "orion::printexxe2b"
+  },
+  "orion_printex-kappa-50-e3d938": {
+    "product_id": "orion_printex-kappa-50-e3d938",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® KAPPA 50",
+    "erp_no": "待編",
+    "composite_key": "orion::printexkappa50"
+  },
+  "orion_printex-kappa-20-f9df90": {
+    "product_id": "orion_printex-kappa-20-f9df90",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® KAPPA 20",
+    "erp_no": "待編",
+    "composite_key": "orion::printexkappa20"
+  },
+  "orion_printex-l-1b1395": {
+    "product_id": "orion_printex-l-1b1395",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® L",
+    "erp_no": "待編",
+    "composite_key": "orion::printexl"
+  },
+  "orion_printex-u-d88b9b": {
+    "product_id": "orion_printex-u-d88b9b",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® U",
     "erp_no": "B124",
-    "category_letter": "B",
-    "master_name": "Printex U 色素碳黑"
+    "composite_key": "orion::printexu"
   },
-  "printex® u": {
+  "orion_printex-v-dcdb86": {
+    "product_id": "orion_printex-v-dcdb86",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® V",
+    "erp_no": "B132",
+    "composite_key": "orion::printexv"
+  },
+  "orion_printex-200-a26e73": {
+    "product_id": "orion_printex-200-a26e73",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 200",
+    "erp_no": "待編",
+    "composite_key": "orion::printex200"
+  },
+  "orion_printex-300-bc54e3": {
+    "product_id": "orion_printex-300-bc54e3",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 300",
+    "erp_no": "待編",
+    "composite_key": "orion::printex300"
+  },
+  "orion_printex-g-df1b85": {
+    "product_id": "orion_printex-g-df1b85",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® G",
+    "erp_no": "待編",
+    "composite_key": "orion::printexg"
+  },
+  "orion_special-black-6": {
+    "product_id": "orion_special-black-6",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 6",
+    "erp_no": "B002",
+    "composite_key": "orion::specialblack6"
+  },
+  "orion_special-black-5": {
+    "product_id": "orion_special-black-5",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 5",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack5"
+  },
+  "orion_special-black-4": {
+    "product_id": "orion_special-black-4",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 4",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack4"
+  },
+  "orion_special-black-4a": {
+    "product_id": "orion_special-black-4a",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 4A",
+    "erp_no": "B003",
+    "composite_key": "orion::specialblack4a"
+  },
+  "orion_special-black-250": {
+    "product_id": "orion_special-black-250",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 250",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack250"
+  },
+  "orion_special-black-100": {
+    "product_id": "orion_special-black-100",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 100",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack100"
+  },
+  "orion_xpb-700": {
+    "product_id": "orion_xpb-700",
+    "brand_code": "orion",
+    "product_name": "XPB 700",
+    "erp_no": "待編",
+    "composite_key": "orion::xpb700"
+  },
+  "orion_xpb-685": {
+    "product_id": "orion_xpb-685",
+    "brand_code": "orion",
+    "product_name": "XPB 685",
+    "erp_no": "待編",
+    "composite_key": "orion::xpb685"
+  },
+  "orion_xpb-650": {
+    "product_id": "orion_xpb-650",
+    "brand_code": "orion",
+    "product_name": "XPB 650",
+    "erp_no": "待編",
+    "composite_key": "orion::xpb650"
+  },
+  "orion_hiblack-890-6607fc": {
+    "product_id": "orion_hiblack-890-6607fc",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 890",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack890"
+  },
+  "orion_hiblack-40l-ec5a59": {
+    "product_id": "orion_hiblack-40l-ec5a59",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 40L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack40l"
+  },
+  "orion_hiblack-30-59831b": {
+    "product_id": "orion_hiblack-30-59831b",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 30",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack30"
+  },
+  "orion_hiblack-30l-8fedfd": {
+    "product_id": "orion_hiblack-30l-8fedfd",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 30L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack30l"
+  },
+  "orion_hiblack-21lb-958de5-2": {
+    "product_id": "orion_hiblack-21lb-958de5-2",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 21LB",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack21lb"
+  },
+  "orion_hiblack-20l-ab1688": {
+    "product_id": "orion_hiblack-20l-ab1688",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 20L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack20l"
+  },
+  "orion_hiblack-20-414337": {
+    "product_id": "orion_hiblack-20-414337",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 20",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack20"
+  },
+  "orion_hiblack-200l-35e551-2": {
+    "product_id": "orion_hiblack-200l-35e551-2",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 200L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack200l"
+  },
+  "orion_hiblack-5l-8f3569": {
+    "product_id": "orion_hiblack-5l-8f3569",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 5L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack5l"
+  },
+  "orion_hiblack-10-7e4c3c": {
+    "product_id": "orion_hiblack-10-7e4c3c",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 10",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack10"
+  },
+  "orion_hiblack-125l-9a5f30": {
+    "product_id": "orion_hiblack-125l-9a5f30",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 125L",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack125l"
+  },
+  "orion_hiblack-160-a47906-2": {
+    "product_id": "orion_hiblack-160-a47906-2",
+    "brand_code": "orion",
+    "product_name": "HIBLACK® 160",
+    "erp_no": "待編",
+    "composite_key": "orion::hiblack160"
+  },
+  "orion_nerox-600-06368b-2": {
+    "product_id": "orion_nerox-600-06368b-2",
+    "brand_code": "orion",
+    "product_name": "NEROX® 600",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox600"
+  },
+  "orion_nerox-605-588226-2": {
+    "product_id": "orion_nerox-605-588226-2",
+    "brand_code": "orion",
+    "product_name": "NEROX® 605",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox605"
+  },
+  "orion_nerox-505-6b569c-2": {
+    "product_id": "orion_nerox-505-6b569c-2",
+    "brand_code": "orion",
+    "product_name": "NEROX® 505",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox505"
+  },
+  "orion_nerox-555-1c3712": {
+    "product_id": "orion_nerox-555-1c3712",
+    "brand_code": "orion",
+    "product_name": "NEROX® 555",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox555"
+  },
+  "orion_nerox-305-6028c8": {
+    "product_id": "orion_nerox-305-6028c8",
+    "brand_code": "orion",
+    "product_name": "NEROX® 305",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox305"
+  },
+  "orion_nerox-545-2a1b52": {
+    "product_id": "orion_nerox-545-2a1b52",
+    "brand_code": "orion",
+    "product_name": "NEROX® 545",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox545"
+  },
+  "orion_nerox-3500-16bbb3": {
+    "product_id": "orion_nerox-3500-16bbb3",
+    "brand_code": "orion",
+    "product_name": "NEROX® 3500",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox3500"
+  },
+  "orion_nerox-2500-903159": {
+    "product_id": "orion_nerox-2500-903159",
+    "brand_code": "orion",
+    "product_name": "NEROX® 2500",
+    "erp_no": "待編",
+    "composite_key": "orion::nerox2500"
+  },
+  "orion_nipex-180iq-a6a99c": {
+    "product_id": "orion_nipex-180iq-a6a99c",
+    "brand_code": "orion",
+    "product_name": "Nipex® 180IQ",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex180iq"
+  },
+  "orion_nipex-170iq-76dadf": {
+    "product_id": "orion_nipex-170iq-76dadf",
+    "brand_code": "orion",
+    "product_name": "Nipex® 170IQ",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex170iq"
+  },
+  "orion_nipex-160iq-da4af5": {
+    "product_id": "orion_nipex-160iq-da4af5",
+    "brand_code": "orion",
+    "product_name": "Nipex® 160IQ",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex160iq"
+  },
+  "orion_nipex-150-504299": {
+    "product_id": "orion_nipex-150-504299",
+    "brand_code": "orion",
+    "product_name": "Nipex® 150",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex150"
+  },
+  "orion_nipex-60-e766ca": {
+    "product_id": "orion_nipex-60-e766ca",
+    "brand_code": "orion",
+    "product_name": "Nipex® 60",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex60"
+  },
+  "orion_nipex-35-eb916b": {
+    "product_id": "orion_nipex-35-eb916b",
+    "brand_code": "orion",
+    "product_name": "Nipex® 35",
+    "erp_no": "待編",
+    "composite_key": "orion::nipex35"
+  },
+  "orion_printex-u-d88b9b-2": {
+    "product_id": "orion_printex-u-d88b9b-2",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® U",
     "erp_no": "B124",
-    "category_letter": "B",
-    "master_name": "Printex U 色素碳黑"
+    "composite_key": "orion::printexu"
   },
-  "PRINTEX® V": {
-    "erp_no": "B132",
-    "category_letter": "B",
-    "master_name": "Printex V 色素碳黑"
+  "orion_printex-45-dcebb4": {
+    "product_id": "orion_printex-45-dcebb4",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 45",
+    "erp_no": "待編",
+    "composite_key": "orion::printex45"
   },
-  "printex® v": {
-    "erp_no": "B132",
-    "category_letter": "B",
-    "master_name": "Printex V 色素碳黑"
+  "orion_printex-35-6dd447": {
+    "product_id": "orion_printex-35-6dd447",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 35",
+    "erp_no": "待編",
+    "composite_key": "orion::printex35"
   },
-  "SPECIAL BLACK 6": {
-    "erp_no": "B002",
-    "category_letter": "B",
-    "master_name": "Special Black 6 碳黑"
+  "orion_printex-165-5f8eb7": {
+    "product_id": "orion_printex-165-5f8eb7",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 165",
+    "erp_no": "待編",
+    "composite_key": "orion::printex165"
   },
-  "special black 6": {
-    "erp_no": "B002",
-    "category_letter": "B",
-    "master_name": "Special Black 6 碳黑"
+  "orion_printex-25-00f8ba": {
+    "product_id": "orion_printex-25-00f8ba",
+    "brand_code": "orion",
+    "product_name": "PRINTEX® 25",
+    "erp_no": "待編",
+    "composite_key": "orion::printex25"
   },
-  "SPECIAL BLACK 4A": {
+  "orion_special-black-4-2": {
+    "product_id": "orion_special-black-4-2",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 4",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack4"
+  },
+  "orion_special-black-4a-2": {
+    "product_id": "orion_special-black-4a-2",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 4A",
     "erp_no": "B003",
-    "category_letter": "B",
-    "master_name": "Special Black 4A 碳黑"
+    "composite_key": "orion::specialblack4a"
   },
-  "special black 4a": {
-    "erp_no": "B003",
-    "category_letter": "B",
-    "master_name": "Special Black 4A 碳黑"
+  "orion_special-black-550": {
+    "product_id": "orion_special-black-550",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 550",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack550"
   },
-  "LTW": {
+  "orion_special-black-350": {
+    "product_id": "orion_special-black-350",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 350",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack350"
+  },
+  "orion_special-black-250-2": {
+    "product_id": "orion_special-black-250-2",
+    "brand_code": "orion",
+    "product_name": "SPECIAL BLACK 250",
+    "erp_no": "待編",
+    "composite_key": "orion::specialblack250"
+  },
+  "others_at-194": {
+    "product_id": "others_at-194",
+    "brand_code": "others",
+    "product_name": "AT 194",
+    "erp_no": "待編",
+    "composite_key": "others::at194"
+  },
+  "others_ltw": {
+    "product_id": "others_ltw",
+    "brand_code": "others",
+    "product_name": "LTW",
     "erp_no": "C005",
-    "category_letter": "C",
-    "master_name": "TEGO AddBond LTW"
+    "composite_key": "others::ltw"
   },
-  "ltw": {
-    "erp_no": "C005",
-    "category_letter": "C",
-    "master_name": "TEGO AddBond LTW"
-  },
-  "LTH": {
+  "others_lth": {
+    "product_id": "others_lth",
+    "brand_code": "others",
+    "product_name": "LTH",
     "erp_no": "C006",
-    "category_letter": "C",
-    "master_name": "TEGO AddBond LTH"
+    "composite_key": "others::lth"
   },
-  "lth": {
-    "erp_no": "C006",
-    "category_letter": "C",
-    "master_name": "TEGO AddBond LTH"
-  },
-  "SK": {
+  "others_sk": {
+    "product_id": "others_sk",
+    "brand_code": "others",
+    "product_name": "SK",
     "erp_no": "C002",
-    "category_letter": "C",
-    "master_name": "TEGO® VariPlus  SK"
+    "composite_key": "others::sk"
   },
-  "sk": {
-    "erp_no": "C002",
-    "category_letter": "C",
-    "master_name": "TEGO® VariPlus  SK"
-  },
-  "SN 81": {
+  "others_sn-81": {
+    "product_id": "others_sn-81",
+    "brand_code": "others",
+    "product_name": "SN 81",
     "erp_no": "C056",
-    "category_letter": "C",
-    "master_name": "SN-81 醛酮樹脂"
+    "composite_key": "others::sn81"
   },
-  "sn 81": {
-    "erp_no": "C056",
-    "category_letter": "C",
-    "master_name": "SN-81 醛酮樹脂"
-  },
-  "SN 221": {
+  "others_sn-221": {
+    "product_id": "others_sn-221",
+    "brand_code": "others",
+    "product_name": "SN 221",
     "erp_no": "C054",
-    "category_letter": "C",
-    "master_name": "SN-221 醛酮樹脂"
+    "composite_key": "others::sn221"
   },
-  "sn 221": {
-    "erp_no": "C054",
-    "category_letter": "C",
-    "master_name": "SN-221 醛酮樹脂"
+  "others_sa-207": {
+    "product_id": "others_sa-207",
+    "brand_code": "others",
+    "product_name": "SA 207",
+    "erp_no": "待編",
+    "composite_key": "others::sa207"
   },
-  "SA 501": {
+  "others_sa-2072": {
+    "product_id": "others_sa-2072",
+    "brand_code": "others",
+    "product_name": "SA 2072",
+    "erp_no": "待編",
+    "composite_key": "others::sa2072"
+  },
+  "others_sa-208": {
+    "product_id": "others_sa-208",
+    "brand_code": "others",
+    "product_name": "SA 208",
+    "erp_no": "待編",
+    "composite_key": "others::sa208"
+  },
+  "others_k7212": {
+    "product_id": "others_k7212",
+    "brand_code": "others",
+    "product_name": "K7212",
+    "erp_no": "待編",
+    "composite_key": "others::k7212"
+  },
+  "others_k7217-a": {
+    "product_id": "others_k7217-a",
+    "brand_code": "others",
+    "product_name": "K7217 A",
+    "erp_no": "待編",
+    "composite_key": "others::k7217a"
+  },
+  "others_k7216": {
+    "product_id": "others_k7216",
+    "brand_code": "others",
+    "product_name": "K7216",
+    "erp_no": "待編",
+    "composite_key": "others::k7216"
+  },
+  "others_k7215": {
+    "product_id": "others_k7215",
+    "brand_code": "others",
+    "product_name": "K7215",
+    "erp_no": "待編",
+    "composite_key": "others::k7215"
+  },
+  "others_k7921": {
+    "product_id": "others_k7921",
+    "brand_code": "others",
+    "product_name": "K7921",
+    "erp_no": "待編",
+    "composite_key": "others::k7921"
+  },
+  "others_k7922": {
+    "product_id": "others_k7922",
+    "brand_code": "others",
+    "product_name": "K7922",
+    "erp_no": "待編",
+    "composite_key": "others::k7922"
+  },
+  "others_k7923": {
+    "product_id": "others_k7923",
+    "brand_code": "others",
+    "product_name": "K7923",
+    "erp_no": "待編",
+    "composite_key": "others::k7923"
+  },
+  "others_sa-501": {
+    "product_id": "others_sa-501",
+    "brand_code": "others",
+    "product_name": "SA 501",
     "erp_no": "E075",
-    "category_letter": "E",
-    "master_name": "SA 501 粉體塗料助劑"
+    "composite_key": "others::sa501"
   },
-  "sa 501": {
-    "erp_no": "E075",
-    "category_letter": "E",
-    "master_name": "SA 501 粉體塗料助劑"
+  "others_cpp-901": {
+    "product_id": "others_cpp-901",
+    "brand_code": "others",
+    "product_name": "CPP 901",
+    "erp_no": "待編",
+    "composite_key": "others::cpp901"
   },
-  "MP 45": {
+  "others_cpp-902": {
+    "product_id": "others_cpp-902",
+    "brand_code": "others",
+    "product_name": "CPP 902",
+    "erp_no": "待編",
+    "composite_key": "others::cpp902"
+  },
+  "others_cpp-903": {
+    "product_id": "others_cpp-903",
+    "brand_code": "others",
+    "product_name": "CPP 903",
+    "erp_no": "待編",
+    "composite_key": "others::cpp903"
+  },
+  "others_mp-45": {
+    "product_id": "others_mp-45",
+    "brand_code": "others",
+    "product_name": "MP 45",
     "erp_no": "C010",
-    "category_letter": "C",
-    "master_name": "氯醚樹脂 MP 45"
+    "composite_key": "others::mp45"
   },
-  "mp 45": {
-    "erp_no": "C010",
-    "category_letter": "C",
-    "master_name": "氯醚樹脂 MP 45"
-  },
-  "馬林酸樹脂 1303": {
+  "others_1303-37c33f": {
+    "product_id": "others_1303-37c33f",
+    "brand_code": "others",
+    "product_name": "馬林酸樹脂 1303",
     "erp_no": "C034",
-    "category_letter": "C",
-    "master_name": "馬林酸樹脂1303"
+    "composite_key": "others::馬林酸樹脂1303"
   },
-  "馬林酸樹脂 1305": {
+  "others_1305-1950bd": {
+    "product_id": "others_1305-1950bd",
+    "brand_code": "others",
+    "product_name": "馬林酸樹脂 1305",
     "erp_no": "C060",
-    "category_letter": "C",
-    "master_name": "馬林酸樹脂1305"
+    "composite_key": "others::馬林酸樹脂1305"
   },
-  "馬林酸樹脂 1307": {
+  "others_1307-8becc0": {
+    "product_id": "others_1307-8becc0",
+    "brand_code": "others",
+    "product_name": "馬林酸樹脂 1307",
     "erp_no": "C035",
-    "category_letter": "C",
-    "master_name": "馬林酸樹脂1307"
+    "composite_key": "others::馬林酸樹脂1307"
   },
-  "醇溶型馬林酸樹脂 MP-130": {
+  "others_m2000a-30d915": {
+    "product_id": "others_m2000a-30d915",
+    "brand_code": "others",
+    "product_name": "改質馬林酸樹脂 M2000A",
+    "erp_no": "待編",
+    "composite_key": "others::改質馬林酸樹脂m2000a"
+  },
+  "others_mp-130-e41921": {
+    "product_id": "others_mp-130-e41921",
+    "brand_code": "others",
+    "product_name": "醇溶型馬林酸樹脂 MP-130",
     "erp_no": "C061",
-    "category_letter": "C",
-    "master_name": "馬林酸樹脂 MP-130"
+    "composite_key": "others::醇溶型馬林酸樹脂mp130"
   },
-  "醇溶型馬林酸樹脂 mp-130": {
-    "erp_no": "C061",
-    "category_letter": "C",
-    "master_name": "馬林酸樹脂 MP-130"
+  "others_mp-150-016dba": {
+    "product_id": "others_mp-150-016dba",
+    "brand_code": "others",
+    "product_name": "醇溶型馬林酸樹脂 MP-150",
+    "erp_no": "待編",
+    "composite_key": "others::醇溶型馬林酸樹脂mp150"
   },
-  "Acematt OK 412": {
+  "others_mg-85s-01c3e9": {
+    "product_id": "others_mg-85s-01c3e9",
+    "brand_code": "others",
+    "product_name": "酯化松香 MG-85S",
+    "erp_no": "待編",
+    "composite_key": "others::酯化松香mg85s"
+  },
+  "others_mg-90s-fe01aa": {
+    "product_id": "others_mg-90s-fe01aa",
+    "brand_code": "others",
+    "product_name": "酯化松香 MG-90S",
+    "erp_no": "待編",
+    "composite_key": "others::酯化松香mg90s"
+  },
+  "others_mp-100-7fddc4": {
+    "product_id": "others_mp-100-7fddc4",
+    "brand_code": "others",
+    "product_name": "松香季戊四醇酯 MP-100",
+    "erp_no": "待編",
+    "composite_key": "others::松香季戊四醇酯mp100"
+  },
+  "others_mrg-1105-fef614": {
+    "product_id": "others_mrg-1105-fef614",
+    "brand_code": "others",
+    "product_name": "松香改質馬林酸樹脂 MRG-1105",
+    "erp_no": "待編",
+    "composite_key": "others::松香改質馬林酸樹脂mrg1105"
+  },
+  "others_mrg-1205-a238bb": {
+    "product_id": "others_mrg-1205-a238bb",
+    "brand_code": "others",
+    "product_name": "松香改質馬林酸樹脂 MRG-1205",
+    "erp_no": "待編",
+    "composite_key": "others::松香改質馬林酸樹脂mrg1205"
+  },
+  "others_mrp-115-e194ce": {
+    "product_id": "others_mrp-115-e194ce",
+    "brand_code": "others",
+    "product_name": "松香改質馬林酸樹脂 MRP-115",
+    "erp_no": "待編",
+    "composite_key": "others::松香改質馬林酸樹脂mrp115"
+  },
+  "others_mrp-125-c7eabe": {
+    "product_id": "others_mrp-125-c7eabe",
+    "brand_code": "others",
+    "product_name": "松香改質馬林酸樹脂 MRP-125",
+    "erp_no": "待編",
+    "composite_key": "others::松香改質馬林酸樹脂mrp125"
+  },
+  "others_acematt-ok-412": {
+    "product_id": "others_acematt-ok-412",
+    "brand_code": "others",
+    "product_name": "Acematt OK 412",
     "erp_no": "D003",
-    "category_letter": "D",
-    "master_name": "Acematt OK 412  消光粉"
+    "composite_key": "others::acemattok412"
   },
-  "acematt ok 412": {
-    "erp_no": "D003",
-    "category_letter": "D",
-    "master_name": "Acematt OK 412  消光粉"
-  },
-  "Acematt OK 500": {
+  "others_acematt-ok-500": {
+    "product_id": "others_acematt-ok-500",
+    "brand_code": "others",
+    "product_name": "Acematt OK 500",
     "erp_no": "D004",
-    "category_letter": "D",
-    "master_name": "Acematt OK 500   消光粉"
+    "composite_key": "others::acemattok500"
   },
-  "acematt ok 500": {
-    "erp_no": "D004",
-    "category_letter": "D",
-    "master_name": "Acematt OK 500   消光粉"
-  },
-  "Acematt OK 520": {
+  "others_acematt-ok-520": {
+    "product_id": "others_acematt-ok-520",
+    "brand_code": "others",
+    "product_name": "Acematt OK 520",
     "erp_no": "D005",
-    "category_letter": "D",
-    "master_name": "Acematt OK 520   消光粉"
+    "composite_key": "others::acemattok520"
   },
-  "acematt ok 520": {
-    "erp_no": "D005",
-    "category_letter": "D",
-    "master_name": "Acematt OK 520   消光粉"
-  },
-  "Acematt OK 607": {
+  "others_acematt-ok-607": {
+    "product_id": "others_acematt-ok-607",
+    "brand_code": "others",
+    "product_name": "Acematt OK 607",
     "erp_no": "D013",
-    "category_letter": "D",
-    "master_name": "Acematt OK 607   消光粉"
+    "composite_key": "others::acemattok607"
   },
-  "acematt ok 607": {
-    "erp_no": "D013",
-    "category_letter": "D",
-    "master_name": "Acematt OK 607   消光粉"
-  },
-  "Acematt TS 100": {
+  "others_acematt-ts-100": {
+    "product_id": "others_acematt-ts-100",
+    "brand_code": "others",
+    "product_name": "Acematt TS 100",
     "erp_no": "D006",
-    "category_letter": "D",
-    "master_name": "Acematt TS 100   消光粉"
+    "composite_key": "others::acemattts100"
   },
-  "acematt ts 100": {
-    "erp_no": "D006",
-    "category_letter": "D",
-    "master_name": "Acematt TS 100   消光粉"
+  "others_aerosil-tt-600": {
+    "product_id": "others_aerosil-tt-600",
+    "brand_code": "others",
+    "product_name": "Aerosil TT 600",
+    "erp_no": "待編",
+    "composite_key": "others::aerosiltt600"
   },
-  "Matt S390": {
+  "others_matt-s390": {
+    "product_id": "others_matt-s390",
+    "brand_code": "others",
+    "product_name": "Matt S390",
     "erp_no": "D018",
-    "category_letter": "D",
-    "master_name": "OSCMATT S390 消光粉"
+    "composite_key": "others::matts390"
   },
-  "matt s390": {
-    "erp_no": "D018",
-    "category_letter": "D",
-    "master_name": "OSCMATT S390 消光粉"
+  "others_rs-6217": {
+    "product_id": "others_rs-6217",
+    "brand_code": "others",
+    "product_name": "RS 6217",
+    "erp_no": "待編",
+    "composite_key": "others::rs6217"
   },
-  "DAMO-T": {
+  "others_rs-6227": {
+    "product_id": "others_rs-6227",
+    "brand_code": "others",
+    "product_name": "RS 6227",
+    "erp_no": "待編",
+    "composite_key": "others::rs6227"
+  },
+  "others_rs-6331": {
+    "product_id": "others_rs-6331",
+    "brand_code": "others",
+    "product_name": "RS 6331",
+    "erp_no": "待編",
+    "composite_key": "others::rs6331"
+  },
+  "others_rs-5806": {
+    "product_id": "others_rs-5806",
+    "brand_code": "others",
+    "product_name": "RS 5806",
+    "erp_no": "待編",
+    "composite_key": "others::rs5806"
+  },
+  "others_rs-5807": {
+    "product_id": "others_rs-5807",
+    "brand_code": "others",
+    "product_name": "RS 5807",
+    "erp_no": "待編",
+    "composite_key": "others::rs5807"
+  },
+  "others_rs-5800": {
+    "product_id": "others_rs-5800",
+    "brand_code": "others",
+    "product_name": "RS 5800",
+    "erp_no": "待編",
+    "composite_key": "others::rs5800"
+  },
+  "others_rs-6059": {
+    "product_id": "others_rs-6059",
+    "brand_code": "others",
+    "product_name": "RS 6059",
+    "erp_no": "待編",
+    "composite_key": "others::rs6059"
+  },
+  "others_rs-6067": {
+    "product_id": "others_rs-6067",
+    "brand_code": "others",
+    "product_name": "RS 6067",
+    "erp_no": "待編",
+    "composite_key": "others::rs6067"
+  },
+  "others_rs-6069": {
+    "product_id": "others_rs-6069",
+    "brand_code": "others",
+    "product_name": "RS 6069",
+    "erp_no": "待編",
+    "composite_key": "others::rs6069"
+  },
+  "others_rs-6073": {
+    "product_id": "others_rs-6073",
+    "brand_code": "others",
+    "product_name": "RS 6073",
+    "erp_no": "待編",
+    "composite_key": "others::rs6073"
+  },
+  "others_rs-6078": {
+    "product_id": "others_rs-6078",
+    "brand_code": "others",
+    "product_name": "RS 6078",
+    "erp_no": "待編",
+    "composite_key": "others::rs6078"
+  },
+  "others_rs-6131": {
+    "product_id": "others_rs-6131",
+    "brand_code": "others",
+    "product_name": "RS 6131",
+    "erp_no": "待編",
+    "composite_key": "others::rs6131"
+  },
+  "others_rs-6128": {
+    "product_id": "others_rs-6128",
+    "brand_code": "others",
+    "product_name": "RS 6128",
+    "erp_no": "待編",
+    "composite_key": "others::rs6128"
+  },
+  "others_rs-6119": {
+    "product_id": "others_rs-6119",
+    "brand_code": "others",
+    "product_name": "RS 6119",
+    "erp_no": "待編",
+    "composite_key": "others::rs6119"
+  },
+  "others_rs-6071": {
+    "product_id": "others_rs-6071",
+    "brand_code": "others",
+    "product_name": "RS 6071",
+    "erp_no": "待編",
+    "composite_key": "others::rs6071"
+  },
+  "others_rs-6108": {
+    "product_id": "others_rs-6108",
+    "brand_code": "others",
+    "product_name": "RS 6108",
+    "erp_no": "待編",
+    "composite_key": "others::rs6108"
+  },
+  "others_rs-6183": {
+    "product_id": "others_rs-6183",
+    "brand_code": "others",
+    "product_name": "RS 6183",
+    "erp_no": "待編",
+    "composite_key": "others::rs6183"
+  },
+  "others_rs-6184": {
+    "product_id": "others_rs-6184",
+    "brand_code": "others",
+    "product_name": "RS 6184",
+    "erp_no": "待編",
+    "composite_key": "others::rs6184"
+  },
+  "others_rs-6173": {
+    "product_id": "others_rs-6173",
+    "brand_code": "others",
+    "product_name": "RS 6173",
+    "erp_no": "待編",
+    "composite_key": "others::rs6173"
+  },
+  "others_rs-6193": {
+    "product_id": "others_rs-6193",
+    "brand_code": "others",
+    "product_name": "RS 6193",
+    "erp_no": "待編",
+    "composite_key": "others::rs6193"
+  },
+  "others_rs-6194": {
+    "product_id": "others_rs-6194",
+    "brand_code": "others",
+    "product_name": "RS 6194",
+    "erp_no": "待編",
+    "composite_key": "others::rs6194"
+  },
+  "others_rs-6195": {
+    "product_id": "others_rs-6195",
+    "brand_code": "others",
+    "product_name": "RS 6195",
+    "erp_no": "待編",
+    "composite_key": "others::rs6195"
+  },
+  "others_rs-6197": {
+    "product_id": "others_rs-6197",
+    "brand_code": "others",
+    "product_name": "RS 6197",
+    "erp_no": "待編",
+    "composite_key": "others::rs6197"
+  },
+  "others_rs-6198": {
+    "product_id": "others_rs-6198",
+    "brand_code": "others",
+    "product_name": "RS 6198",
+    "erp_no": "待編",
+    "composite_key": "others::rs6198"
+  },
+  "others_rs-6248": {
+    "product_id": "others_rs-6248",
+    "brand_code": "others",
+    "product_name": "RS 6248",
+    "erp_no": "待編",
+    "composite_key": "others::rs6248"
+  },
+  "others_rs-6168": {
+    "product_id": "others_rs-6168",
+    "brand_code": "others",
+    "product_name": "RS 6168",
+    "erp_no": "待編",
+    "composite_key": "others::rs6168"
+  },
+  "others_rs-6163": {
+    "product_id": "others_rs-6163",
+    "brand_code": "others",
+    "product_name": "RS 6163",
+    "erp_no": "待編",
+    "composite_key": "others::rs6163"
+  },
+  "others_rs-6164": {
+    "product_id": "others_rs-6164",
+    "brand_code": "others",
+    "product_name": "RS 6164",
+    "erp_no": "待編",
+    "composite_key": "others::rs6164"
+  },
+  "others_rs-6059-2": {
+    "product_id": "others_rs-6059-2",
+    "brand_code": "others",
+    "product_name": "RS 6059",
+    "erp_no": "待編",
+    "composite_key": "others::rs6059"
+  },
+  "others_rs-6067-2": {
+    "product_id": "others_rs-6067-2",
+    "brand_code": "others",
+    "product_name": "RS 6067",
+    "erp_no": "待編",
+    "composite_key": "others::rs6067"
+  },
+  "others_rs-6069-2": {
+    "product_id": "others_rs-6069-2",
+    "brand_code": "others",
+    "product_name": "RS 6069",
+    "erp_no": "待編",
+    "composite_key": "others::rs6069"
+  },
+  "others_rs-6073-2": {
+    "product_id": "others_rs-6073-2",
+    "brand_code": "others",
+    "product_name": "RS 6073",
+    "erp_no": "待編",
+    "composite_key": "others::rs6073"
+  },
+  "others_rs-6078-2": {
+    "product_id": "others_rs-6078-2",
+    "brand_code": "others",
+    "product_name": "RS 6078",
+    "erp_no": "待編",
+    "composite_key": "others::rs6078"
+  },
+  "others_rs-6131-2": {
+    "product_id": "others_rs-6131-2",
+    "brand_code": "others",
+    "product_name": "RS 6131",
+    "erp_no": "待編",
+    "composite_key": "others::rs6131"
+  },
+  "others_rs-6128-2": {
+    "product_id": "others_rs-6128-2",
+    "brand_code": "others",
+    "product_name": "RS 6128",
+    "erp_no": "待編",
+    "composite_key": "others::rs6128"
+  },
+  "others_rs-6119-2": {
+    "product_id": "others_rs-6119-2",
+    "brand_code": "others",
+    "product_name": "RS 6119",
+    "erp_no": "待編",
+    "composite_key": "others::rs6119"
+  },
+  "others_rs-6071-2": {
+    "product_id": "others_rs-6071-2",
+    "brand_code": "others",
+    "product_name": "RS 6071",
+    "erp_no": "待編",
+    "composite_key": "others::rs6071"
+  },
+  "others_rs-6108-2": {
+    "product_id": "others_rs-6108-2",
+    "brand_code": "others",
+    "product_name": "RS 6108",
+    "erp_no": "待編",
+    "composite_key": "others::rs6108"
+  },
+  "others_rs-6183-2": {
+    "product_id": "others_rs-6183-2",
+    "brand_code": "others",
+    "product_name": "RS 6183",
+    "erp_no": "待編",
+    "composite_key": "others::rs6183"
+  },
+  "others_rs-6184-2": {
+    "product_id": "others_rs-6184-2",
+    "brand_code": "others",
+    "product_name": "RS 6184",
+    "erp_no": "待編",
+    "composite_key": "others::rs6184"
+  },
+  "others_rs-6173-2": {
+    "product_id": "others_rs-6173-2",
+    "brand_code": "others",
+    "product_name": "RS 6173",
+    "erp_no": "待編",
+    "composite_key": "others::rs6173"
+  },
+  "others_rs-6193-2": {
+    "product_id": "others_rs-6193-2",
+    "brand_code": "others",
+    "product_name": "RS 6193",
+    "erp_no": "待編",
+    "composite_key": "others::rs6193"
+  },
+  "others_rs-6194-2": {
+    "product_id": "others_rs-6194-2",
+    "brand_code": "others",
+    "product_name": "RS 6194",
+    "erp_no": "待編",
+    "composite_key": "others::rs6194"
+  },
+  "others_rs-6195-2": {
+    "product_id": "others_rs-6195-2",
+    "brand_code": "others",
+    "product_name": "RS 6195",
+    "erp_no": "待編",
+    "composite_key": "others::rs6195"
+  },
+  "others_rs-6197-2": {
+    "product_id": "others_rs-6197-2",
+    "brand_code": "others",
+    "product_name": "RS 6197",
+    "erp_no": "待編",
+    "composite_key": "others::rs6197"
+  },
+  "others_rs-6198-2": {
+    "product_id": "others_rs-6198-2",
+    "brand_code": "others",
+    "product_name": "RS 6198",
+    "erp_no": "待編",
+    "composite_key": "others::rs6198"
+  },
+  "others_rs-6248-2": {
+    "product_id": "others_rs-6248-2",
+    "brand_code": "others",
+    "product_name": "RS 6248",
+    "erp_no": "待編",
+    "composite_key": "others::rs6248"
+  },
+  "others_rs-6168-2": {
+    "product_id": "others_rs-6168-2",
+    "brand_code": "others",
+    "product_name": "RS 6168",
+    "erp_no": "待編",
+    "composite_key": "others::rs6168"
+  },
+  "others_rs-6163-2": {
+    "product_id": "others_rs-6163-2",
+    "brand_code": "others",
+    "product_name": "RS 6163",
+    "erp_no": "待編",
+    "composite_key": "others::rs6163"
+  },
+  "others_rs-6164-2": {
+    "product_id": "others_rs-6164-2",
+    "brand_code": "others",
+    "product_name": "RS 6164",
+    "erp_no": "待編",
+    "composite_key": "others::rs6164"
+  },
+  "others_rs-6217-2": {
+    "product_id": "others_rs-6217-2",
+    "brand_code": "others",
+    "product_name": "RS 6217",
+    "erp_no": "待編",
+    "composite_key": "others::rs6217"
+  },
+  "others_rs-6227-2": {
+    "product_id": "others_rs-6227-2",
+    "brand_code": "others",
+    "product_name": "RS 6227",
+    "erp_no": "待編",
+    "composite_key": "others::rs6227"
+  },
+  "others_rs-6331-2": {
+    "product_id": "others_rs-6331-2",
+    "brand_code": "others",
+    "product_name": "RS 6331",
+    "erp_no": "待編",
+    "composite_key": "others::rs6331"
+  },
+  "others_rs-5806-2": {
+    "product_id": "others_rs-5806-2",
+    "brand_code": "others",
+    "product_name": "RS 5806",
+    "erp_no": "待編",
+    "composite_key": "others::rs5806"
+  },
+  "others_rs-5807-2": {
+    "product_id": "others_rs-5807-2",
+    "brand_code": "others",
+    "product_name": "RS 5807",
+    "erp_no": "待編",
+    "composite_key": "others::rs5807"
+  },
+  "others_rs-5800-2": {
+    "product_id": "others_rs-5800-2",
+    "brand_code": "others",
+    "product_name": "RS 5800",
+    "erp_no": "待編",
+    "composite_key": "others::rs5800"
+  },
+  "others_rs-6204": {
+    "product_id": "others_rs-6204",
+    "brand_code": "others",
+    "product_name": "RS 6204",
+    "erp_no": "待編",
+    "composite_key": "others::rs6204"
+  },
+  "others_rs-6208": {
+    "product_id": "others_rs-6208",
+    "brand_code": "others",
+    "product_name": "RS 6208",
+    "erp_no": "待編",
+    "composite_key": "others::rs6208"
+  },
+  "others_cp-711": {
+    "product_id": "others_cp-711",
+    "brand_code": "others",
+    "product_name": "CP 711",
+    "erp_no": "待編",
+    "composite_key": "others::cp711"
+  },
+  "others_cp-710": {
+    "product_id": "others_cp-710",
+    "brand_code": "others",
+    "product_name": "CP 710",
+    "erp_no": "待編",
+    "composite_key": "others::cp710"
+  },
+  "others_cp-708": {
+    "product_id": "others_cp-708",
+    "brand_code": "others",
+    "product_name": "CP 708",
+    "erp_no": "待編",
+    "composite_key": "others::cp708"
+  },
+  "others_cp-706": {
+    "product_id": "others_cp-706",
+    "brand_code": "others",
+    "product_name": "CP 706",
+    "erp_no": "待編",
+    "composite_key": "others::cp706"
+  },
+  "others_cp-705": {
+    "product_id": "others_cp-705",
+    "brand_code": "others",
+    "product_name": "CP 705",
+    "erp_no": "待編",
+    "composite_key": "others::cp705"
+  },
+  "others_cp-752": {
+    "product_id": "others_cp-752",
+    "brand_code": "others",
+    "product_name": "CP 752",
+    "erp_no": "待編",
+    "composite_key": "others::cp752"
+  },
+  "others_cp-712": {
+    "product_id": "others_cp-712",
+    "brand_code": "others",
+    "product_name": "CP 712",
+    "erp_no": "待編",
+    "composite_key": "others::cp712"
+  },
+  "others_damo-t": {
+    "product_id": "others_damo-t",
+    "brand_code": "others",
+    "product_name": "DAMO-T",
     "erp_no": "H008",
-    "category_letter": "H",
-    "master_name": "Dynasylan® DAMO-T"
+    "composite_key": "others::damot"
   },
-  "damo-t": {
-    "erp_no": "H008",
-    "category_letter": "H",
-    "master_name": "Dynasylan® DAMO-T"
-  },
-  "AMEO": {
+  "others_ameo": {
+    "product_id": "others_ameo",
+    "brand_code": "others",
+    "product_name": "AMEO",
     "erp_no": "H002",
-    "category_letter": "H",
-    "master_name": "Dynasylan AMEO"
+    "composite_key": "others::ameo"
   },
-  "ameo": {
-    "erp_no": "H002",
-    "category_letter": "H",
-    "master_name": "Dynasylan AMEO"
-  },
-  "AMMO": {
+  "others_ammo": {
+    "product_id": "others_ammo",
+    "brand_code": "others",
+    "product_name": "AMMO",
     "erp_no": "H003",
-    "category_letter": "H",
-    "master_name": "Dynasylan® AMMO"
+    "composite_key": "others::ammo"
   },
-  "ammo": {
-    "erp_no": "H003",
-    "category_letter": "H",
-    "master_name": "Dynasylan® AMMO"
-  },
-  "1189": {
+  "others_1189": {
+    "product_id": "others_1189",
+    "brand_code": "others",
+    "product_name": "1189",
     "erp_no": "H071",
-    "category_letter": "H",
-    "master_name": "AT-1189  矽烷"
+    "composite_key": "others::1189"
   },
-  "GLYMO": {
+  "others_glymo": {
+    "product_id": "others_glymo",
+    "brand_code": "others",
+    "product_name": "GLYMO",
     "erp_no": "H001",
-    "category_letter": "H",
-    "master_name": "Dynasylan GLYMO"
+    "composite_key": "others::glymo"
   },
-  "glymo": {
-    "erp_no": "H001",
-    "category_letter": "H",
-    "master_name": "Dynasylan GLYMO"
-  },
-  "VTMO": {
+  "others_vtmo": {
+    "product_id": "others_vtmo",
+    "brand_code": "others",
+    "product_name": "VTMO",
     "erp_no": "H005",
-    "category_letter": "H",
-    "master_name": "Dynasylan VTMO"
+    "composite_key": "others::vtmo"
   },
-  "vtmo": {
-    "erp_no": "H005",
-    "category_letter": "H",
-    "master_name": "Dynasylan VTMO"
-  },
-  "VTEO": {
+  "others_vteo": {
+    "product_id": "others_vteo",
+    "brand_code": "others",
+    "product_name": "VTEO",
     "erp_no": "H019",
-    "category_letter": "H",
-    "master_name": "Dynasylan VTEO"
+    "composite_key": "others::vteo"
   },
-  "vteo": {
-    "erp_no": "H019",
-    "category_letter": "H",
-    "master_name": "Dynasylan VTEO"
+  "others_vtmoeo": {
+    "product_id": "others_vtmoeo",
+    "brand_code": "others",
+    "product_name": "VTMOEO",
+    "erp_no": "待編",
+    "composite_key": "others::vtmoeo"
   },
-  "9116": {
+  "others_mtes": {
+    "product_id": "others_mtes",
+    "brand_code": "others",
+    "product_name": "MTES",
+    "erp_no": "待編",
+    "composite_key": "others::mtes"
+  },
+  "others_9116": {
+    "product_id": "others_9116",
+    "brand_code": "others",
+    "product_name": "9116",
     "erp_no": "H054",
-    "category_letter": "H",
-    "master_name": "AT-9116 矽烷"
+    "composite_key": "others::9116"
+  },
+  "others_memo": {
+    "product_id": "others_memo",
+    "brand_code": "others",
+    "product_name": "MEMO",
+    "erp_no": "待編",
+    "composite_key": "others::memo"
+  },
+  "others_sivo-110": {
+    "product_id": "others_sivo-110",
+    "brand_code": "others",
+    "product_name": "Sivo 110",
+    "erp_no": "待編",
+    "composite_key": "others::sivo110"
+  },
+  "others_sivo-140": {
+    "product_id": "others_sivo-140",
+    "brand_code": "others",
+    "product_name": "Sivo 140",
+    "erp_no": "待編",
+    "composite_key": "others::sivo140"
+  },
+  "others_sivo-160": {
+    "product_id": "others_sivo-160",
+    "brand_code": "others",
+    "product_name": "Sivo 160",
+    "erp_no": "待編",
+    "composite_key": "others::sivo160"
+  },
+  "others_sivo-210": {
+    "product_id": "others_sivo-210",
+    "brand_code": "others",
+    "product_name": "Sivo 210",
+    "erp_no": "待編",
+    "composite_key": "others::sivo210"
+  },
+  "others_sivo-214": {
+    "product_id": "others_sivo-214",
+    "brand_code": "others",
+    "product_name": "Sivo 214",
+    "erp_no": "待編",
+    "composite_key": "others::sivo214"
+  },
+  "others_sivo-560": {
+    "product_id": "others_sivo-560",
+    "brand_code": "others",
+    "product_name": "Sivo 560",
+    "erp_no": "待編",
+    "composite_key": "others::sivo560"
+  },
+  "others_hydrosil-1151": {
+    "product_id": "others_hydrosil-1151",
+    "brand_code": "others",
+    "product_name": "Hydrosil 1151",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil1151"
+  },
+  "others_hydrosil-1153": {
+    "product_id": "others_hydrosil-1153",
+    "brand_code": "others",
+    "product_name": "Hydrosil 1153",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil1153"
+  },
+  "others_hydrosil-2926": {
+    "product_id": "others_hydrosil-2926",
+    "brand_code": "others",
+    "product_name": "Hydrosil 2926",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil2926"
+  },
+  "others_hydrosil-2627": {
+    "product_id": "others_hydrosil-2627",
+    "brand_code": "others",
+    "product_name": "Hydrosil 2627",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil2627"
+  },
+  "others_hydrosil-2909": {
+    "product_id": "others_hydrosil-2909",
+    "brand_code": "others",
+    "product_name": "Hydrosil 2909",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil2909"
+  },
+  "others_hydrosil-2776": {
+    "product_id": "others_hydrosil-2776",
+    "brand_code": "others",
+    "product_name": "Hydrosil 2776",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil2776"
+  },
+  "others_hydrosil-2907": {
+    "product_id": "others_hydrosil-2907",
+    "brand_code": "others",
+    "product_name": "Hydrosil 2907",
+    "erp_no": "待編",
+    "composite_key": "others::hydrosil2907"
   }
 }

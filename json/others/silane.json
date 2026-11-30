@@ -1,33 +1,13 @@
 [
   {
+    "product_id": "others_damo-t",
     "product_name": "DAMO-T",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "H008",
+    "category_letter": "H",
     "featured_categories": [
       "Dynasylan"
     ],
-    "composition_zh": "氨基矽烷",
-    "system": {
-      "solvent_borne": false,
-      "waterborne": false,
-      "uv_coatings_and_inks": false,
-      "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
-    },
-    "typical_properties": {
-      "density_g_cc_25c": 1.03,
-      "ph_value": "N/A",
-      "flash_point": 120,
-      "boiling_point": "N/A"
-    },
-    "properties": "",
-    "erp_no": "H008",
-    "category_letter": "H",
     "cas_no": "1760-24-3    67-56-1",
     "compliance": {
       "reach": "✔ 2022",
@@ -37,37 +17,42 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "AMEO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 1,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
-    },
     "typical_properties": {
-      "density_g_cc_25c": 0.95,
+      "density_g_cc_25c": 1.03,
       "ph_value": "N/A",
-      "flash_point": 96,
-      "boiling_point": 220
+      "flash_point": 120,
+      "boiling_point": "N/A"
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_ameo",
+    "product_name": "AMEO",
+    "brand_code": "others",
     "erp_no": "H002",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "919-30-2",
     "compliance": {
       "reach": "✔ 2024",
@@ -77,37 +62,45 @@
       "un_no": "3267",
       "dg_class": "8"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "AMMO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
-    },
     "typical_properties": {
-      "density_g_cc_25c": 1.02,
+      "density_g_cc_25c": 0.95,
       "ph_value": "N/A",
-      "flash_point": 90,
-      "boiling_point": 194
+      "flash_point": 96,
+      "boiling_point": 220
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "comonomer": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_ammo",
+    "product_name": "AMMO",
+    "brand_code": "others",
     "erp_no": "H003",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "13822-56-5",
     "compliance": {
       "reach": "-",
@@ -117,37 +110,42 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "1189",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 1,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 1
-    },
     "typical_properties": {
-      "density_g_cc_25c": 0.95,
+      "density_g_cc_25c": 1.02,
       "ph_value": "N/A",
-      "flash_point": 238,
-      "boiling_point": "N/A"
+      "flash_point": 90,
+      "boiling_point": 194
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_1189",
+    "product_name": "1189",
+    "brand_code": "others",
     "erp_no": "H071",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "31024-56-3",
     "compliance": {
       "reach": "-",
@@ -157,37 +155,42 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "GLYMO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
-    "composition_zh": "環氧基矽烷",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
+    "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 1,
-      "crosslinking_agent": 1,
-      "surface_modifier": 0
-    },
     "typical_properties": {
-      "density_g_cc_25c": 1.07,
+      "density_g_cc_25c": 0.95,
       "ph_value": "N/A",
-      "flash_point": 122,
-      "boiling_point": 90
+      "flash_point": 238,
+      "boiling_point": "N/A"
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "chemical_synthesis": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_glymo",
+    "product_name": "GLYMO",
+    "brand_code": "others",
     "erp_no": "H001",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "2530-83-8",
     "compliance": {
       "reach": "✔ 2024",
@@ -197,37 +200,42 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "VTMO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
-    "composition_zh": "乙烯基矽烷",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
+    "composition_zh": "環氧基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 1,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
-    },
     "typical_properties": {
-      "density_g_cc_25c": 0.97,
+      "density_g_cc_25c": 1.07,
       "ph_value": "N/A",
-      "flash_point": 25,
-      "boiling_point": 123
+      "flash_point": 122,
+      "boiling_point": 90
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "comonomer": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_vtmo",
+    "product_name": "VTMO",
+    "brand_code": "others",
     "erp_no": "H005",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "2768-02-7",
     "compliance": {
       "reach": "-",
@@ -237,37 +245,45 @@
       "un_no": "1993",
       "dg_class": "3"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "VTEO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "乙烯基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
-    },
     "typical_properties": {
-      "density_g_cc_25c": 0.9,
+      "density_g_cc_25c": 0.97,
       "ph_value": "N/A",
-      "flash_point": 38,
-      "boiling_point": 156
+      "flash_point": 25,
+      "boiling_point": 123
     },
-    "properties": "",
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "comonomer": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_vteo",
+    "product_name": "VTEO",
+    "brand_code": "others",
     "erp_no": "H019",
     "category_letter": "H",
+    "featured_categories": [
+      "Dynasylan"
+    ],
     "cas_no": "78-08-0",
     "compliance": {
       "reach": "-",
@@ -277,27 +293,48 @@
       "un_no": "1993",
       "dg_class": "3"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "VTMOEO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "乙烯基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
+    "typical_properties": {
+      "density_g_cc_25c": 0.9,
+      "ph_value": "N/A",
+      "flash_point": 38,
+      "boiling_point": 156
+    },
     "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_vtmoeo",
+    "product_name": "VTMOEO",
+    "brand_code": "others",
+    "erp_no": "待編",
+    "featured_categories": [
+      "Dynasylan"
+    ],
+    "composition_zh": "乙烯基矽烷",
+    "properties": "",
+    "system": {
+      "solvent_borne": false,
+      "waterborne": false,
+      "uv_coatings_and_inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "density_g_cc_25c": 1.04,
@@ -305,29 +342,33 @@
       "flash_point": 115,
       "boiling_point": 258
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_mtes",
     "product_name": "MTES",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan"
     ],
     "composition_zh": "烷基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 0,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 0.89,
@@ -335,39 +376,21 @@
       "flash_point": 30,
       "boiling_point": 142
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_9116",
     "product_name": "9116",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "H054",
+    "category_letter": "H",
     "featured_categories": [
       "Dynasylan"
     ],
-    "composition_zh": "長鏈烷基矽烷",
-    "system": {
-      "solvent_borne": false,
-      "waterborne": false,
-      "uv_coatings_and_inks": false,
-      "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 0,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 1
-    },
-    "typical_properties": {
-      "density_g_cc_25c": 0.89,
-      "ph_value": "N/A",
-      "flash_point": 165,
-      "boiling_point": 180
-    },
-    "properties": "",
-    "erp_no": "H054",
-    "category_letter": "H",
     "cas_no": "16415-12-6",
     "compliance": {
       "reach": "-",
@@ -377,27 +400,42 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "MEMO",
-    "brand_code": "Dorf Ketal",
-    "featured_categories": [
-      "Dynasylan"
-    ],
-    "composition_zh": "丙烯酸基矽烷",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
+    "composition_zh": "長鏈烷基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
     },
+    "typical_properties": {
+      "density_g_cc_25c": 0.89,
+      "ph_value": "N/A",
+      "flash_point": 165,
+      "boiling_point": 180
+    },
     "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 1,
-      "crosslinking_agent": 1,
-      "surface_modifier": 0
+      "surface_modifier": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_memo",
+    "product_name": "MEMO",
+    "brand_code": "others",
+    "erp_no": "待編",
+    "featured_categories": [
+      "Dynasylan"
+    ],
+    "composition_zh": "丙烯酸基矽烷",
+    "properties": "",
+    "system": {
+      "solvent_borne": false,
+      "waterborne": false,
+      "uv_coatings_and_inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "density_g_cc_25c": 1.04,
@@ -405,29 +443,33 @@
       "flash_point": 110,
       "boiling_point": 255
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "comonomer": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_sivo-110",
     "product_name": "Sivo 110",
-    "composition_zh": "Diol",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
+    "composition_zh": "Diol",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.15,
@@ -435,29 +477,30 @@
       "flash_point": 90,
       "boiling_point": "92"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_sivo-140",
     "product_name": "Sivo 140",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
     "composition_zh": "氨基/烷基矽烷",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 0,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 0
     },
     "typical_properties": {
       "density_g_cc_25c": 1.09,
@@ -465,29 +508,23 @@
       "flash_point": "N/A",
       "boiling_point": "N/A"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {}
   },
   {
+    "product_id": "others_sivo-160",
     "product_name": "Sivo 160",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
     "composition_zh": "氨基/烷基矽烷",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.02,
@@ -495,29 +532,30 @@
       "flash_point": "N/A",
       "boiling_point": "N/A"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_sivo-210",
     "product_name": "Sivo 210",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
     "composition_zh": "雙氨基/烷基矽烷",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 1,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 0.97,
@@ -525,29 +563,36 @@
       "flash_point": 95,
       "boiling_point": "240"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "chemical_synthesis": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_sivo-214",
     "product_name": "Sivo 214",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
     "composition_zh": "N/A",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 1,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 0.95,
@@ -555,29 +600,36 @@
       "flash_point": 90,
       "boiling_point": "68"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "chemical_synthesis": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_sivo-560",
     "product_name": "Sivo 560",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Dynasylan Sivo"
     ],
     "composition_zh": "N/A",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 0,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 0,
-      "surface_modifier": 0
     },
     "typical_properties": {
       "density_g_cc_25c": 1.01,
@@ -585,29 +637,23 @@
       "flash_point": 34,
       "boiling_point": "142"
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {}
   },
   {
+    "product_id": "others_hydrosil-1151",
     "product_name": "Hydrosil 1151",
-    "composition_zh": "氨基矽烷",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
+    "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.06,
@@ -615,29 +661,33 @@
       "flash_point": 80,
       "boiling_point": "N/A"
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-1153",
     "product_name": "Hydrosil 1153",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "氨基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.16,
@@ -645,29 +695,33 @@
       "flash_point": 95,
       "boiling_point": "N/A"
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-2926",
     "product_name": "Hydrosil 2926",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "Diol",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 1,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.09,
@@ -675,116 +729,135 @@
       "flash_point": 95,
       "boiling_point": "N/A"
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "comonomer": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-2627",
     "product_name": "Hydrosil 2627",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "氨基/烷基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.05,
       "ph_value": "10-11.4",
       "flash_point": 95
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-2909",
     "product_name": "Hydrosil 2909",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "氨基/烷基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.09,
       "ph_value": "4-5",
       "flash_point": 95
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-2776",
     "product_name": "Hydrosil 2776",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "雙氨基/烷基矽烷",
+    "properties": "N/A",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.1,
       "ph_value": "10-11",
       "flash_point": 100
     },
-    "properties": "N/A",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_hydrosil-2907",
     "product_name": "Hydrosil 2907",
-    "brand_code": "Dorf Ketal",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [
       "Hydrosil"
     ],
     "composition_zh": "氨基/乙烯基矽烷",
+    "properties": "",
     "system": {
       "solvent_borne": false,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "adhesion_promoter": 1,
-      "chemical_synthesis": 0,
-      "comonomer": 0,
-      "crosslinking_agent": 1,
-      "surface_modifier": 1
     },
     "typical_properties": {
       "density_g_cc_25c": 1.125,
@@ -792,8 +865,16 @@
       "flash_point": 95,
       "boiling_point": "N/A"
     },
-    "properties": "",
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "adhesion_promoter": {
+        "featured": true
+      },
+      "crosslinking_agent": {
+        "featured": true
+      },
+      "surface_modifier": {
+        "featured": true
+      }
+    }
   }
 ]

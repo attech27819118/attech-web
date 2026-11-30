@@ -1,7 +1,9 @@
 [
   {
+    "product_id": "orion_colour-black-fw-171",
     "product_name": "COLOUR BLACK FW 171",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -11,19 +13,10 @@
     ],
     "production_method": "HCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "295",
@@ -35,12 +28,23 @@
       "bet_surface_area": "600",
       "average_primary_particle_size_nm": "11"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-255",
     "product_name": "COLOUR BLACK FW 255",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -51,19 +55,10 @@
     ],
     "production_method": "HCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "306",
@@ -75,12 +70,24 @@
       "bet_surface_area": "600",
       "average_primary_particle_size_nm": "11"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-310",
     "product_name": "COLOUR BLACK FW 310",
     "brand_code": "orion",
+    "erp_no": "B005",
+    "category_letter": "B",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -89,21 +96,22 @@
       "溶劑型",
       "粉體塗料"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "HCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "310",
@@ -115,8 +123,31 @@
       "bet_surface_area": "600",
       "average_primary_particle_size_nm": "11"
     },
-    "erp_no": "B005",
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "orion_colour-black-fw-200",
+    "product_name": "COLOUR BLACK FW 200",
+    "brand_code": "orion",
+    "erp_no": "B001",
     "category_letter": "B",
+    "featured_categories": [
+      "汽車塗料",
+      "一般工業塗料",
+      "金屬漆",
+      "溶劑型",
+      "粉體塗料"
+    ],
     "cas_no": "1333-86-4",
     "compliance": {
       "reach": "✔ 2025.12",
@@ -126,33 +157,13 @@
       "un_no": "/",
       "dg_class": "✔ 2026.02"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "COLOUR BLACK FW 200",
-    "brand_code": "orion",
-    "featured_categories": [
-      "汽車塗料",
-      "一般工業塗料",
-      "金屬漆",
-      "溶劑型",
-      "粉體塗料"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "HCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "286",
@@ -164,22 +175,23 @@
       "bet_surface_area": "550",
       "average_primary_particle_size_nm": "13"
     },
-    "erp_no": "B001",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-2",
     "product_name": "COLOUR BLACK FW 2",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -189,19 +201,10 @@
     ],
     "production_method": "HCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "283",
@@ -213,27 +216,29 @@
       "bet_surface_area": "470",
       "average_primary_particle_size_nm": "13"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-285",
     "product_name": "COLOUR BLACK FW 285",
     "brand_code": "orion",
+    "erp_no": "待編",
     "production_method": "HCG",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "291",
@@ -245,12 +250,20 @@
       "bet_surface_area": "350",
       "average_primary_particle_size_nm": "11"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-1",
     "product_name": "COLOUR BLACK FW 1",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -258,19 +271,10 @@
     ],
     "production_method": "HCG",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 1,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "280",
@@ -282,12 +286,23 @@
       "bet_surface_area": "320",
       "average_primary_particle_size_nm": "13"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "wet_pu_coloring": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-fw-18",
     "product_name": "COLOUR BLACK FW 18",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "一般工業塗料",
@@ -297,19 +312,10 @@
     ],
     "production_method": "HCG",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 1,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "273",
@@ -321,31 +327,33 @@
       "bet_surface_area": "260",
       "average_primary_particle_size_nm": "15"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "wet_pu_coloring": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-s-170",
     "product_name": "COLOUR BLACK S 170",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "溶劑型"
     ],
     "production_method": "MCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "270",
@@ -357,31 +365,38 @@
       "bet_surface_area": "230",
       "average_primary_particle_size_nm": "17"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_colour-black-s-160",
     "product_name": "COLOUR BLACK S 160",
     "brand_code": "orion",
+    "erp_no": "B004",
+    "category_letter": "B",
     "featured_categories": [
       "一般工業塗料",
       "溶劑型"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "MCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "263",
@@ -393,41 +408,27 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "20"
     },
-    "erp_no": "B004",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-95-ca0697",
     "product_name": "PRINTEX® 95",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "粉體塗料"
     ],
     "production_method": "HCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "258",
@@ -439,31 +440,27 @@
       "bet_surface_area": "250",
       "average_primary_particle_size_nm": "15"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-930l-5e615a",
     "product_name": "HIBLACK® 930L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "粉體塗料"
     ],
     "production_method": "HCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "tinting_strength": "150",
@@ -474,27 +471,23 @@
       "bet_surface_area": "289",
       "average_primary_particle_size_nm": "14"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-600l-ef05e2",
     "product_name": "HIBLACK® 600L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "production_method": "MCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "260",
@@ -506,12 +499,17 @@
       "bet_surface_area": "246",
       "average_primary_particle_size_nm": "16"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-21lb-958de5",
     "product_name": "HIBLACK® 21LB",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "水性",
@@ -519,19 +517,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "tinting_strength": "117",
@@ -542,31 +531,27 @@
       "bet_surface_area": "85",
       "average_primary_particle_size_nm": "26"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-200l-35e551",
     "product_name": "HIBLACK® 200L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "粉體塗料"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "tinting_strength": "115",
@@ -577,31 +562,27 @@
       "bet_surface_area": "76",
       "average_primary_particle_size_nm": "28"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_hiblack-160-a47906",
     "product_name": "HIBLACK® 160",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料"
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "60",
@@ -612,33 +593,40 @@
       "bet_surface_area": "35",
       "average_primary_particle_size_nm": "55"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_lamp-black-101",
     "product_name": "LAMP BLACK 101",
     "brand_code": "orion",
+    "erp_no": "B045",
+    "category_letter": "B",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
       "水性",
       "溶劑型"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "LB",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "209",
@@ -649,22 +637,20 @@
       "bet_surface_area": "29",
       "average_primary_particle_size_nm": "95"
     },
-    "erp_no": "B045",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-600-06368b",
     "product_name": "NEROX® 600",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "水性",
@@ -673,19 +659,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "256",
@@ -697,12 +674,17 @@
       "bet_surface_area": "130",
       "average_primary_particle_size_nm": "22"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-605-588226",
     "product_name": "NEROX® 605",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "濕式 PU 著色",
@@ -711,19 +693,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 1,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "138",
@@ -734,12 +707,17 @@
       "bet_surface_area": "118",
       "average_primary_particle_size_nm": "22"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "wet_pu_coloring": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-505-6b569c",
     "product_name": "NEROX® 505",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "濕式 PU 著色",
@@ -749,19 +727,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 1,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "255",
@@ -773,12 +742,20 @@
       "bet_surface_area": "100",
       "average_primary_particle_size_nm": "24"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "wet_pu_coloring": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-510-8f447e",
     "product_name": "NEROX® 510",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "電著塗料",
       "一般工業塗料",
@@ -787,19 +764,10 @@
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 1,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "245",
@@ -811,12 +779,20 @@
       "bet_surface_area": "102",
       "average_primary_particle_size_nm": "24"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "electro_deposition_coatings": {
+        "featured": true
+      },
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_nerox-1000-0cfc1f",
     "product_name": "NEROX® 1000",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
@@ -825,19 +801,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "tinting_strength": "61",
@@ -848,12 +815,20 @@
       "bet_surface_area": "36",
       "average_primary_particle_size_nm": "50"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-xe2-b-d0e72e",
     "product_name": "PRINTEX® XE2 B",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "防靜電與導電塗料",
       "水性",
@@ -861,19 +836,10 @@
     ],
     "production_method": "ECB",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 1
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "261",
@@ -883,12 +849,20 @@
       "bet_surface_area": "1000",
       "average_primary_particle_size_nm": "30"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "antistatic_and_conductive_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-kappa-50-e3d938",
     "product_name": "PRINTEX® KAPPA 50",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "防靜電與導電塗料",
@@ -898,19 +872,10 @@
     ],
     "production_method": "CB",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 1
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "280",
@@ -922,12 +887,20 @@
       "bet_surface_area": "375",
       "average_primary_particle_size_nm": "12"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "antistatic_and_conductive_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-kappa-20-f9df90",
     "product_name": "PRINTEX® KAPPA 20",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "汽車塗料",
       "防靜電與導電塗料",
@@ -937,19 +910,10 @@
     ],
     "production_method": "CB",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 1
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "255",
@@ -961,12 +925,20 @@
       "bet_surface_area": "230",
       "average_primary_particle_size_nm": "19"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "antistatic_and_conductive_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-l-1b1395",
     "product_name": "PRINTEX® L",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "防靜電與導電塗料",
       "水性",
@@ -974,19 +946,10 @@
     ],
     "production_method": "CB",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 1,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 1
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "246",
@@ -998,46 +961,27 @@
       "bet_surface_area": "150",
       "average_primary_particle_size_nm": "23"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "automotive_coatings": {
+        "featured": true
+      },
+      "antistatic_and_conductive_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-u-d88b9b",
     "product_name": "PRINTEX® U",
     "brand_code": "orion",
-    "featured_categories": [
-      "一般工業塗料",
-      "建築塗料",
-      "水性",
-      "溶劑型"
-    ],
-    "production_method": "RCG",
-    "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
-    },
-    "typical_properties": {
-      "blackness_my": "246",
-      "tinting_strength": "112",
-      "volatile_matter_950c": "5.0",
-      "oil_absorption_number": "115",
-      "ph_value": "4.5",
-      "ash_content": "0.02",
-      "bet_surface_area": "92",
-      "average_primary_particle_size_nm": "25"
-    },
     "erp_no": "B124",
     "category_letter": "B",
+    "featured_categories": [
+      "一般工業塗料",
+      "建築塗料",
+      "水性",
+      "溶劑型"
+    ],
     "cas_no": "1333-86-4",
     "compliance": {
       "reach": "✔ 2025.12",
@@ -1047,32 +991,13 @@
       "un_no": "/",
       "dg_class": "✔ 2026.02"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "PRINTEX® V",
-    "brand_code": "orion",
-    "featured_categories": [
-      "一般工業塗料",
-      "建築塗料",
-      "水性",
-      "溶劑型"
-    ],
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "RCG",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "246",
@@ -1084,8 +1009,27 @@
       "bet_surface_area": "92",
       "average_primary_particle_size_nm": "25"
     },
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "orion_printex-v-dcdb86",
+    "product_name": "PRINTEX® V",
+    "brand_code": "orion",
     "erp_no": "B132",
     "category_letter": "B",
+    "featured_categories": [
+      "一般工業塗料",
+      "建築塗料",
+      "水性",
+      "溶劑型"
+    ],
     "cas_no": "1333-86-4",
     "compliance": {
       "reach": "✔ 2025.12",
@@ -1095,30 +1039,48 @@
       "un_no": "/",
       "dg_class": "✔ 2026.02"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
+    "production_method": "RCG",
+    "system": {
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
+    },
+    "typical_properties": {
+      "blackness_my": "246",
+      "tinting_strength": "112",
+      "volatile_matter_950c": "5.0",
+      "oil_absorption_number": "115",
+      "ph_value": "4.5",
+      "ash_content": "0.02",
+      "bet_surface_area": "92",
+      "average_primary_particle_size_nm": "25"
+    },
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-200-a26e73",
     "product_name": "PRINTEX® 200",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "電著塗料",
       "水性"
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 1,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "230",
@@ -1130,31 +1092,27 @@
       "bet_surface_area": "48",
       "average_primary_particle_size_nm": "47"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "electro_deposition_coatings": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-300-bc54e3",
     "product_name": "PRINTEX® 300",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "電著塗料",
       "水性"
     ],
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 1,
-      "general_industrial_coating": 0,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "blackness_my": "242",
@@ -1166,12 +1124,17 @@
       "bet_surface_area": "80",
       "average_primary_particle_size_nm": "27"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "electro_deposition_coatings": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_printex-g-df1b85",
     "product_name": "PRINTEX® G",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
@@ -1180,19 +1143,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "223",
@@ -1204,32 +1158,42 @@
       "bet_surface_area": "35",
       "average_primary_particle_size_nm": "51"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-6",
     "product_name": "SPECIAL BLACK 6",
     "brand_code": "orion",
+    "erp_no": "B002",
+    "category_letter": "B",
     "featured_categories": [
       "一般工業塗料",
       "溶劑型",
       "粉體塗料"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "HCG",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "275",
@@ -1241,41 +1205,27 @@
       "bet_surface_area": "450",
       "average_primary_particle_size_nm": "17"
     },
-    "erp_no": "B002",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-5",
     "product_name": "SPECIAL BLACK 5",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "溶劑型"
     ],
     "production_method": "MCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "269",
@@ -1287,12 +1237,17 @@
       "bet_surface_area": "320",
       "average_primary_particle_size_nm": "20"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-4",
     "product_name": "SPECIAL BLACK 4",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
@@ -1301,19 +1256,10 @@
     ],
     "production_method": "RCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "244",
@@ -1325,33 +1271,43 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-4a",
     "product_name": "SPECIAL BLACK 4A",
     "brand_code": "orion",
+    "erp_no": "B003",
+    "category_letter": "B",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
       "溶劑型",
       "粉體塗料"
     ],
+    "cas_no": "1333-86-4",
+    "compliance": {
+      "reach": "✔ 2025.12",
+      "rohs": "✔ 2025.12",
+      "fda": "✔ 2025.12",
+      "pfoa_pfos": "-",
+      "un_no": "/",
+      "dg_class": "✔ 2026.02"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "production_method": "RCG",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "244",
@@ -1363,41 +1319,30 @@
       "bet_surface_area": "180",
       "average_primary_particle_size_nm": "25"
     },
-    "erp_no": "B003",
-    "category_letter": "B",
-    "cas_no": "1333-86-4",
-    "compliance": {
-      "reach": "✔ 2025.12",
-      "rohs": "✔ 2025.12",
-      "fda": "✔ 2025.12",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "✔ 2026.02"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-250",
     "product_name": "SPECIAL BLACK 250",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "溶劑型"
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "220",
@@ -1409,12 +1354,17 @@
       "bet_surface_area": "48",
       "average_primary_particle_size_nm": "47"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_special-black-100",
     "product_name": "SPECIAL BLACK 100",
     "brand_code": "orion",
+    "erp_no": "待編",
     "featured_categories": [
       "一般工業塗料",
       "建築塗料",
@@ -1422,19 +1372,10 @@
     ],
     "production_method": "LCF",
     "system": {
-      "waterborne": 0,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 1,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": false,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "blackness_my": "217",
@@ -1446,27 +1387,26 @@
       "bet_surface_area": "35",
       "average_primary_particle_size_nm": "51"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "decorative_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_xpb-700",
     "product_name": "XPB 700",
     "brand_code": "orion",
+    "erp_no": "待編",
     "production_method": "HCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 1,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "145",
@@ -1477,27 +1417,26 @@
       "bet_surface_area": "275",
       "average_primary_particle_size_nm": "15"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      },
+      "metallics": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_xpb-685",
     "product_name": "XPB 685",
     "brand_code": "orion",
+    "erp_no": "待編",
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 1,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 0
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": true,
+      "energy curable coatings and inks": false,
+      "powder_coating": false
     },
     "typical_properties": {
       "tinting_strength": "117",
@@ -1508,27 +1447,23 @@
       "bet_surface_area": "120",
       "average_primary_particle_size_nm": "23"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "orion_xpb-650",
     "product_name": "XPB 650",
     "brand_code": "orion",
+    "erp_no": "待編",
     "production_method": "RCF",
     "system": {
-      "waterborne": 1,
-      "solvent_borne": 0,
-      "energy curable coatings and inks": 0,
-      "powder_coating": 1
-    },
-    "applications": {
-      "automotive_coatings": 0,
-      "electro_deposition_coatings": 0,
-      "general_industrial_coating": 1,
-      "metallics": 0,
-      "decorative_coating": 0,
-      "wet_pu_coloring": 0,
-      "antistatic_and_conductive_coating": 0
+      "waterborne": true,
+      "solvent_borne": false,
+      "energy curable coatings and inks": false,
+      "powder_coating": true
     },
     "typical_properties": {
       "tinting_strength": "1.6",
@@ -1539,7 +1474,10 @@
       "bet_surface_area": "85",
       "average_primary_particle_size_nm": "26"
     },
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "general_industrial_coating": {
+        "featured": true
+      }
+    }
   }
 ]

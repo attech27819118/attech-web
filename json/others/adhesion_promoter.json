@@ -1,69 +1,30 @@
 [
   {
+    "product_id": "others_at-194",
     "product_name": "AT 194",
-    "brand_code": "",
+    "brand_code": "others",
+    "erp_no": "待編",
     "featured_categories": [],
     "website": "",
     "tech_data_url": "",
     "composition_zh": "72% 改性磷酸脂\n(溶劑:正丁醇/BCS)",
     "composition_en": "",
     "chemical_component": "72% 改性磷酸脂\n溶劑:正丁醇/BCS)",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S",
     "recommended_system_type_en": "S",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "29-33",
-    "OH_value": "N/A",
+    "properties": "適用烤漆底漆\n增進對金屬密著及改善柔韌性",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": null,
-      "solvent_base_powder_coatings": 1,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": null,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": 1,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -80,78 +41,55 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "N/A"
     },
-    "performance_ratings": {},
-    "properties": "適用烤漆底漆\n增進對金屬密著及改善柔韌性",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": null,
-    "category_letter": null
+    "applications": {
+      "solvent_base_powder_coatings": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_inks": {
+        "featured": true
+      }
+    }
   },
   {
+    "product_id": "others_ltw",
     "product_name": "LTW",
-    "brand_code": "",
+    "brand_code": "others",
+    "erp_no": "C005",
+    "category_letter": "C",
     "featured_categories": [],
     "website": "",
     "tech_data_url": "",
+    "cas_no": "機密",
+    "compliance": {
+      "reach": "✔ 2026.01            英文/中文",
+      "rohs": "✔ 2026.01            英文/中文",
+      "fda": "✔ 2026.01            英文/中文",
+      "pfoa_pfos": "-",
+      "un_no": "1866",
+      "dg_class": "3"
+    },
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "60 % 固含聚酯樹脂\n(溶劑：二甲苯)",
     "composition_en": "",
     "chemical_component": "60 % 固含聚酯樹脂\n(溶劑：二甲苯)",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S",
     "recommended_system_type_en": "S",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "20-30",
-    "OH_value": "30",
+    "properties": "提高金屬、塑膠層間密著\n提升鋁粉定向\n提高柔韌性",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": 1,
-      "solvent_base_powder_coatings": 1,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": 1,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": 1,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -168,88 +106,61 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "20"
     },
-    "performance_ratings": {},
-    "properties": "提高金屬、塑膠層間密著\n提升鋁粉定向\n提高柔韌性",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": "C005",
+    "applications": {
+      "solvent_base_wood_coating": {
+        "featured": true
+      },
+      "solvent_base_powder_coatings": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_leather_coatings": {
+        "featured": true
+      },
+      "solvent_base_inks": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_lth",
+    "product_name": "LTH",
+    "brand_code": "others",
+    "erp_no": "C006",
     "category_letter": "C",
+    "featured_categories": [],
+    "website": "",
+    "tech_data_url": "",
     "cas_no": "機密",
     "compliance": {
       "reach": "✔ 2026.01            英文/中文",
       "rohs": "✔ 2026.01            英文/中文",
-      "fda": "✔ 2026.01            英文/中文",
+      "fda": "✔ 2025.05       英文",
       "pfoa_pfos": "-",
-      "un_no": "1866",
-      "dg_class": "3"
+      "un_no": "/",
+      "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "LTH",
-    "brand_code": "",
-    "featured_categories": [],
-    "website": "",
-    "tech_data_url": "",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "聚酯樹脂\n100 %固含量",
     "composition_en": "",
     "chemical_component": "聚酯樹脂\n100 %固含量",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S/UV",
     "recommended_system_type_en": "S/UV",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "12~20",
-    "OH_value": "25",
+    "properties": "提高金屬、塑膠層間密著\n提升鋁粉定向\n提高塗層硬度",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": true,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": 1,
-      "solvent_base_powder_coatings": 1,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": 1,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": 1,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -266,88 +177,61 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "70"
     },
-    "performance_ratings": {},
-    "properties": "提高金屬、塑膠層間密著\n提升鋁粉定向\n提高塗層硬度",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": "C006",
+    "applications": {
+      "solvent_base_wood_coating": {
+        "featured": true
+      },
+      "solvent_base_powder_coatings": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_leather_coatings": {
+        "featured": true
+      },
+      "solvent_base_inks": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_sk",
+    "product_name": "SK",
+    "brand_code": "others",
+    "erp_no": "C002",
     "category_letter": "C",
+    "featured_categories": [],
+    "website": "",
+    "tech_data_url": "",
     "cas_no": "機密",
     "compliance": {
       "reach": "✔ 2026.01            英文/中文",
       "rohs": "✔ 2026.01            英文/中文",
-      "fda": "✔ 2025.05       英文",
+      "fda": "✔ 2026.01            英文/中文",
       "pfoa_pfos": "-",
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "SK",
-    "brand_code": "",
-    "featured_categories": [],
-    "website": "",
-    "tech_data_url": "",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "醛酮樹脂",
     "composition_en": "",
     "chemical_component": "醛酮樹脂",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S/UV",
     "recommended_system_type_en": "S/UV",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "<1",
-    "OH_value": "325",
+    "properties": "提高硬度、光澤\n提升對金屬材料、塑膠密著",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": true,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": 1,
-      "solvent_base_powder_coatings": null,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": 1,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": null,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -364,88 +248,55 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "90"
     },
-    "performance_ratings": {},
-    "properties": "提高硬度、光澤\n提升對金屬材料、塑膠密著",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": "C002",
+    "applications": {
+      "solvent_base_wood_coating": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_leather_coatings": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_sn-81",
+    "product_name": "SN 81",
+    "brand_code": "others",
+    "erp_no": "C056",
     "category_letter": "C",
-    "cas_no": "機密",
+    "featured_categories": [],
+    "website": "",
+    "tech_data_url": "",
+    "cas_no": "28931-47-7",
     "compliance": {
-      "reach": "✔ 2026.01            英文/中文",
-      "rohs": "✔ 2026.01            英文/中文",
-      "fda": "✔ 2026.01            英文/中文",
+      "reach": "-",
+      "rohs": "-",
+      "fda": "-",
       "pfoa_pfos": "-",
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "SN 81",
-    "brand_code": "",
-    "featured_categories": [],
-    "website": "",
-    "tech_data_url": "",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "聚醛樹脂",
     "composition_en": "",
     "chemical_component": "聚醛樹脂",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S",
     "recommended_system_type_en": "S",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "3",
-    "OH_value": "40",
+    "properties": "提高硬度、光澤且不黃變\n黏度低、流動性良好",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": 1,
-      "solvent_base_powder_coatings": 1,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": 1,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": null,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -462,13 +313,31 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "90-100"
     },
-    "performance_ratings": {},
-    "properties": "提高硬度、光澤且不黃變\n黏度低、流動性良好",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": "C056",
+    "applications": {
+      "solvent_base_wood_coating": {
+        "featured": true
+      },
+      "solvent_base_powder_coatings": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_leather_coatings": {
+        "featured": true
+      }
+    }
+  },
+  {
+    "product_id": "others_sn-221",
+    "product_name": "SN 221",
+    "brand_code": "others",
+    "erp_no": "C054",
     "category_letter": "C",
-    "cas_no": "28931-47-7",
+    "featured_categories": [],
+    "website": "",
+    "tech_data_url": "",
+    "cas_no": "25054-06-2                                                        50-00-0",
     "compliance": {
       "reach": "-",
       "rohs": "-",
@@ -477,73 +346,25 @@
       "un_no": "/",
       "dg_class": "/"
     },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
-  },
-  {
-    "product_name": "SN 221",
-    "brand_code": "",
-    "featured_categories": [],
-    "website": "",
-    "tech_data_url": "",
+    "pims_synced_at": "2026-11-04T09:22:34.429851",
     "composition_zh": "聚酮樹脂",
     "composition_en": "",
     "chemical_component": "聚酮樹脂",
+    "appearance": "",
     "production_method": "",
-    "non_impact_printing_requirements": null,
     "recommended_system_type_zh": "S",
     "recommended_system_type_en": "S",
     "application_fields_zh": "",
     "application_fields_en": "",
     "suggested_use_level_zh": "",
     "suggested_use_level_en": "",
-    "appearance": "",
-    "acid_value": "0",
-    "OH_value": "80",
+    "properties": "提高硬度、光澤和附著力\n提升膠黏劑的快乾性",
     "examples": "",
     "system": {
       "solvent_borne": true,
       "waterborne": false,
       "uv_coatings_and_inks": false,
       "powder_coating": false
-    },
-    "applications": {
-      "automotive_coatings": null,
-      "electro_deposition_coatings": null,
-      "general_industrial_coating": null,
-      "metallics": null,
-      "decorative_coating": null,
-      "wet_pu_coloring": null,
-      "antistatic_and_conductive_coating": null,
-      "industrial coating": null,
-      "coil_coating": null,
-      "can_coating": null,
-      "screw_coating": null,
-      "container_coating": null,
-      "sheetfed_letterpress": null,
-      "heatset": null,
-      "coldset": null,
-      "publication_gravure_inks": null,
-      "liquid_inks_solvent_based": null,
-      "liquid_inks_water_based": null,
-      "screen_inks": null,
-      "uv_curing_inks": null,
-      "uv_curing_inkjet_inks": null,
-      "aquous_inkjet_inks": null,
-      "non-aquous_inkjet_inks": null,
-      "toner": null,
-      "solvent_base_wood_coating": 1,
-      "solvent_base_powder_coatings": null,
-      "solvent_base_plastic_coatings": 1,
-      "solvent_base_leather_coatings": 1,
-      "solvent_base_nylon_coated_fabric": null,
-      "solvent_base_inks": null,
-      "wood_coating": false,
-      "enamel_paint": false,
-      "pu_industrial_coating": false,
-      "traffic_paint": false,
-      "ink": false,
-      "hot_glue": false,
-      "sealant": false
     },
     "typical_properties": {
       "melt_point_c": null,
@@ -560,21 +381,16 @@
       "average_primary_particle_size_nm": null,
       "softening_point": "105"
     },
-    "performance_ratings": {},
-    "properties": "提高硬度、光澤和附著力\n提升膠黏劑的快乾性",
-    "performance_descriptions_zh": {},
-    "performance_descriptions_en": {},
-    "erp_no": "C054",
-    "category_letter": "C",
-    "cas_no": "25054-06-2                                                        50-00-0",
-    "compliance": {
-      "reach": "-",
-      "rohs": "-",
-      "fda": "-",
-      "pfoa_pfos": "-",
-      "un_no": "/",
-      "dg_class": "/"
-    },
-    "pims_synced_at": "2026-11-04T09:22:34.429851"
+    "applications": {
+      "solvent_base_wood_coating": {
+        "featured": true
+      },
+      "solvent_base_plastic_coatings": {
+        "featured": true
+      },
+      "solvent_base_leather_coatings": {
+        "featured": true
+      }
+    }
   }
 ]

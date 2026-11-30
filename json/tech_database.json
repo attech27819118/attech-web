@@ -5,32 +5,6 @@
     "tabs": {
       "applications": [
         {
-          "docId": "CAR-APPL-01",
-          "filename": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "docType": "Application Note 應用技術手冊",
-          "lang": "EN (英文)",
-          "version": "原廠發行版",
-          "brand": "Orion",
-          "shortLabel": "碳黑堅牢度 (TI 1460)",
-          "title": "Fastness Properties of Specialty Carbon Blacks",
-          "titleEn": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "origin": "Fastness and Resistance Properties of Specialty Carbon Blacks (Orion Engineered Carbons, Technical",
-          "desc": "分析特種碳黑顏料相較於有機黑色顏料在耐光性、耐候性、耐化學性、耐溫性及耐遷移性（Bleeding）等各項堅牢度（Fastness）指標的絕對優勢。",
-          "advantages": [
-            "爐黑與氣黑歸類為 Pigment Black #7（PBk7），燈黑歸類為 Pigment Black #6（PBk6），C.I. 結構編號均為 77266；耐光牢度達BSI 標準 7–8 級（優異 Excellent）。",
-            "耐水、耐酸、耐鹼、耐有機溶劑、可塑劑、油脂與熱蠟牢度均達最高級（No bleed or discoloration，完全不滲色、不變色）。",
-            "原文特別指出：若含碳黑塗料或油墨之耐性表現不良，其根本限制通常來自黏結劑樹脂系統（Binder system），而非特種碳黑本身。"
-          ],
-          "applications": [
-            "車輛外裝塗料",
-            "工程塑膠部件",
-            "建築外牆氟碳烤漆",
-            "農用防老化黑膜",
-            "耐高溫塗層。"
-          ]
-        },
-        {
           "docId": "CAR-APPL-02",
           "filename": "Application Note Orion Handling of Carbon Black EN.pdf",
           "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Handling of Carbon Black EN.pdf",
@@ -306,6 +280,32 @@
             "食品接觸塑膠製品",
             "橡膠握把",
             "環保運動器材。"
+          ]
+        },
+        {
+          "docId": "CAR-APPL-01",
+          "filename": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "docType": "Application Note 應用技術手冊",
+          "lang": "EN (英文)",
+          "version": "原廠發行版",
+          "brand": "Orion",
+          "shortLabel": "碳黑堅牢度 (TI 1460)",
+          "title": "Fastness Properties of Specialty Carbon Blacks",
+          "titleEn": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "origin": "Fastness and Resistance Properties of Specialty Carbon Blacks (Orion Engineered Carbons, Technical",
+          "desc": "分析特種碳黑顏料相較於有機黑色顏料在耐光性、耐候性、耐化學性、耐溫性及耐遷移性（Bleeding）等各項堅牢度（Fastness）指標的絕對優勢。",
+          "advantages": [
+            "爐黑與氣黑歸類為 Pigment Black #7（PBk7），燈黑歸類為 Pigment Black #6（PBk6），C.I. 結構編號均為 77266；耐光牢度達BSI 標準 7–8 級（優異 Excellent）。",
+            "耐水、耐酸、耐鹼、耐有機溶劑、可塑劑、油脂與熱蠟牢度均達最高級（No bleed or discoloration，完全不滲色、不變色）。",
+            "原文特別指出：若含碳黑塗料或油墨之耐性表現不良，其根本限制通常來自黏結劑樹脂系統（Binder system），而非特種碳黑本身。"
+          ],
+          "applications": [
+            "車輛外裝塗料",
+            "工程塑膠部件",
+            "建築外牆氟碳烤漆",
+            "農用防老化黑膜",
+            "耐高溫塗層。"
           ]
         }
       ],
