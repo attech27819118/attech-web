@@ -17,21 +17,8 @@ const PORT = process.env.PORT || 3000;
 const GOOGLE_SHEET_VIEW_URL = process.env.GOOGLE_SHEET_VIEW_URL || 'https://docs.google.com/spreadsheets/d/1rsS0tsO1kX9G0HPSBerrI9Jo8SerZRAzjTrMMPNYays/edit?gid=317142515#gid=317142515';
 
 // ----------------------------------------------------
-// 0. PIMS 集中資料庫即時連線 (Single Source of Truth)
+// 0. 純靜態 ERP 對照表載入 (已解除本機 PIMS SQLite 直連)
 // ----------------------------------------------------
-let pimsDb = null;
-try {
-    const Database = require('D:/Jay/vscode/techdatas/node_modules/better-sqlite3');
-    const pimsDbPath = path.resolve('D:/Jay/vscode/techdatas/chemical_pims.db');
-    if (fs.existsSync(pimsDbPath)) {
-        pimsDb = new Database(pimsDbPath, { readonly: true, fileMustExist: true });
-        pimsDb.pragma('journal_mode = WAL');
-        console.log('✅ [PIMS DB] 成功直連公槽核心資料庫 (chemical_pims.db)，實現動態即時資料同步！');
-    }
-} catch (err) {
-    console.warn('⚠️ [PIMS DB] 公槽資料庫直連未就緒，使用靜態快取備援:', err.message);
-}
-
 let productErpMap = {};
 try {
     const erpMapPath = path.join(__dirname, 'product_erp_map.json');
@@ -45,21 +32,6 @@ try {
 function resolveProductErp(name) {
     if (!name || typeof name !== 'string') return null;
     const clean = name.trim();
-    
-    // 優先向活體 PIMS 資料庫即時查詢
-    if (pimsDb) {
-        try {
-            const row = pimsDb.prepare(`
-                SELECT erp_no FROM products 
-                WHERE erp_no = ? 
-                   OR web_display_name = ? 
-                   OR product_name = ?
-                   OR web_display_name = ? COLLATE NOCASE
-                LIMIT 1
-            `).get(clean, clean, clean, clean);
-            if (row && row.erp_no) return row.erp_no;
-        } catch (e) {}
-    }
 
     if (productErpMap[clean]) return productErpMap[clean].erp_no;
     if (productErpMap[clean.toLowerCase()]) return productErpMap[clean.toLowerCase()].erp_no;
@@ -76,55 +48,6 @@ function formatProductWithErp(itemStr) {
         return `${itemStr} [ERP: ${erp}]`;
     }
     return itemStr;
-}
-
-function enrichWithLivePims(items) {
-    if (!pimsDb || !Array.isArray(items)) return items;
-    try {
-        const stmt = pimsDb.prepare(`
-            SELECT erp_no, category_id, product_name, web_display_name, cas_display,
-                   reach_status, rohs_status, food_contact_fda, pfoa_pfos, un_no, dg_class,
-                   packaging_spec
-            FROM products
-            WHERE is_active = 1
-        `);
-        const allDbProds = stmt.all();
-        
-        // Build fast map
-        const dbMap = {};
-        for (const p of allDbProds) {
-            if (p.erp_no) dbMap[p.erp_no] = p;
-            if (p.web_display_name) {
-                dbMap[p.web_display_name.trim().toLowerCase()] = p;
-            }
-            if (p.product_name) {
-                dbMap[p.product_name.trim().toLowerCase()] = p;
-            }
-        }
-        
-        for (const it of items) {
-            const pName = (it.product_name || '').trim().toLowerCase();
-            const pErp = it.erp_no;
-            const match = (pErp && dbMap[pErp]) || dbMap[pName];
-            if (match) {
-                it.erp_no = match.erp_no;
-                it.cas_no = match.cas_display || it.cas_no || '';
-                it.packaging_spec = match.packaging_spec || '';
-                it.compliance = {
-                    reach: match.reach_status || '-',
-                    rohs: match.rohs_status || '-',
-                    fda: match.food_contact_fda || '-',
-                    pfoa_pfos: match.pfoa_pfos || '-',
-                    un_no: match.un_no || '-',
-                    dg_class: match.dg_class || '-'
-                };
-                it.pims_live = true;
-            }
-        }
-    } catch (e) {
-        console.warn('[PIMS ENRICH] 即時注入警告:', e.message);
-    }
-    return items;
 }
 
 // ----------------------------------------------------
@@ -172,59 +95,17 @@ app.use((req, res, next) => {
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
-// 靜態資源目錄（提供 doc, tds, img 下載與靜態託管，並配置快取）
-// ----------------------------------------------------
-// 1.5. 動態產品 API 與 PIMS 資料庫即時直連攔截器 (Single Source of Truth)
-// ----------------------------------------------------
-// (A) 提供全產品即時 REST API
-app.get('/api/live/products', (req, res) => {
-    if (!pimsDb) {
-        return res.status(503).json({ error: 'PIMS Database connection not available' });
-    }
-    try {
-        const { search, category, erp } = req.query;
-        let sql = 'SELECT * FROM products WHERE is_active = 1';
-        const params = [];
-        if (erp) {
-            sql += ' AND erp_no = ?';
-            params.push(erp);
-        }
-        if (category) {
-            sql += ' AND erp_no LIKE ?';
-            params.push(`${category}%`);
-        }
-        if (search) {
-            sql += ' AND (product_name LIKE ? OR web_display_name LIKE ? OR cas_display LIKE ? OR erp_no LIKE ?)';
-            const term = `%${search}%`;
-            params.push(term, term, term, term);
-        }
-        sql += ' ORDER BY erp_no ASC';
-        const rows = pimsDb.prepare(sql).all(...params);
-        res.json({ total: rows.length, products: rows });
-    } catch (e) {
-        res.status(500).json({ error: e.message });
-    }
-});
-
-// (B) 攔截前端靜態 JSON 載入，即時自 PIMS 注入最新物性與合規數據
+// 靜態資源目錄（提供 doc, tds, img 下載與純靜態 JSON 託管）
 app.get('/json/:brand/:file', (req, res, next) => {
     const filename = req.params.file;
     if (!filename.endsWith('.json')) return next();
-    
+
     const filePath = path.join(__dirname, 'json', req.params.brand, filename);
     if (!fs.existsSync(filePath)) return next();
 
-    try {
-        let items = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-        if (Array.isArray(items) && pimsDb) {
-            items = enrichWithLivePims(items);
-        }
-        res.setHeader('Content-Type', 'application/json; charset=utf-8');
-        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-        return res.json(items);
-    } catch (e) {
-        return next();
-    }
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-cache, must-revalidate');
+    return res.sendFile(filePath);
 });
 
 // ----------------------------------------------------
@@ -251,7 +132,7 @@ app.use((req, res, next) => {
     }
 
     // 3. 阻擋專案根目錄敏感設定檔
-    if (/^\/(package\.json|package-lock\.json|config\.json|product_erp_map\.json|server\.js|lambda\.js)$/i.test(lowerPath)) {
+    if (/^\/(package\.json|package-lock\.json|product_erp_map\.json|server\.js|lambda\.js)$/i.test(lowerPath)) {
         return res.status(403).type('text/plain').send('403 Forbidden: System file is protected.');
     }
 
@@ -263,7 +144,9 @@ app.use(express.static(path.join(__dirname), {
     setHeaders: (res, filePath) => {
         if (filePath.endsWith('.html')) {
             res.setHeader('Cache-Control', 'no-cache, must-revalidate');
-        } else if (filePath.match(/\.(jpg|jpeg|png|gif|webp|svg|pdf|docx|woff2?)$/)) {
+        } else if (filePath.match(/\.(pdf|docx)$/i)) {
+            res.setHeader('Cache-Control', 'public, max-age=300, must-revalidate');
+        } else if (filePath.match(/\.(jpg|jpeg|png|gif|webp|svg|woff2?)$/i)) {
             res.setHeader('Cache-Control', 'public, max-age=604800, immutable');
         }
     }

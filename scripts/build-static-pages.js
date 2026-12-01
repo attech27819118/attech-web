@@ -34,7 +34,10 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
             const masterData = JSON.parse(fs.readFileSync(masterFilePath, 'utf8'));
             allProductsCache['mpi_master'] = masterData;
             for (const file of brandObj.files) {
-                allProductsCache[file.key] = masterData.filter(p => p.applications_data && p.applications_data[file.key]);
+                allProductsCache[file.key] = masterData.filter(p => {
+                    const apps = p.applications || p.applications_data;
+                    return apps && apps[file.key];
+                });
             }
         }
     } else if (brandObj.files) {
@@ -67,11 +70,13 @@ function getProductApplications(p, partnerKey, lineKey, configData) {
     const pName = p.product_name || p.name || '';
     const safeName = encodeURIComponent(pName);
 
-    // 1. 若有 applications_data (如 MPI 等)
-    if (p.applications_data && typeof p.applications_data === 'object') {
-        for (const [appKey, appObj] of Object.entries(p.applications_data)) {
-            if (appObj && appObj.application_title_zh) {
-                const title = String(appObj.application_title_zh).trim();
+    // 1. 若有 applications / applications_data (如 MPI 等)
+    const appsMap = p.applications || p.applications_data;
+    if (appsMap && typeof appsMap === 'object') {
+        for (const [appKey, appObj] of Object.entries(appsMap)) {
+            const rawTitle = appObj && (appObj.title_zh || appObj.application_title_zh);
+            if (rawTitle) {
+                const title = String(rawTitle).trim();
                 if (title && !apps.some(a => a.title === title)) {
                     apps.push({
                         title: title,
@@ -133,12 +138,14 @@ function getProductDescription(p, partnerKey, lineKey) {
     let desc = p.properties || p.performance || '';
 
     if (!desc && pLower === 'mpi') {
-        // MPI: 若 properties 為空，由 applications_data 中提取性能描述
+        // MPI: 若 properties 為空，由 applications / applications_data 中提取性能描述
         const lines = [];
-        if (p.applications_data && typeof p.applications_data === 'object') {
-            const currentAppData = p.applications_data[lineKey] || Object.values(p.applications_data)[0];
-            if (currentAppData && currentAppData.performance_descriptions_zh) {
-                for (const [, val] of Object.entries(currentAppData.performance_descriptions_zh)) {
+        const appsMap = p.applications || p.applications_data;
+        if (appsMap && typeof appsMap === 'object') {
+            const currentAppData = appsMap[lineKey] || Object.values(appsMap)[0];
+            const descZh = currentAppData && (currentAppData.descriptions_zh || currentAppData.performance_descriptions_zh);
+            if (descZh) {
+                for (const [, val] of Object.entries(descZh)) {
                     if (val && typeof val === 'string' && !lines.includes(val.trim())) {
                         lines.push(val.trim());
                     }
@@ -927,7 +934,7 @@ function getProductSeoInfo(p, partnerSlug, lineSlug, brandName, lineTitle) {
         } else if (lLower === 'adhesion_promoter') {
             categoryTag = '特用密著促進劑';
             categorySubTitle = '非氯系特用密著促進劑 (金屬與工程塑膠塗層)';
-        } else if (lLower === 'polyester_resin' || lLower === 'polyester_polyol' || lLower === 'modified_polyol') {
+        } else if (lLower === 'kuller_polymer' || lLower === 'polyester_resin' || lLower === 'polyester_polyol' || lLower === 'modified_polyol') {
             brandDisplay = 'Kuller';
             const subCat = (p.featured_categories && p.featured_categories[0]) || '';
             if (subCat === '低分子量聚酯樹脂' || lLower === 'polyester_polyol') {
@@ -1125,7 +1132,7 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
         }
 
         const linePageTitle = isOthers
-            ? `${lineTitle} 特化材料系列 | 宏威應用材料 ATTech Materials`
+            ? `${lineTitle} (特化材料) | 宏威應用材料 ATTech Materials`
             : `${lineTitle} (${brandName}) | 宏威應用材料 ATTech Materials`;
         const linePageDesc = isOthers
             ? (lineSlug === 'polyester_resin'

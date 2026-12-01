@@ -952,7 +952,7 @@ const DynamicTableRenderer = {
                 class: 'min-w-[150px]',
                 getValue: p => {
                     const appData = getAppSpecificData(p);
-                    return appData.performance_ratings || appData.featured_categories || p.featured_categories;
+                    return appData.ratings || appData.performance_ratings || appData.featured_categories || p.featured_categories;
                 },
                 render: p => renderCategorizedBadges(p)
             },
@@ -1343,7 +1343,7 @@ const DynamicTableRenderer = {
 
 function renderCategorizedBadges(p) {
     const appData = getAppSpecificData(p);
-    const ratings = appData.performance_ratings || p.performance_ratings;
+    const ratings = appData.ratings || appData.performance_ratings || p.performance_ratings;
     if (!ratings) return '—';
 
     const plusMap = { 1: '+', 2: '++', 3: '+++' };
@@ -1479,7 +1479,7 @@ function renderAccordionDetailCard(p) {
     const categoryOrder = ["ptfe", "scratch_and_abrasion", "texture", "special"];
     const groupedBadges = { "ptfe": [], "scratch_and_abrasion": [], "texture": [], "special": [] };
 
-    const ratings = appData.performance_ratings || p.performance_ratings;
+    const ratings = appData.ratings || appData.performance_ratings || p.performance_ratings;
     if (ratings) {
         Object.entries(featureConfig[AppState.lang]).forEach(([key, label]) => {
             const score = ratings[key] || 0;

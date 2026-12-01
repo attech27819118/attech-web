@@ -83,7 +83,10 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
                 const lineUrl = `${DOMAIN}/products/${partnerSlug}/${lineSlug}/`;
                 addUrl(lineUrl, 'weekly', '0.85');
 
-                const products = masterData.filter(p => p.applications_data && p.applications_data[lineSlug]);
+                const products = masterData.filter(p => {
+                    const apps = p.applications || p.applications_data;
+                    return apps && apps[lineSlug];
+                });
                 for (const p of products) {
                     const pName = p.product_name || p.name;
                     if (pName) {

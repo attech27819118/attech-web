@@ -24,8 +24,9 @@ sys.path.insert(0, os.path.join(ROOT_DIR, "scripts"))
 def sync_and_build():
     md_file = os.path.join(ROOT_DIR, 'techdatadb', '技術文件摘要與重點.md')
     
-    # 步驟 1：若存在技術文件 Markdown，自動萃取並同步至 JS 與 JSON
-    if os.path.exists(md_file) and "--skip-md" not in sys.argv:
+    # 步驟 1：預設跳過 .md 萃取（改由 ecosystem-hub /web-admin/ 維護 tech_database.json）
+    # 僅在明確傳入 --from-md 時才執行舊版 Markdown 萃取
+    if os.path.exists(md_file) and "--from-md" in sys.argv:
         print("📦 [1/2] 從 techdatadb/技術文件摘要與重點.md 萃取最新資料庫並同步至 JS...", flush=True)
         from build_tech_json import build_database_from_md
         build_database_from_md()

@@ -307,15 +307,16 @@ const AppState = {
 };
 
 function getAppSpecificData(p, lineKey = AppState.productLine) {
-    if (p && p.applications_data) {
-        if (lineKey && p.applications_data[lineKey]) {
-            return p.applications_data[lineKey];
+    const apps = (p && (p.applications || p.applications_data)) || null;
+    if (apps && typeof apps === 'object') {
+        if (lineKey && apps[lineKey]) {
+            return apps[lineKey];
         }
-        if (partnerConfigMap[AppState.partner] === 'mpi' && p.applications_data[AppState.productLine]) {
-            return p.applications_data[AppState.productLine];
+        if (partnerConfigMap[AppState.partner] === 'mpi' && apps[AppState.productLine]) {
+            return apps[AppState.productLine];
         }
-        const keys = Object.keys(p.applications_data);
-        if (keys.length > 0) return p.applications_data[keys[0]];
+        const keys = Object.keys(apps);
+        if (keys.length > 0) return apps[keys[0]];
     }
     return p || {};
 }

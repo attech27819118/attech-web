@@ -400,8 +400,7 @@ async function handleContactSubmit(event) {
                         event_label: payload.company || '未填公司',
                         lead_type: '詳細應用需求',
                         product_name: (payload.sampleReq || '未指定產品'),
-                        company_name: payload.company || '',
-                        contact_name: payload.contact || ''
+                        company_name: payload.company || ''
                     });
                 }
             } catch (gtagErr) {

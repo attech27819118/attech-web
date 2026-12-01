@@ -40,7 +40,10 @@ class ProductRepository {
                 const data = await res.json();
                 AppState.allProductsCache['mpi_master'] = data;
                 (brandConfig.files || []).forEach(file => {
-                    AppState.allProductsCache[file.key] = data.filter(p => p.applications_data && p.applications_data[file.key]);
+                    AppState.allProductsCache[file.key] = data.filter(p => {
+                        const apps = p.applications || p.applications_data;
+                        return apps && apps[file.key];
+                    });
                 });
                 return data;
             } catch (err) {

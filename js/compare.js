@@ -64,7 +64,7 @@ function toggleCompareProduct(productName, partnerKey = null, lineKey = null, pr
             if (p.brand_code === 'dorfketal' || p.brand === 'dorfketal') finalPartner = 'DorfKetal';
             else if (p.brand_code === 'orion' || p.brand === 'orion') finalPartner = 'Orion';
             else if (p.brand_code === 'others' || p.brand === 'others' || p.brand_code === 'kuller') finalPartner = 'Others';
-            else if (p.applications_data) finalPartner = 'MPI';
+            else if (p.brand_code === 'mpi' || p.applications_data) finalPartner = 'MPI';
             else finalPartner = partnerKey || AppState.partner;
         }
         AppState.compareList.push({
@@ -237,7 +237,7 @@ function extractProductSpecs(p, item) {
         if (p.brand_code === 'dorfketal' || p.brand === 'dorfketal') partnerKey = 'DorfKetal';
         else if (p.brand_code === 'orion' || p.brand === 'orion') partnerKey = 'Orion';
         else if (p.brand_code === 'others' || p.brand === 'others' || p.brand_code === 'kuller') partnerKey = 'Others';
-        else if (p.applications_data) partnerKey = 'MPI';
+        else if (p.brand_code === 'mpi' || p.applications_data) partnerKey = 'MPI';
         else partnerKey = item?.partnerKey || 'MPI';
     }
 
@@ -246,26 +246,26 @@ function extractProductSpecs(p, item) {
     let descSource = {};
     let appTitle = '';
 
-    if (p.applications_data) {
-        const targetLineKey = item?.lineKey || (p.applications_data[AppState.productLine] ? AppState.productLine : null) || Object.keys(p.applications_data)[0];
-        if (targetLineKey && p.applications_data[targetLineKey]) {
-            appData = p.applications_data[targetLineKey];
+    const appsMap = p.applications || p.applications_data;
+    if (appsMap && typeof appsMap === 'object') {
+        const targetLineKey = item?.lineKey || (appsMap[AppState.productLine] ? AppState.productLine : null) || Object.keys(appsMap)[0];
+        if (targetLineKey && appsMap[targetLineKey]) {
+            appData = appsMap[targetLineKey];
         } else {
-            const firstKey = Object.keys(p.applications_data)[0];
-            if (firstKey) appData = p.applications_data[firstKey];
+            const firstKey = Object.keys(appsMap)[0];
+            if (firstKey) appData = appsMap[firstKey];
         }
 
         if (appData) {
-            if (appData.performance_ratings) {
-                ratings = {...appData.performance_ratings};
-            } else if (p.performance_ratings) {
-                ratings = {...p.performance_ratings};
+            const r = appData.ratings || appData.performance_ratings || p.performance_ratings;
+            if (r) {
+                ratings = {...r};
             }
-            const d = appData['performance_descriptions_' + lang] || appData.performance_descriptions_zh || appData['performance_descriptions_' + (lang === 'zh' ? 'en' : 'zh')] || p['performance_descriptions_' + lang] || p.performance_descriptions_zh;
+            const d = appData['descriptions_' + lang] || appData['performance_descriptions_' + lang] || appData.descriptions_zh || appData.performance_descriptions_zh || appData['descriptions_' + (lang === 'zh' ? 'en' : 'zh')] || appData['performance_descriptions_' + (lang === 'zh' ? 'en' : 'zh')] || p['performance_descriptions_' + lang] || p.performance_descriptions_zh;
             if (d) {
                 descSource = {...d};
             }
-            appTitle = appData['application_title_' + lang] || appData.application_title_zh || appData.application_title_en || '';
+            appTitle = appData['title_' + lang] || appData['application_title_' + lang] || appData.title_zh || appData.application_title_zh || appData.title_en || appData.application_title_en || '';
         }
     } else {
         if (p.performance_ratings) ratings = {...p.performance_ratings};
@@ -295,7 +295,7 @@ function extractProductSpecs(p, item) {
     const checkApp = (keys) => {
         for (const k of keys) {
             if (p[k] === true || p[k] === 1 || (typeof p[k] === 'string' && p[k] !== '0' && p[k] !== 'false' && p[k] !== '')) return true;
-            if (p.applications && (p.applications[k] === true || p.applications[k] === 1 || (typeof p.applications[k] === 'string' && p.applications[k] !== '0' && p.applications[k] !== ''))) return true;
+            if (p.applications && (p.applications[k] === true || p.applications[k] === 1 || (typeof p.applications[k] === 'object' && p.applications[k] !== null) || (typeof p.applications[k] === 'string' && p.applications[k] !== '0' && p.applications[k] !== ''))) return true;
             if (p.system && (p.system[k] === true || p.system[k] === 1 || (typeof p.system[k] === 'string' && p.system[k] !== '0' && p.system[k] !== ''))) return true;
             if (appData[k] || appData.applications?.[k] || appData.system?.[k]) return true;
             if (p.applications_data && p.applications_data[k]) return true;

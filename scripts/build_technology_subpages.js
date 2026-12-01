@@ -19,9 +19,34 @@ console.log('==================================================');
 console.log('🚀 ATTech 技術專區 - 依據 js/technology.js 一鍵建置靜態頁面');
 console.log('==================================================');
 
-// 1. 讀取並執行 js/technology.js
+// 1. 優先讀取公槽匯出之 json/tech_database.json (SSOT)，並同步更新 js/technology.js 內的 TECH_DATABASE
 const jsPath = path.join(ROOT_DIR, 'js', 'technology.js');
+const jsonPath = path.join(ROOT_DIR, 'json', 'tech_database.json');
 let jsCode = fs.readFileSync(jsPath, 'utf8');
+
+let externalDb = null;
+if (fs.existsSync(jsonPath)) {
+    try {
+        externalDb = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+        const dbMarker = 'const TECH_DATABASE = ';
+        const dbStart = jsCode.indexOf(dbMarker);
+        const renderMarker = '\n// ====================================================================\n// ';
+        const afterDbIdx = jsCode.indexOf('const TechState', dbStart);
+        if (dbStart !== -1 && afterDbIdx !== -1) {
+            const beforeDb = jsCode.slice(0, dbStart);
+            const afterDb = jsCode.slice(afterDbIdx);
+            const syncedJs = `${beforeDb}const TECH_DATABASE = ${JSON.stringify(externalDb, null, 2)};\n\n${afterDb}`;
+            if (syncedJs !== jsCode) {
+                fs.writeFileSync(jsPath, syncedJs, 'utf8');
+                jsCode = syncedJs;
+                console.log('🔄 已依據 json/tech_database.json (SSOT) 同步更新 js/technology.js');
+            }
+        }
+    } catch (e) {
+        console.warn('⚠️ 讀取 json/tech_database.json 失敗，改用 js/technology.js 內建資料:', e.message);
+    }
+}
+
 jsCode += '\nglobalThis.__EXPORT__ = { TECH_CATEGORIES, TECH_DATABASE, buildCategoryContentHtml, buildSingleDocLayoutHtml, getBestSubTabForCategory, TechState };';
 
 const globalScope = {
@@ -33,18 +58,9 @@ vm.runInContext(jsCode, context);
 const exp = context.__EXPORT__;
 
 const categories = exp.TECH_CATEGORIES;
-const database = exp.TECH_DATABASE;
+const database = externalDb || exp.TECH_DATABASE;
 
-console.log(`📦 成功載入前端資料庫：共 ${categories.length} 大分類、${Object.keys(database).length} 條專題資料`);
-
-// 2. 備份最新資料至 json/tech_database.json (保持同步備份)
-try {
-    const jsonPath = path.join(ROOT_DIR, 'json', 'tech_database.json');
-    fs.writeFileSync(jsonPath, JSON.stringify(database, null, 2), 'utf8');
-    console.log('💾 已自動同步備份資料庫至 json/tech_database.json');
-} catch (e) {
-    console.warn('⚠️ 備份 JSON 失敗:', e.message);
-}
+console.log(`📦 成功載入技術資料庫：共 ${categories.length} 大分類、${Object.keys(database).length} 條專題資料`);
 
 // 3. 讀取 index.html 樣板
 const templateShell = fs.readFileSync(path.join(ROOT_DIR, 'index.html'), 'utf8');
@@ -419,7 +435,7 @@ ${contentHtml}
     }
 
     // Title & Meta SEO
-    const pageTitle = `${cat.name} | 宏威應用材料 ATTech Materials`;
+    const pageTitle = `${cat.titleZh || cat.name} | 宏威應用材料 Discover The Link To Life`;
     pageHtml = pageHtml.replace(/<title[^>]*>.*?<\/title>/, `<title id="web-title">${pageTitle}</title>`);
     pageHtml = pageHtml.replace(/<meta\s+name="description"\s+content="[^"]*"/, `<meta name="description" content="${metaDesc}"`);
     pageHtml = pageHtml.replace(/<link\s+rel="canonical"\s+href="[^"]*"/, `<link rel="canonical" href="${canonicalUrl}"`);
