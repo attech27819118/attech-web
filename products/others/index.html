@@ -1073,7 +1073,7 @@
                             class="flex flex-col sm:flex-row justify-between sm:items-center gap-2 mb-3 pb-2.5 border-b border-gray-200">
                             <div class="flex flex-wrap items-center gap-3">
                                 <h3 class="f-size-base f-weight-bold text-slate-900 flex items-center gap-2">
-                                    <span id="dir-current-path" class="text-blue-950 f-weight-bold"><a href="/products/" class="text-slate-500 hover:text-blue-900 hover:underline transition-colors font-medium">產品</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/others/" class="text-slate-600 hover:text-blue-900 hover:underline transition-colors font-semibold">其他特化材料</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/others/kuller_polymer/" class="text-slate-700 hover:text-blue-900 hover:underline transition-colors font-semibold">Kuller 聚酯樹脂</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <span class="f-weight-bold text-blue-950">全系列產品</span></span>
+                                    <span id="dir-current-path" class="text-blue-950 f-weight-bold"><a href="/products/" class="text-slate-500 hover:text-blue-900 hover:underline transition-colors font-medium">產品</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/others/" class="text-slate-600 hover:text-blue-900 hover:underline transition-colors font-semibold">其他特化材料</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/others/polyester_resin/" class="text-slate-700 hover:text-blue-900 hover:underline transition-colors font-semibold">聚酯樹脂</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <span class="f-weight-bold text-blue-950">全系列產品</span></span>
                                     <span id="dir-match-count" class="bg-blue-100 text-blue-900 f-size-xs px-2 py-0.5 rounded-full f-weight-bold">37</span>
                                 </h3>
                                 <!-- 純文字評分提示 (僅在 MPI 時顯示) -->
@@ -1089,603 +1089,889 @@
                             </div>
                         </div>
 
+                        
+                    <div id="polyester-resin-benchmark-banner"
+                        class="mb-5 rounded-xl border border-blue-200 bg-gradient-to-r from-blue-50/80 via-slate-50 to-indigo-50/60 p-4 sm:p-5 shadow-xs">
+                        <div class="space-y-1.5">
+                            <h4 class="text-base sm:text-lg font-bold text-slate-900 tracking-tight">
+                                歐系高階聚酯樹脂 / 結晶多元醇 同級替代與配方評估
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
+                                本公司針對業界歐系同級聚酯樹脂（<strong>DYNAPOL®</strong>）與（<strong>DYNACOLL®</strong>），提供物性平行比對、相容性評估與高品質替代方案。為保護客戶配方機密，完整比較清單不對外公開，歡迎<a
+                                    href="/contact/?mode=detailed"
+                                    class="text-blue-900 font-bold hover:underline">聯繫業務</a>索取一對一型號建議與測試樣品。
+                            </p>
+                            <div class="text-[11px] text-slate-400 mt-1">
+                                * DYNAPOL® 與 DYNACOLL® 為 Evonik 註冊商標，文中所述型號僅用於同級性能對照參考。
+                            </div>
+                        </div>
+                    </div>
                         <div class="table-container sticky-table custom-scrollbar w-full overflow-x-auto">
                             <table class="w-full text-left border-collapse f-size-sm table-auto min-w-full">
                                 <thead>
-                                    <!-- 表頭由 JS 策略動態插入 -->
-                                </thead>
+                    <tr class="bg-slate-100/90 text-slate-800 text-xs font-bold border-b border-gray-200">
+                        <th class="py-2.5 px-3 min-w-[125px] text-center"><span class="th-title">產品名稱</span></th>
+                        <th class="py-2.5 px-3 min-w-[85px] text-center"><span class="th-title">物態 / 外觀</span></th>
+                        <th class="py-2.5 px-3 min-w-[75px] text-center"><span class="th-title">玻璃化溫度</span><br><span class="th-unit">Tg (°C)</span></th>
+                        <th class="py-2.5 px-3 min-w-[70px] text-center"><span class="th-title">分子量</span><br><span class="th-unit">Mn</span></th>
+                        <th class="py-2.5 px-3 min-w-[80px] text-center"><span class="th-title">羥值</span><br><span class="th-unit">(mgKOH/g)</span></th>
+                        <th class="py-2.5 px-3 min-w-[75px] text-center"><span class="th-title">酸值</span><br><span class="th-unit">(mgKOH/g)</span></th>
+                        <th class="py-2.5 px-3 min-w-[65px] text-center"><span class="th-title">熔點</span><br><span class="th-unit">(°C)</span></th>
+                        <th class="py-2.5 px-3 min-w-[65px] text-center"><span class="th-title">軟化點</span><br><span class="th-unit">(°C)</span></th>
+                        <th class="py-2.5 px-3 min-w-[160px] text-center"><span class="th-title">主要應用領域</span></th>
+                    </tr>
+                </thead>
                                 <tbody id="directory-matrix-body" class="divide-y divide-gray-200 text-slate-800 f-weight-normal">
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6059" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206059/" title="查看 RS 6059 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6059
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6059" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206059/" title="查看 RS 6059 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6059
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6059" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206059/" title="查看 RS 6059 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">無定形態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">10</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">1800</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">50-60</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">55</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6067" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206067/" title="查看 RS 6067 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6067
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6067" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206067/" title="查看 RS 6067 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6067
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6067" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206067/" title="查看 RS 6067 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">無定形態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">30-40</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">78</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6069" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206069/" title="查看 RS 6069 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6069
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6069" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206069/" title="查看 RS 6069 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6069
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6069" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206069/" title="查看 RS 6069 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">無定形態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">30-40</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">77</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6073" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206073/" title="查看 RS 6073 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6073
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6073" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206073/" title="查看 RS 6073 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6073
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6073" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206073/" title="查看 RS 6073 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">無定形態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">5500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">18-24</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">87</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6078" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206078/" title="查看 RS 6078 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6078
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6078" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206078/" title="查看 RS 6078 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6078
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6078" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206078/" title="查看 RS 6078 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">無定形態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">50</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">2600</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">37-45</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">96</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6131" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206131/" title="查看 RS 6131 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6131
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6131" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206131/" title="查看 RS 6131 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6131
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6131" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206131/" title="查看 RS 6131 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">30</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">39</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6128" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206128/" title="查看 RS 6128 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6128
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6128" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206128/" title="查看 RS 6128 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6128
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6128" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206128/" title="查看 RS 6128 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-50</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">5500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">18-25</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6119" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206119/" title="查看 RS 6119 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6119
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6119" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206119/" title="查看 RS 6119 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6119
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6119" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、聚氨酯彈性體、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206119/" title="查看 RS 6119 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、聚氨酯彈性體、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6071" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206071/" title="查看 RS 6071 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6071
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6071" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206071/" title="查看 RS 6071 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6071
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6071" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206071/" title="查看 RS 6071 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-25</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">1000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">100-120</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6108" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206108/" title="查看 RS 6108 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6108
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6108" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206108/" title="查看 RS 6108 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6108
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6108" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、聚氨酯彈性體</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206108/" title="查看 RS 6108 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-15</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、聚氨酯彈性體</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6183" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206183/" title="查看 RS 6183 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6183
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6183" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206183/" title="查看 RS 6183 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6183
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6183" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206183/" title="查看 RS 6183 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">56</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">62</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6184" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206184/" title="查看 RS 6184 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6184
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6184" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206184/" title="查看 RS 6184 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6184
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6184" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206184/" title="查看 RS 6184 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">8500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">12-18</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">57</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">64</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6173" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206173/" title="查看 RS 6173 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6173
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6173" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206173/" title="查看 RS 6173 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6173
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6173" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206173/" title="查看 RS 6173 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-40</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">95</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6193" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206193/" title="查看 RS 6193 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6193
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6193" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206193/" title="查看 RS 6193 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6193
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6193" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206193/" title="查看 RS 6193 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">70</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">77</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6194" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206194/" title="查看 RS 6194 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6194
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6194" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206194/" title="查看 RS 6194 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6194
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6194" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206194/" title="查看 RS 6194 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">65</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">73</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6195" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206195/" title="查看 RS 6195 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6195
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6195" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206195/" title="查看 RS 6195 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6195
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6195" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206195/" title="查看 RS 6195 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">5500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">15-25</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">72</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">79</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6197" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206197/" title="查看 RS 6197 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6197
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6197" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206197/" title="查看 RS 6197 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6197
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6197" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206197/" title="查看 RS 6197 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤5</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">115</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">117</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6198" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206198/" title="查看 RS 6198 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6198
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6198" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206198/" title="查看 RS 6198 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6198
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6198" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206198/" title="查看 RS 6198 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">5000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">15-25</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤5</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">115</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">118</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6248" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206248/" title="查看 RS 6248 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6248
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6248" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206248/" title="查看 RS 6248 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6248
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6248" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠、UV 樹脂</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206248/" title="查看 RS 6248 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤3</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">90</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">95</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、UV 樹脂</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6168" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206168/" title="查看 RS 6168 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6168
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6168" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206168/" title="查看 RS 6168 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6168
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6168" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206168/" title="查看 RS 6168 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">85</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6163" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206163/" title="查看 RS 6163 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6163
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6163" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206163/" title="查看 RS 6163 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6163
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6163" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206163/" title="查看 RS 6163 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-18</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">92</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6164" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206164/" title="查看 RS 6164 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6164
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">聚酯多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6164" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206164/" title="查看 RS 6164 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6164
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6164" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">聚酯多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206164/" title="查看 RS 6164 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-25</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">3500</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">27-35</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">123</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6217" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206217/" title="查看 RS 6217 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6217
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6217" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206217/" title="查看 RS 6217 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6217
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6217" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206217/" title="查看 RS 6217 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">2000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">45-55</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6227" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206227/" title="查看 RS 6227 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6227
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6227" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206227/" title="查看 RS 6227 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6227
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6227" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206227/" title="查看 RS 6227 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">2000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">51-58</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6331" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206331/" title="查看 RS 6331 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6331
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6331" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206331/" title="查看 RS 6331 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6331
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6331" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206331/" title="查看 RS 6331 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-60</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">2400</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">45-55</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤6</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5806" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%205806/" title="查看 RS 5806 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 5806
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5806" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%205806/" title="查看 RS 5806 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 5806
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 5806" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠、軟包裝</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%205806/" title="查看 RS 5806 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">50000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠、軟包裝</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5807" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%205807/" title="查看 RS 5807 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 5807
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5807" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%205807/" title="查看 RS 5807 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 5807
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 5807" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%205807/" title="查看 RS 5807 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-15</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">30000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">30</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5800" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%205800/" title="查看 RS 5800 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 5800
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">改性多元醇</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 5800" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%205800/" title="查看 RS 5800 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 5800
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 5800" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">改性多元醇、聚氨酯熱熔膠</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%205800/" title="查看 RS 5800 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-15</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">10000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">25</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">聚氨酯熱熔膠</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6204" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206204/" title="查看 RS 6204 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6204
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6204" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206204/" title="查看 RS 6204 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6204
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6204" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨、接著劑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206204/" title="查看 RS 6204 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">液態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-30</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">10000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">6-12</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨、接著劑</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6208" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/RS%206208/" title="查看 RS 6208 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    RS 6208
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="RS 6208" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/RS%206208/" title="查看 RS 6208 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        RS 6208
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="RS 6208" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨、接著劑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/RS%206208/" title="查看 RS 6208 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">結晶態</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">-10</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">15000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-10</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤4</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">95</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨、接著劑</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 711" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20711/" title="查看 CP 711 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 711
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 711" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20711/" title="查看 CP 711 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 711
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 711" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨、接著劑、罐頭塗料、熱密封塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20711/" title="查看 CP 711 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">45</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">16000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">5-10</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨、接著劑、罐頭塗料、熱密封塗料</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 710" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20710/" title="查看 CP 710 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 710
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 710" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20710/" title="查看 CP 710 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 710
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 710" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20710/" title="查看 CP 710 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">63</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">20000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 708" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20708/" title="查看 CP 708 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 708
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 708" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20708/" title="查看 CP 708 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 708
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 708" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨、熱密封塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20708/" title="查看 CP 708 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">65</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">20000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤5</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨、熱密封塗料</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 706" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20706/" title="查看 CP 706 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 706
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 706" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20706/" title="查看 CP 706 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 706
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 706" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨、接著劑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20706/" title="查看 CP 706 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">67</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">20000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨、接著劑</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 705" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20705/" title="查看 CP 705 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 705
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 705" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20705/" title="查看 CP 705 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 705
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 705" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、印刷油墨</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20705/" title="查看 CP 705 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">67</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">15000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">印刷油墨</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 752" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20752/" title="查看 CP 752 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 752
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 752" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20752/" title="查看 CP 752 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 752
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 752" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、罐頭塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20752/" title="查看 CP 752 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">70</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">18000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤2</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">罐頭塗料</td>
         </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 712" data-brand="others" data-line="kuller_polymer">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/others/kuller_polymer/CP%20712/" title="查看 CP 712 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    CP 712
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">高分子量聚酯樹脂</div>
+        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="CP 712" data-brand="Others" data-line="polyester_resin">
+            <td class="py-3 px-3.5 font-bold text-slate-900 align-middle min-w-[125px]">
+                <div class="flex flex-col items-start gap-1 w-full py-0.5">
+                    <a href="/products/others/polyester_resin/CP%20712/" title="查看 CP 712 完整規格與應用" class="f-weight-bold text-blue-950 hover:underline break-words leading-snug min-w-0 w-full text-left block">
+                        CP 712
+                    </a>
+                    <div class="flex items-center gap-1.5 shrink-0 select-none mt-1.5 whitespace-nowrap">
+                        <button data-action="toggle-compare" data-product="CP 712" data-partner="Others" data-line="polyester_resin" class="compare-icon-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-blue-900 hover:bg-blue-50 bg-slate-50 border border-slate-200 active:scale-90 text-sm font-medium cursor-pointer shrink-0 whitespace-nowrap" title="加入比較 (最多4項)" aria-label="加入比較">
+                            <i class="fa-solid fa-scale-balanced text-xs shrink-0"></i>
+                            <span class="shrink-0 whitespace-nowrap">比較</span>
+                        </button>
+                    </div>
+                </div>
             </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">提供卓越的加工相容性、表面改質效果與穩定物性，完整配方諮詢與規格建議請洽宏威應用材料技術團隊。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">高分子量聚酯樹脂、罐頭塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/others/kuller_polymer/CP%20712/" title="查看 CP 712 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
+            <td class="py-3 px-3.5 min-w-[85px] text-center f-weight-medium text-slate-900 align-middle">固體</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">102</td>
+            <td class="py-3 px-3.5 min-w-[70px] text-center f-weight-medium text-slate-900 align-middle">15000</td>
+            <td class="py-3 px-3.5 min-w-[80px] text-center f-weight-medium text-slate-900 align-middle">4-7</td>
+            <td class="py-3 px-3.5 min-w-[75px] text-center f-weight-medium text-slate-900 align-middle">≤3</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[65px] text-center f-weight-medium text-slate-900 align-middle">—</td>
+            <td class="py-3 px-3.5 min-w-[160px] text-center f-weight-medium text-slate-900 align-middle">罐頭塗料</td>
         </tr></tbody>
                             </table>
                         </div>
@@ -1693,7 +1979,7 @@
                 </div>
             </div>
         </section>
-                                                                                                                                                                    <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
+                                                                                                                                                                        <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
     <section id="tab-technology" class="tab-content" role="tabpanel" aria-labelledby="nav-technology">
         <style>
         .tech-layout-container {
@@ -3596,10 +3882,10 @@
             window.dataLayer = window.dataLayer || [];
             window.dataLayer.push({
                 event: 'view_item_list',
-                item_list_id: "kuller_polymer",
-                item_list_name: "Kuller 聚酯樹脂",
+                item_list_id: "polyester_resin",
+                item_list_name: "聚酯樹脂",
                 product_brand: "Others",
-                product_category: "Kuller 聚酯樹脂"
+                product_category: "聚酯樹脂"
             });
         })();
     </script>

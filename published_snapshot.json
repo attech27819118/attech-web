@@ -14070,28 +14070,35 @@
         }
       ]
     },
-    "others::kuller_polymer": {
+    "others::polyester_resin": {
       "brandName": "Others",
-      "fileTitle": "Kuller 聚酯樹脂",
+      "fileTitle": "聚酯樹脂",
       "items": [
         {
-          "product_id": "kuller_rs-6059",
           "product_name": "RS 6059",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "無定形態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "無定形態",
@@ -14102,31 +14109,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 55
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6067",
           "product_name": "RS 6067",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "無定形態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "無定形態",
@@ -14137,31 +14146,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 78
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6069",
           "product_name": "RS 6069",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "無定形態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "無定形態",
@@ -14172,32 +14183,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 77
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6073",
           "product_name": "RS 6073",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "無定形態",
           "application_fields_zh": "聚氨酯熱熔膠、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "無定形態",
@@ -14208,34 +14220,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 87
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6078",
           "product_name": "RS 6078",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "無定形態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "無定形態",
@@ -14246,34 +14257,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 96
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6131",
           "product_name": "RS 6131",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "UV 樹脂",
-            "聚氨酯彈性體",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": true,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 1,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 1,
+            "pu_elastomer": 1,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14284,43 +14294,33 @@
             "acid_value": "≤2",
             "melt_point_c": 30,
             "softening_point_c": 39
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "uv_resin": {
-              "featured": true
-            },
-            "pu_elastomer": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6128",
           "product_name": "RS 6128",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "UV 樹脂",
-            "聚氨酯彈性體",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": true,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 1,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 1,
+            "pu_elastomer": 1,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14331,42 +14331,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "uv_resin": {
-              "featured": true
-            },
-            "pu_elastomer": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6119",
           "product_name": "RS 6119",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "聚氨酯彈性體",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、聚氨酯彈性體、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 1,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14377,40 +14368,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "pu_elastomer": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6071",
           "product_name": "RS 6071",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "UV 樹脂",
-            "聚氨酯彈性體",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、UV 樹脂、聚氨酯彈性體、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": true,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 1,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 1,
+            "pu_elastomer": 1,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14421,41 +14405,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "uv_resin": {
-              "featured": true
-            },
-            "pu_elastomer": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6108",
           "product_name": "RS 6108",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "聚氨酯彈性體"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、聚氨酯彈性體",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 1,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14466,35 +14442,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "pu_elastomer": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6183",
           "product_name": "RS 6183",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "軟包裝"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠、軟包裝",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14505,34 +14479,33 @@
             "acid_value": "≤2",
             "melt_point_c": 56,
             "softening_point_c": 62
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6184",
           "product_name": "RS 6184",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14543,31 +14516,33 @@
             "acid_value": "≤2",
             "melt_point_c": 57,
             "softening_point_c": 64
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6173",
           "product_name": "RS 6173",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14578,31 +14553,33 @@
             "acid_value": "≤2",
             "melt_point_c": 95,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6193",
           "product_name": "RS 6193",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14613,31 +14590,33 @@
             "acid_value": "≤2",
             "melt_point_c": 70,
             "softening_point_c": 77
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6194",
           "product_name": "RS 6194",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14648,31 +14627,33 @@
             "acid_value": "≤2",
             "melt_point_c": 65,
             "softening_point_c": 73
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6195",
           "product_name": "RS 6195",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14683,31 +14664,33 @@
             "acid_value": "≤2",
             "melt_point_c": 72,
             "softening_point_c": 79
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6197",
           "product_name": "RS 6197",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14718,31 +14701,33 @@
             "acid_value": "≤5",
             "melt_point_c": 115,
             "softening_point_c": 117
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6198",
           "product_name": "RS 6198",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14753,32 +14738,33 @@
             "acid_value": "≤5",
             "melt_point_c": 115,
             "softening_point_c": 118
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6248",
           "product_name": "RS 6248",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠",
-            "UV 樹脂"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠、UV 樹脂",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": true,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 1,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 1,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14789,34 +14775,33 @@
             "acid_value": "≤3",
             "melt_point_c": 90,
             "softening_point_c": 95
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "uv_resin": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6168",
           "product_name": "RS 6168",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14827,31 +14812,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 85
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6163",
           "product_name": "RS 6163",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14862,31 +14849,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 92
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6164",
           "product_name": "RS 6164",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "聚酯多元醇",
-            "聚氨酯熱熔膠"
+            "低分子量聚酯樹脂"
           ],
+          "category": "聚酯多元醇",
           "composition_zh": "聚酯多元醇",
           "appearance": "結晶態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "聚酯多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -14897,31 +14886,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": 123
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6217",
           "product_name": "RS 6217",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14932,31 +14923,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6227",
           "product_name": "RS 6227",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -14967,31 +14960,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6331",
           "product_name": "RS 6331",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -15002,32 +14997,33 @@
             "acid_value": "≤6",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-5806",
           "product_name": "RS 5806",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠",
-            "軟包裝"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠、軟包裝",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 1,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -15038,34 +15034,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            },
-            "flexible_packaging": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-5807",
           "product_name": "RS 5807",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -15076,31 +15071,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-5800",
           "product_name": "RS 5800",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "改性多元醇",
-            "聚氨酯熱熔膠"
+            "改性多元醇"
           ],
+          "category": "改性多元醇",
           "composition_zh": "改性多元醇",
           "appearance": "液態",
           "application_fields_zh": "聚氨酯熱熔膠",
-          "category": "改性多元醇",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 1,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -15111,32 +15108,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "pu_hot_melt_adhesive": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6204",
           "product_name": "RS 6204",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨",
-            "接著劑"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "液態",
           "application_fields_zh": "印刷油墨、接著劑",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 1,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "液態",
@@ -15147,35 +15145,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            },
-            "adhesives": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_rs-6208",
           "product_name": "RS 6208",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨",
-            "接著劑"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "結晶態",
           "application_fields_zh": "印刷油墨、接著劑",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 1,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "結晶態",
@@ -15186,37 +15182,33 @@
             "acid_value": "≤4",
             "melt_point_c": null,
             "softening_point_c": 95
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            },
-            "adhesives": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-711",
           "product_name": "CP 711",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨",
-            "接著劑",
-            "罐頭塗料",
-            "熱密封塗料"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "印刷油墨、接著劑、罐頭塗料、熱密封塗料",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 1,
+            "can_coating": 1,
+            "heat_seal_coating": 1
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15227,40 +15219,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            },
-            "adhesives": {
-              "featured": true
-            },
-            "can_coating": {
-              "featured": true
-            },
-            "heat_seal_coating": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-710",
           "product_name": "CP 710",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "印刷油墨",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15271,32 +15256,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-708",
           "product_name": "CP 708",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨",
-            "熱密封塗料"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "印刷油墨、熱密封塗料",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 1
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15307,35 +15293,33 @@
             "acid_value": "≤5",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            },
-            "heat_seal_coating": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-706",
           "product_name": "CP 706",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨",
-            "接著劑"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "印刷油墨、接著劑",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 1,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15346,34 +15330,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            },
-            "adhesives": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-705",
           "product_name": "CP 705",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "印刷油墨"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "印刷油墨",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 1,
+            "adhesives": 0,
+            "can_coating": 0,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15384,31 +15367,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "printing_inks": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-752",
           "product_name": "CP 752",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "罐頭塗料"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "罐頭塗料",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 1,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15419,31 +15404,33 @@
             "acid_value": "≤2",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "can_coating": {
-              "featured": true
-            }
           }
         },
         {
-          "product_id": "kuller_cp-712",
           "product_name": "CP 712",
           "brand_code": "kuller",
-          "erp_no": "待編",
           "featured_categories": [
-            "高分子量聚酯樹脂",
-            "罐頭塗料"
+            "高分子量聚酯樹脂"
           ],
+          "category": "高分子量聚酯樹脂",
           "composition_zh": "高分子量聚酯樹脂",
           "appearance": "固體",
           "application_fields_zh": "罐頭塗料",
-          "category": "高分子量聚酯樹脂",
           "system": {
-            "waterborne": false,
-            "solvent_borne": false,
-            "energy curable coatings and inks": false,
-            "powder_coating": false
+            "waterborne": 0,
+            "solvent_borne": 0,
+            "energy curable coatings and inks": 0,
+            "powder_coating": 0
+          },
+          "applications": {
+            "pu_hot_melt_adhesive": 0,
+            "uv_resin": 0,
+            "pu_elastomer": 0,
+            "flexible_packaging": 0,
+            "printing_inks": 0,
+            "adhesives": 0,
+            "can_coating": 1,
+            "heat_seal_coating": 0
           },
           "typical_properties": {
             "physical_form": "固體",
@@ -15454,19 +15441,9 @@
             "acid_value": "≤3",
             "melt_point_c": null,
             "softening_point_c": null
-          },
-          "applications": {
-            "can_coating": {
-              "featured": true
-            }
           }
         }
       ]
-    },
-    "others::polyester_resin": {
-      "brandName": "Others",
-      "fileTitle": "聚酯樹脂",
-      "items": []
     },
     "others::coating_additive": {
       "brandName": "Others",
