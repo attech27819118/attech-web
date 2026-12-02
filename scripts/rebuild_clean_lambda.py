@@ -32,10 +32,12 @@ def build_lambda_zip():
         shutil.copy2(src_font, target_fonts)
         print("Copied NotoSansTC-Regular.ttf")
 
-    # Copy index.js and lambda.js
+    # Copy index.js, lambda.js, and shared lib/
     shutil.copy2('index.js', staging_dir)
     shutil.copy2('lambda.js', staging_dir)
-    print("Copied index.js and lambda.js")
+    if os.path.exists('lib'):
+        shutil.copytree('lib', os.path.join(staging_dir, 'lib'), dirs_exist_ok=True)
+    print("Copied index.js, lambda.js, and lib/")
 
     # Verify that index.js can be loaded and createStyledPDF works
     verify_cmd = [

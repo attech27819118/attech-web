@@ -8,13 +8,20 @@ const express = require('express');
 const nodemailer = require('nodemailer');
 const { Resend } = require('resend');
 const cors = require('cors');
-const PDFDocument = require('pdfkit');
 const path = require('path');
 const fs = require('fs');
+const {
+    GOOGLE_SHEET_VIEW_URL,
+    SUBMISSION_COOLDOWN_MS,
+    recentSubmissions,
+    formatList,
+    createStyledPDF,
+    cleanupOldSubmissions,
+    appendToGoogleSheet
+} = require('./lib/submissionHelpers');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const GOOGLE_SHEET_VIEW_URL = process.env.GOOGLE_SHEET_VIEW_URL || 'https://docs.google.com/spreadsheets/d/1rsS0tsO1kX9G0HPSBerrI9Jo8SerZRAzjTrMMPNYays/edit?gid=317142515#gid=317142515';
 
 // ----------------------------------------------------
 // 0. 純靜態 ERP 對照表載入 (已解除本機 PIMS SQLite 直連)
@@ -186,128 +193,7 @@ if (!RESEND_API_KEY) {
 }
 
 // ----------------------------------------------------
-// 3. PDF 報表生成輔助函式
-// ----------------------------------------------------
-function formatList(val) {
-    if (Array.isArray(val)) {
-        return val.length > 0 ? val.join('、') : '無';
-    }
-    return val || '無';
-}
-
-function createStyledPDF(title, sections, companyName) {
-    return new Promise((resolve, reject) => {
-        const doc = new PDFDocument({
-            size: 'A4',
-            margins: { top: 20, bottom: 15, left: 28, right: 28 },
-            bufferPages: true
-        });
-
-        let buffers = [];
-        doc.on('data', buffers.push.bind(buffers));
-        doc.on('end', () => resolve(Buffer.concat(buffers)));
-        doc.on('error', reject);
-
-        // 字型路徑 (支援 Linux 雲端與本機環境)
-        const regularFontPath = path.join(__dirname, 'fonts', 'NotoSansTC-Regular.ttf');
-        const boldFontPath = path.join(__dirname, 'fonts', 'NotoSansTC-Bold.ttf');
-
-        let fontRegular = 'Helvetica';
-        let fontBold = 'Helvetica-Bold';
-
-        if (fs.existsSync(regularFontPath)) {
-            doc.registerFont('ChineseRegular', regularFontPath);
-            fontRegular = 'ChineseRegular';
-        }
-        if (fs.existsSync(boldFontPath)) {
-            doc.registerFont('ChineseBold', boldFontPath);
-            fontBold = 'ChineseBold';
-        } else if (fs.existsSync(regularFontPath)) {
-            doc.registerFont('ChineseBold', regularFontPath);
-            fontBold = 'ChineseBold';
-        }
-
-        const pageWidth = doc.page.width - 56; // Left 28 + Right 28 = 56
-        const startX = 28;
-
-        // Header 頂部公司抬頭
-        doc.font(fontBold).fontSize(14).fillColor('#0F2C59').text('宏威應用材料 ATTech Materials', startX, 22, { align: 'left' });
-        doc.font(fontRegular).fontSize(8).fillColor('#475569').text('Discover The Link To Life | 40661 台中市北屯區廍子巷116號1樓 | TEL: +886-4-2239-8056', startX, 38, { align: 'left' });
-
-        doc.moveTo(startX, 50).lineTo(startX + pageWidth, 50).strokeColor('#1E3A8A').lineWidth(1.5).stroke();
-
-        // 表單大標題
-        doc.y = 56;
-        doc.font(fontBold).fontSize(12).fillColor('#1E3A8A').text(title, { align: 'center' });
-        doc.moveDown(0.25);
-
-        // 計算列高與版面緊湊度
-        let totalRows = 0;
-        sections.forEach(sec => {
-            totalRows += (sec.rows ? sec.rows.length : 0);
-        });
-
-        // 版面最佳化：動態調整列高與字級，充實填滿 A4 頁面且嚴格保證單頁
-        const isCompact = totalRows > 15;
-        const baseRowHeight = isCompact ? 23 : 26;
-        const fontSize = isCompact ? 9 : 9.5;
-        const sectionHeaderHeight = isCompact ? 19 : 21;
-
-        // 逐區塊繪製表格
-        sections.forEach(section => {
-            const secHeaderY = doc.y;
-
-            // 區塊標題列
-            doc.rect(startX, secHeaderY, pageWidth, sectionHeaderHeight).fill('#E2E8F0');
-            doc.font(fontBold).fontSize(8.5).fillColor('#0F2C59').text(`  ${section.title}`, startX + 4, secHeaderY + 3.5);
-
-            doc.y = secHeaderY + sectionHeaderHeight;
-
-            // 內容行
-            section.rows.forEach(row => {
-                const currentY = doc.y;
-                const labelWidth = isCompact ? 120 : 130;
-                const valueWidth = pageWidth - labelWidth;
-                const textVal = String(row.value || '無');
-
-                doc.font(fontRegular).fontSize(fontSize);
-                const measuredHeight = doc.heightOfString(textVal, { width: valueWidth - 14 });
-                const actualRowHeight = Math.max(baseRowHeight, Math.min(46, measuredHeight + 8));
-
-                doc.rect(startX, currentY, labelWidth, actualRowHeight).fillAndStroke('#F8FAFC', '#CBD5E1');
-                doc.rect(startX + labelWidth, currentY, valueWidth, actualRowHeight).fillAndStroke('#FFFFFF', '#CBD5E1');
-
-                doc.font(fontBold).fontSize(fontSize).fillColor('#1E293B').text(row.label, startX + 7, currentY + 5, {
-                    width: labelWidth - 12,
-                    ellipsis: true
-                });
-
-                doc.font(fontRegular).fontSize(fontSize).fillColor('#334155').text(textVal, startX + labelWidth + 7, currentY + 5, {
-                    width: valueWidth - 14,
-                    height: actualRowHeight - 6,
-                    ellipsis: true
-                });
-
-                doc.y = currentY + actualRowHeight;
-            });
-
-            doc.y += 6;
-        });
-
-        // 頁尾 Footer
-        const currentDate = new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }).replace(/\u202f/g, ' ');
-        const footerY = doc.page.height - 28;
-
-        doc.moveTo(startX, footerY - 4).lineTo(startX + pageWidth, footerY - 4).strokeColor('#CBD5E1').lineWidth(0.5).stroke();
-        doc.font(fontRegular).fontSize(7.5).fillColor('#64748B').text(`列印時間：${currentDate} | 宏威應用材料 Discover The Link To Life`, startX, footerY, { width: pageWidth, align: 'left', lineBreak: false });
-        doc.font(fontRegular).fontSize(7.5).fillColor('#64748B').text(`第 1 頁 / 共 1 頁`, startX, footerY, { width: pageWidth, align: 'right', lineBreak: false });
-
-        doc.end();
-    });
-}
-
-// ----------------------------------------------------
-// 4. API 路由端點
+// 3. API 路由端點 (PDF 與表單共用邏輯已抽至 lib/submissionHelpers.js)
 // ----------------------------------------------------
 
 // 伺服器健康檢查（供 Render 與除錯使用）
@@ -351,56 +237,6 @@ app.get('/api/file-path', (req, res) => {
         return res.status(500).json({ error: e.message });
     }
 });
-
-// 60 秒防重複提交快取 (防止連擊與重複寄信)
-const recentSubmissions = new Map();
-const SUBMISSION_COOLDOWN_MS = 60 * 1000;
-
-function cleanupOldSubmissions() {
-    const now = Date.now();
-    for (const [key, timestamp] of recentSubmissions.entries()) {
-        if (now - timestamp > SUBMISSION_COOLDOWN_MS * 2) {
-            recentSubmissions.delete(key);
-        }
-    }
-}
-
-// 同步將需求紀錄寫入 Google 試算表（非同步背景發送，不阻礙使用者表單體驗）
-async function appendToGoogleSheet(data, pdfBuffer, pdfFilename) {
-    const webhookUrl = process.env.GOOGLE_SHEET_WEBHOOK_URL || 'https://script.google.com/macros/s/AKfycbxvdFXsz57oSrdAVynVet9_v4VPqAp0ZedUsSYVY7awLXYIbl8Dlgn__kgU-qW9p1nHQw/exec';
-    if (!webhookUrl) return;
-
-    try {
-        const payload = {
-            applyDate: data.applyDate || new Date().toISOString().split('T')[0].replace(/-/g, '/'),
-            company: data.company || '',
-            contact: data.contact || '',
-            email: data.email || '',
-            sampleReq: data.sampleReq || (Array.isArray(data.sampleItems) ? data.sampleItems.map(s => s.name + (s.qty ? ` (${s.qty})` : '')).join('；') : (data.sample || '')),
-            remarks: data.remarks || data.message || '', // "詢問內容"填入詳細表單的"備註/其他說明"
-            sampleSent: '',
-            quoted: '',
-            owner: '',
-            phone: data.phone || data.mobile || '',
-            fax: data.fax || '',
-            address: data.address || '',
-            internalNote: '',
-            pdfBase64: pdfBuffer ? Buffer.from(pdfBuffer).toString('base64') : '',
-            pdfFileName: pdfFilename || `${data.company || '客戶'}_樣品申請單.pdf`
-        };
-
-        const res = await fetch(webhookUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        });
-        const resJson = await res.json().catch(() => ({}));
-        console.log(`[GoogleSheet] Synced row: ${payload.company} (HTTP ${res.status}), pdfUrl: ${resJson.pdfUrl || 'none'}`);
-        return resJson;
-    } catch (err) {
-        console.error('[GoogleSheet Error]:', err.message);
-    }
-}
 
 // 表單提交與郵件發送端點
 app.post('/api/send-email', async (req, res) => {
