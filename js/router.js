@@ -846,39 +846,43 @@ function navigateToCategory(partner, lineKey, categoryKey = 'all', productName =
                     document.querySelectorAll('.row-target-highlight').forEach(el => el.classList.remove('row-target-highlight'));
 
                     const targetClean = normalizeProductSlug(productName);
-                    const rows = Array.from(document.querySelectorAll('tr[data-product-name]'));
+                    const candidates = Array.from(document.querySelectorAll('tr[data-product-name], .mobile-product-card[data-product-name]'));
+                    const visibleCandidates = candidates.filter(el => el.offsetParent !== null);
+                    const pool = visibleCandidates.length > 0 ? visibleCandidates : candidates;
 
-                    let targetRow = rows.find(row => {
+                    let targetRow = pool.find(row => {
                         const rowName = row.getAttribute('data-product-name') || row.dataset?.productName;
                         return rowName === productName;
                     });
 
                     if (!targetRow) {
-                        targetRow = rows.find(row => {
+                        targetRow = pool.find(row => {
                             const rowName = row.getAttribute('data-product-name') || row.dataset?.productName;
                             return normalizeProductSlug(rowName) === targetClean;
                         });
                     }
 
-
                     if (targetRow) {
                         targetRow.classList.add('row-target-highlight');
 
                         const scrollContainer = targetRow.closest('.table-container') || targetRow.closest('.overflow-x-auto');
-                        if (scrollContainer && scrollContainer.scrollLeft > 0) {
-                            scrollContainer.scrollTo({ left: 0, behavior: 'smooth' });
-                        }
+                        if (scrollContainer && scrollContainer.scrollHeight > scrollContainer.clientHeight) {
+                            // 先將外層視窗捲動至目錄區，再將內層 .table-container 垂直捲動至目標列正中央
+                            const finder = document.getElementById('section-directory-finder') || scrollContainer;
+                            const finderTop = window.pageYOffset + finder.getBoundingClientRect().top - 80;
+                            window.scrollTo({ top: Math.max(0, finderTop), behavior: 'smooth' });
 
-                        try {
-                            const rect = targetRow.getBoundingClientRect();
-                            const top = window.pageYOffset + rect.top - 120;
-                            window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
-                        } catch (e) {
-                            targetRow.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'center',
-                                inline: 'nearest'
+                            const innerTop = targetRow.offsetTop - (scrollContainer.clientHeight / 2) + (targetRow.offsetHeight / 2);
+                            scrollContainer.scrollTo({
+                                top: Math.max(0, innerTop),
+                                left: 0,
+                                behavior: 'smooth'
                             });
+                        } else {
+                            if (scrollContainer && scrollContainer.scrollLeft > 0) {
+                                scrollContainer.scrollTo({ left: 0, behavior: 'smooth' });
+                            }
+                            targetRow.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
                         }
 
                         const idx = targetRow.getAttribute('data-index');
@@ -889,7 +893,7 @@ function navigateToCategory(partner, lineKey, categoryKey = 'all', productName =
                             }
                         }
 
-                        return;
+                        return true;
                     }
                 }
 
@@ -899,15 +903,14 @@ function navigateToCategory(partner, lineKey, categoryKey = 'all', productName =
                     const top = window.pageYOffset + rect.top - 75;
                     window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
                 }
+                return false;
             };
 
-            if (typeof requestAnimationFrame === 'function') {
-                requestAnimationFrame(scrollToTarget);
-            } else {
-                setTimeout(scrollToTarget, 16);
-            }
-            setTimeout(scrollToTarget, 80);
-            setTimeout(scrollToTarget, 240);
+            setTimeout(() => {
+                if (!scrollToTarget()) {
+                    setTimeout(scrollToTarget, 180);
+                }
+            }, 80);
         }, !!productName);
     }
 
