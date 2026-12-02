@@ -154,21 +154,37 @@ ${cards}
                 </aside>`;
 }
 
-// 組裝完整 subpage
+// 組裝完整 subpage (cat === null 時為技術專區摺疊總覽頁)
 function buildFullPage(cat) {
-    const slug = cat.slug;
-    const titleZh = cat.titleZh || `${cat.name} 技術應用`;
-    const metaDesc = `宏威應用材料 ${cat.name} 技術專題，原廠技術資料與配方評估諮詢。`;
-    const canonicalUrl = `${DOMAIN}/technology/${slug}/`;
+    const isOverview = !cat;
+    const slug = isOverview ? 'overview' : cat.slug;
+    const titleZh = isOverview ? '特用化學品技術專區' : (cat.titleZh || `${cat.name} 技術應用`);
+    const metaDesc = isOverview
+        ? '宏威應用材料 11 大特用化學品技術專區，提供原廠技術資料、應用原理與配方評估諮詢。'
+        : `宏威應用材料 ${cat.name} 技術專題，原廠技術資料與配方評估諮詢。`;
+    const canonicalUrl = isOverview ? `${DOMAIN}/technology/` : `${DOMAIN}/technology/${slug}/`;
 
-    // 取得該專題最佳分頁，並設定狀態以便渲染
-    const bestTab = exp.getBestSubTabForCategory(slug);
-    exp.TechState.activeCategory = slug;
-    exp.TechState.activeSubTab = bestTab;
+    let contentHtml = '';
+    if (isOverview) {
+        contentHtml = `
+        <div id="tech-overview-collapsed" class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-12 text-center shadow-2xs">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-900 flex items-center justify-center mx-auto mb-4 text-xl">
+                <i class="fa-solid fa-folder-open"></i>
+            </div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-2">特用化學品技術專區 (11 大應用專題)</h1>
+            <p class="text-sm text-slate-500 max-w-md mx-auto leading-relaxed">
+                目前內容已摺疊。請點選左側「<strong>技術分類</strong>」中的任一材料專題，即可展開該技術應用的詳細原理、手冊與配方建議。
+            </p>
+        </div>`;
+    } else {
+        // 取得該專題最佳分頁，並設定狀態以便渲染
+        const bestTab = exp.getBestSubTabForCategory(slug);
+        exp.TechState.activeCategory = slug;
+        exp.TechState.activeSubTab = bestTab;
+        contentHtml = exp.buildCategoryContentHtml(cat);
+    }
 
-    // 核心內容 HTML (直接由 js/technology.js 生成)
-    const contentHtml = exp.buildCategoryContentHtml(cat);
-    const switcherHtml = buildSidebarHtml(slug);
+    const switcherHtml = buildSidebarHtml(isOverview ? '__overview__' : slug);
 
     const techSection = `    <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
     <section id="tab-technology" class="tab-content active" role="tabpanel" aria-labelledby="nav-technology">
@@ -389,7 +405,7 @@ function buildFullPage(cat) {
                     <i class="fa-solid fa-chevron-right text-[10px] text-slate-400"></i>
                     <a href="technology/" class="hover:text-blue-900 hover:underline">技術專區</a>
                     <i class="fa-solid fa-chevron-right text-[10px] text-slate-400"></i>
-                    <span id="tech-breadcrumb-current" class="text-blue-950 font-bold">${cat.name}</span>
+                    <span id="tech-breadcrumb-current" class="text-blue-950 font-bold">${isOverview ? '請選擇技術分類' : cat.name}</span>
                 </div>
                 
             </div>
@@ -435,7 +451,9 @@ ${contentHtml}
     }
 
     // Title & Meta SEO
-    const pageTitle = `${cat.titleZh || cat.name} | 宏威應用材料 Discover The Link To Life`;
+    const pageTitle = isOverview
+        ? '特用化學品技術專區 | 宏威應用材料 Discover The Link To Life'
+        : `${cat.titleZh || cat.name} | 宏威應用材料 Discover The Link To Life`;
     pageHtml = pageHtml.replace(/<title[^>]*>.*?<\/title>/, `<title id="web-title">${pageTitle}</title>`);
     pageHtml = pageHtml.replace(/<meta\s+name="description"\s+content="[^"]*"/, `<meta name="description" content="${metaDesc}"`);
     pageHtml = pageHtml.replace(/<link\s+rel="canonical"\s+href="[^"]*"/, `<link rel="canonical" href="${canonicalUrl}"`);
@@ -463,87 +481,9 @@ for (const cat of categories) {
     console.log(`  [SUBPAGE] 建立獨立分頁: technology/${slug}/index.html (${html.length} bytes)`);
 }
 
-// 5. 產生 technology/index.html (11 大技術專題總覽頁，不再自動導向 tyzor/)
-function buildOverviewPage() {
-    const cardsHtml = categories.map((item) => `
-        <a href="technology/${item.slug}/" onclick="if(event.button===0&&!event.ctrlKey&&!event.metaKey){event.preventDefault();switchTechCategory('${item.slug}');}"
-           class="group bg-white rounded-2xl border border-slate-200 hover:border-blue-500 p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between no-underline">
-            <div>
-                <div class="flex items-center justify-between gap-2 mb-3">
-                    <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-blue-900 text-white text-xs font-black">${item.itemNo}</span>
-                    <span class="text-xs font-bold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full">${item.brandTag}</span>
-                </div>
-                <h3 class="text-base font-extrabold text-slate-900 group-hover:text-blue-800 leading-snug mb-1">${item.titleZh || item.name}</h3>
-                <p class="text-xs font-semibold text-slate-500 mb-3">${item.name}</p>
-                <p class="text-sm text-slate-600 leading-relaxed line-clamp-3">${item.desc}</p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-800">
-                <span>瀏覽應用技術與文件</span>
-                <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
-            </div>
-        </a>
-    `).join('\n');
-
-    const switcherHtml = buildSidebarHtml('__overview__');
-    const overviewSection = `    <!-- Tab: 技術專區總覽 (Technology Overview) -->
-    <section id="tab-technology" class="tab-content active" role="tabpanel" aria-labelledby="nav-technology">
-        <style>
-        .tech-layout-container { display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; width: 100%; }
-        .tech-sidebar { width: 100%; flex-shrink: 0; box-sizing: border-box; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1rem; }
-        .tech-sidebar-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0.45rem; }
-        .tech-content-main { flex: 1 1 0%; min-width: 0; width: 100%; }
-        @media (min-width: 1024px) {
-            .tech-layout-container { flex-direction: row !important; gap: 1.5rem !important; align-items: flex-start !important; }
-            .tech-sidebar { width: 290px !important; position: sticky !important; top: 5.25rem !important; max-height: calc(100vh - 6.5rem); overflow-y: auto; }
-            .tech-sidebar-list { display: flex !important; flex-direction: column !important; gap: 0.375rem !important; }
-        }
-        </style>
-        <div class="optimized-container px-3 sm:px-4 py-4 sm:py-6">
-            <div class="mb-4 pb-3 border-b border-gray-200">
-                <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-slate-500 mb-1.5">
-                    <a href="./" class="hover:text-blue-900 hover:underline">首頁</a>
-                    <i class="fa-solid fa-chevron-right text-[10px] text-slate-400"></i>
-                    <span id="tech-breadcrumb-current" class="text-blue-950 font-bold">特用化學品技術專區總覽</span>
-                </div>
-            </div>
-            <div class="tech-layout-container">
-${switcherHtml}
-                <main class="tech-content-main min-w-0" id="tech-content-display">
-                    <div id="tech-overview-grid" class="space-y-4">
-                        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs">
-                            <h1 class="text-xl sm:text-2xl font-black text-slate-900 mb-1.5">特用化學品技術專區 (11 大應用專題)</h1>
-                            <p class="text-sm text-slate-600">請選擇下方任一材料分類，瀏覽原廠應用技術手冊、反應機制與配方建議。</p>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-                            ${cardsHtml}
-                        </div>
-                    </div>
-                </main>
-            </div>
-        </div>
-    </section>`;
-
-    let pageHtml = templateShell;
-    pageHtml = pageHtml.replace(/<section id="tab-about" class="tab-content active"/g, '<section id="tab-about" class="tab-content"');
-    pageHtml = replaceTechSectionInHtml(pageHtml, overviewSection);
-    pageHtml = pageHtml.replace(/id="nav-about"\s+role="tab"\s+aria-selected="true"\s+aria-controls="tab-about"\s+class="nav-btn [^"]*"/, 'id="nav-about" role="tab" aria-selected="false" aria-controls="tab-about"\n                   class="nav-btn text-slate-700 hover:text-blue-900 border-b-2 border-transparent hover:border-gray-400 px-1 pt-1 h-16 inline-flex items-center"');
-    pageHtml = pageHtml.replace(/id="nav-technology"\s+role="tab"\s+aria-selected="false"\s+aria-controls="tab-technology"\s+class="nav-btn [^"]*"/, 'id="nav-technology" role="tab" aria-selected="true" aria-controls="tab-technology"\n                   class="nav-btn text-blue-950 f-weight-bold border-b-2 border-blue-900 px-1 pt-1 inline-flex items-center gap-1.5 h-16"');
-    pageHtml = pageHtml.replace(/id="mobile-nav-about"\s+role="tab"\s+aria-selected="true"\s+class="mobile-nav-btn [^"]*"/, 'id="mobile-nav-about" role="tab" aria-selected="false"\n               class="mobile-nav-btn flex-1 py-1.5 px-2 text-center rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-100 transition-all"');
-    pageHtml = pageHtml.replace(/id="mobile-nav-technology"\s+role="tab"\s+aria-selected="false"\s+class="mobile-nav-btn [^"]*"/, 'id="mobile-nav-technology" role="tab" aria-selected="true"\n               class="mobile-nav-btn flex-1 py-1.5 px-2 text-center rounded-lg text-xs font-bold transition-all bg-blue-900 text-white shadow-xs"');
-    pageHtml = pageHtml.replace(/css\/output\.css\?v=[^"]*/g, `css/output.css?v=${CACHE_VERSION}`);
-    pageHtml = pageHtml.replace(/css\/style\.css\?v=[^"]*/g, `css/style.css?v=${CACHE_VERSION}`);
-    pageHtml = pageHtml.replace(/js\/([^"]+?\.js)\?v=[^"]*/g, `js/$1?v=${CACHE_VERSION}`);
-    const overviewTitle = '特用化學品技術專區 | 宏威應用材料 Discover The Link To Life';
-    const overviewUrl = 'https://www.attech.com.tw/technology/';
-    pageHtml = pageHtml.replace(/<title[^>]*>.*?<\/title>/, `<title id="web-title">${overviewTitle}</title>`);
-    pageHtml = pageHtml.replace(/<link\s+rel="canonical"\s+href="[^"]*"/, `<link rel="canonical" href="${overviewUrl}"`);
-    pageHtml = pageHtml.replace(/<meta\s+property="og:title"\s+content="[^"]*"/, `<meta property="og:title" content="${overviewTitle}"`);
-    pageHtml = pageHtml.replace(/<meta\s+property="og:url"\s+content="[^"]*"/, `<meta property="og:url" content="${overviewUrl}"`);
-    pageHtml = pageHtml.replace('<body class="', '<body data-tech-slug="overview" class="');
-    return pageHtml;
-}
-fs.writeFileSync(path.join(ROOT_DIR, 'technology', 'index.html'), buildOverviewPage(), 'utf8');
-console.log('  [MAIN] 建立技術專區總覽頁: technology/index.html');
+// 5. 產生 technology/index.html (摺疊總覽頁，使用完全相同的樣式與 PDF.js，點擊任一分類才展開)
+fs.writeFileSync(path.join(ROOT_DIR, 'technology', 'index.html'), buildFullPage(null), 'utf8');
+console.log('  [MAIN] 建立技術專區摺疊總覽頁: technology/index.html');
 
 // 6. 同步更新根目錄 index.html 中的 #tab-technology
 console.log('🔄 [2/3] 同步更新根目錄 index.html 與 sitemap.xml...');

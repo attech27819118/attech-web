@@ -1061,25 +1061,24 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
             ? `宏威應用材料精選特化材料助劑系列，涵蓋聚酯樹脂、二氧化矽消光粉、馬林酸樹脂、矽烷偶合劑、粉體塗料功能性助劑、CPO密著促進劑等，提供規格對比、詳細物性參數與免費索樣服務。`
             : `宏威應用材料代理銷售 ${brandName} 全系列特用化學品，提供規格對比、產品詳細參數與樣品申請服務。`);
 
-    const firstFile = (brandObj.files && brandObj.files[0]) ? brandObj.files[0] : null;
-    const firstLineSlug = firstFile ? firstFile.key : null;
-    const firstLineTitle = firstFile ? (firstFile.titleZh || firstFile.titleEn || firstLineSlug) : '';
-    const firstLineProducts = firstLineSlug ? (allProductsCache[firstLineSlug] || []) : [];
-    const brandFirstTableRows = firstLineSlug ? renderProductTableRows(firstLineProducts, partnerSlug, firstLineSlug) : '';
+    let brandTotalProducts = 0;
+    for (const f of (brandObj.files || [])) {
+        brandTotalProducts += (allProductsCache[f.key] || []).length;
+    }
 
     const partnerHtml = buildPageHtml({
         title: `${partnerDisplayTitle} | 宏威應用材料 ATTech Materials`,
         description: partnerDesc,
         canonicalPath: partnerPath,
         activeTab: 'products',
-        preRenderedContent: brandFirstTableRows || undefined,
-        categoryMeta: firstLineSlug ? {
-            brandName,
-            lineTitle: firstLineTitle,
-            matchCount: firstLineProducts.length,
+        preRenderedContent: undefined,
+        categoryMeta: {
+            brandName: isOthers ? '其他特化材料' : brandName,
+            lineTitle: '',
+            matchCount: brandTotalProducts,
             partnerSlug,
-            lineSlug: firstLineSlug
-        } : undefined
+            lineSlug: ''
+        }
     });
     writeStaticHtmlFile(partnerPath, partnerHtml);
     generatedCount++;

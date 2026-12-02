@@ -32,50 +32,155 @@ function updateSearchLayout(isSearching) {
     }
 }
 
+function closeSearchAutocomplete() {
+    const el = document.getElementById('search-autocomplete-dropdown');
+    if (el) el.remove();
+}
+
+function getActiveSearchInput() {
+    const active = document.activeElement;
+    if (active && active.classList && active.classList.contains('global-search-input')) {
+        return active;
+    }
+    const inputs = Array.from(document.querySelectorAll('.global-search-input'));
+    return inputs.find(el => el.offsetParent !== null) || inputs[0] || null;
+}
+
+function renderSearchAutocomplete(query) {
+    const tokens = SearchEngine.parseTokens(query);
+    if (tokens.length === 0) {
+        closeSearchAutocomplete();
+        return;
+    }
+    const input = getActiveSearchInput();
+    if (!input) return;
+
+    const { items, isPartial } = SearchEngine.searchAllUniqueProducts(
+        tokens, AppState.configs, AppState.allProductsCache, partnerConfigMap
+    );
+
+    closeSearchAutocomplete();
+
+    const rect = input.getBoundingClientRect();
+    const dropdown = document.createElement('div');
+    dropdown.id = 'search-autocomplete-dropdown';
+    dropdown.style.position = 'fixed';
+    dropdown.style.top = `${rect.bottom + 6}px`;
+    dropdown.style.left = `${Math.max(12, Math.min(rect.left, window.innerWidth - 360))}px`;
+    dropdown.style.width = `${Math.max(rect.width, Math.min(440, window.innerWidth - 24))}px`;
+    dropdown.style.zIndex = '9999';
+    dropdown.className = 'bg-white rounded-xl border border-slate-200 shadow-2xl overflow-hidden text-left';
+
+    if (items.length === 0) {
+        dropdown.innerHTML = `
+            <div class="p-4 text-center text-sm text-slate-500">
+                <i class="fa-solid fa-magnifying-glass mr-1.5 text-slate-400"></i>
+                找不到符合「<strong class="text-slate-800">${query.replace(/</g, '&lt;')}</strong>」的產品
+            </div>`;
+        document.body.appendChild(dropdown);
+        return;
+    }
+
+    const topItems = items.slice(0, 7);
+    const listHtml = topItems.map(({ product: p, primaryLine, lines }) => {
+        const rawName = (p.product_name || p.name || '').trim();
+        const rawComp = p.composition_zh || p.chemical_component || p.composition_en || '';
+        const prodUrl = (typeof getProductUrl === 'function')
+            ? getProductUrl(rawName, primaryLine.partnerName, primaryLine.lineKey)
+            : `products/${primaryLine.partnerName.toLowerCase()}/${primaryLine.lineKey}/${encodeURIComponent(rawName)}/`;
+        const badges = lines.slice(0, 2).map(l =>
+            `<span class="text-[11px] bg-blue-50 text-blue-800 px-1.5 py-0.5 rounded font-semibold">${l.lineTitle}</span>`
+        ).join('');
+        const extraCount = lines.length > 2 ? `<span class="text-[11px] text-slate-400">+${lines.length - 2}</span>` : '';
+
+        return `
+            <a href="${prodUrl}"
+               class="flex items-start justify-between gap-3 px-3.5 py-2.5 hover:bg-blue-50/70 border-b border-slate-100 transition-colors no-underline">
+                <div class="min-w-0 flex-1">
+                    <div class="text-sm font-extrabold text-blue-950 truncate">${SearchEngine.highlight(rawName, tokens)}</div>
+                    ${rawComp ? `<div class="text-xs text-slate-500 truncate mt-0.5">${SearchEngine.highlight(rawComp, tokens)}</div>` : ''}
+                </div>
+                <div class="flex flex-wrap items-center justify-end gap-1 shrink-0 max-w-[45%]">
+                    ${badges}${extraCount}
+                </div>
+            </a>`;
+    }).join('');
+
+    const safeQ = query.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    dropdown.innerHTML = `
+        ${isPartial ? `<div class="px-3.5 py-1.5 bg-amber-50 text-amber-800 text-xs font-semibold border-b border-amber-100">顯示部分符合關鍵字之推薦產品</div>` : ''}
+        <div class="max-h-80 overflow-y-auto">${listHtml}</div>
+        <button type="button" onclick="executeFullSearch('${safeQ}')"
+                class="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-blue-50 text-blue-900 text-xs font-bold flex items-center justify-between transition-colors border-t border-slate-200 cursor-pointer">
+            <span>查看全部 ${items.length} 筆不重複產品結果</span>
+            <span class="text-slate-400 font-medium">按 Enter ↵</span>
+        </button>`;
+    document.body.appendChild(dropdown);
+}
+
+async function executeFullSearch(queryVal) {
+    const query = (queryVal || '').trim();
+    closeSearchAutocomplete();
+    AppState.searchQuery = query;
+
+    if (query !== '') {
+        updateSearchLayout(true);
+        switchTab('products', false, false);
+        await loadAllBrandsData();
+        renderGroupedSearchResults(query);
+        updateHashRoute(false);
+
+        if (typeof gtag === 'function') {
+            gtag('event', 'search', { search_term: query });
+        }
+    } else {
+        updateSearchLayout(false);
+        renderProducts();
+        updateHashRoute(false);
+    }
+}
+
 function debouncedSearch(val) {
     document.querySelectorAll('.global-search-input').forEach(input => {
         if (input.value !== val) input.value = val;
     });
 
-    const immediateQuery = val.trim();
-    if (immediateQuery !== '') {
-        // 使用者輸入字元的第一時間即隱藏品牌與目錄，讓手機/小螢幕直接準備呈現結果
-        updateSearchLayout(true);
-    }
-
+    const query = val.trim();
     clearTimeout(searchDebounceTimer);
-    searchDebounceTimer = setTimeout(async () => {
-        const query = val.trim();
-        AppState.searchQuery = query;
 
-        if (query !== '') {
-            updateSearchLayout(true);
-            switchTab('products', false, false);
-            await loadAllBrandsData();
-            renderGroupedSearchResults(query);
-            updateHashRoute(false);
-
-            // 發送 GA4 站內搜尋事件
-            if (typeof gtag === 'function') {
-                gtag('event', 'search', {
-                    search_term: query
-                });
-            }
-
-            // 搜尋後平滑捲動至搜尋結果區域，確保使用者第一時間看到結果
-            const targetSection = document.getElementById('section-directory-finder');
-            if (targetSection) {
-                const rect = targetSection.getBoundingClientRect();
-                const top = window.pageYOffset + rect.top - 75;
-                window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
-            }
-        } else {
+    if (query === '') {
+        closeSearchAutocomplete();
+        if (AppState.searchQuery) {
+            AppState.searchQuery = '';
             updateSearchLayout(false);
             renderProducts();
             updateHashRoute(false);
         }
-    }, 200);
+        return;
+    }
+
+    searchDebounceTimer = setTimeout(async () => {
+        await loadAllBrandsData();
+        renderSearchAutocomplete(query);
+    }, 180);
 }
+
+document.addEventListener('keydown', (e) => {
+    if (e.target && e.target.classList && e.target.classList.contains('global-search-input')) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            executeFullSearch(e.target.value);
+        } else if (e.key === 'Escape') {
+            closeSearchAutocomplete();
+        }
+    }
+});
+
+document.addEventListener('click', (e) => {
+    if (!e.target.closest('#search-autocomplete-dropdown') && !e.target.closest('.global-search-input')) {
+        closeSearchAutocomplete();
+    }
+});
 
 function removeSearchToken(tokenToRemove) {
     const tokens = SearchEngine.parseTokens(AppState.searchQuery);
@@ -96,6 +201,10 @@ function removeSearchToken(tokenToRemove) {
 }
 
 function renderGroupedSearchResults(query) {
+    const table = document.querySelector('.table-container table');
+    const overviewEl = document.getElementById('brand-overview-cards');
+    if (overviewEl) overviewEl.remove();
+    if (table) table.classList.remove('hidden');
     updateSearchLayout(true);
     updateRatingLegend();
     updateProductLineNotice();
@@ -131,121 +240,102 @@ function renderGroupedSearchResults(query) {
         pathElem.innerHTML = `<span class="text-blue-950 f-weight-bold">${t.global_search_results || '全域搜尋結果：'}</span> "${query}"`;
     }
 
-    let totalMatchCount = 0;
+    const { items: uniqueResults, isPartial } = SearchEngine.searchAllUniqueProducts(
+        tokens, AppState.configs, AppState.allProductsCache, partnerConfigMap
+    );
+
+    const totalMatchCount = uniqueResults.length;
     let groupedHTML = '';
 
     if (thead) {
         thead.innerHTML = `
     <tr class="bg-slate-100 border-b border-slate-300 text-slate-900 f-weight-bold select-none f-size-sm">
-        <th class="py-3 px-3.5 w-[25%]">產品名稱 / 成分</th>
-        <th class="py-3 px-3.5 w-[33%]">主要特性 / 說明</th>
-        <th class="py-3 px-3.5 w-[27%]">主要用途 / 應用領域</th>
-        <th class="py-3 px-3.5 w-[15%] text-center">所屬品牌與操作</th>
+        <th class="py-3 px-3.5 w-[24%]">產品名稱 / 成分</th>
+        <th class="py-3 px-3.5 w-[32%]">主要特性 / 關鍵規格</th>
+        <th class="py-3 px-3.5 w-[28%]">主要用途 / 適用分類</th>
+        <th class="py-3 px-3.5 w-[16%] text-center">所屬品牌與操作</th>
     </tr>`;
     }
 
-    const matchedSections = [];
-
-    for (const [configKey, brand] of Object.entries(AppState.configs)) {
-        const reversePartnerMap = Object.fromEntries(
-            Object.entries(partnerConfigMap).map(([k, v]) => [v, k])
-        );
-        const partnerName = reversePartnerMap[configKey] || configKey;
-
-        for (const file of (brand.files || [])) {
-            const products = AppState.allProductsCache[file.key] || [];
-
-            const scoredProducts = [];
-            for (const p of products) {
-                const score = SearchEngine.scoreProduct(p, tokens, file.key, brand.brandName);
-                if (score > 0) {
-                    scoredProducts.push({ product: p, score });
-                }
-            }
-
-            if (scoredProducts.length > 0) {
-                // 分類內產品依關聯度分數由高至低排序
-                scoredProducts.sort((a, b) => b.score - a.score);
-                matchedSections.push({
-                    configKey,
-                    brand,
-                    partnerName,
-                    file,
-                    items: scoredProducts,
-                    maxScore: scoredProducts[0].score
-                });
-            }
-        }
+    if (isPartial && totalMatchCount > 0) {
+        groupedHTML += `
+            <tr class="bg-amber-50 border-b border-amber-200 text-amber-900 f-size-xs">
+                <td colspan="4" class="py-2 px-4 font-semibold">
+                    <i class="fa-solid fa-circle-info mr-1.5 text-amber-600"></i>
+                    找不到同時符合所有關鍵字的產品，以下為部分符合「${tokens.join('、')}」的推薦結果：
+                </td>
+            </tr>`;
     }
 
-    // 將包含最高關聯度命中的分類專區排在最上方
-    matchedSections.sort((a, b) => b.maxScore - a.maxScore);
+    const formatProductSpecs = (p, appData) => {
+        const direct = p.properties || p.performance || p.features || '';
+        if (direct && direct !== '—') return direct;
+        const desc = appData.performance_descriptions_zh || p.performance_descriptions_zh;
+        if (desc && typeof desc === 'object') {
+            const vals = Object.values(desc).filter(v => v && typeof v === 'string').slice(0, 3);
+            if (vals.length > 0) return vals.join('；');
+        }
+        const tp = p.typical_properties || {};
+        const pairs = [];
+        if (tp.physical_form || p.appearance) pairs.push(`外觀：${tp.physical_form || p.appearance}`);
+        if (tp.melt_point_c) pairs.push(`熔點：${tp.melt_point_c}°C`);
+        if (tp.softening_point_c) pairs.push(`軟化點：${tp.softening_point_c}°C`);
+        if (tp.particle_size_d50_um) pairs.push(`粒徑 D50：${tp.particle_size_d50_um} μm`);
+        if (tp.solid_content) pairs.push(`固含量：${tp.solid_content}%`);
+        if (tp.hydroxyl_value) pairs.push(`羥值：${tp.hydroxyl_value}`);
+        if (tp.acid_value) pairs.push(`酸價：${tp.acid_value}`);
+        if (tp.active_content || p.active_content) pairs.push(`有效成分：${tp.active_content || p.active_content}`);
+        return pairs.length > 0 ? pairs.join(' ｜ ') : '—';
+    };
 
-    for (const sec of matchedSections) {
-        totalMatchCount += sec.items.length;
-        const sectionTitle = AppState.lang === 'zh' ? sec.file.titleZh : sec.file.titleEn;
+    uniqueResults.forEach(({ product: p, primaryLine, lines }) => {
+        const appData = getAppSpecificData(p, primaryLine.lineKey);
+        const rawName = p.product_name || '—';
+        const rawComp = p.composition_zh || p.chemical_component || p.composition_en || '—';
+        const rawProps = formatProductSpecs(p, appData);
+        const rawUsage = p.main_usage || p.application_fields_zh || (appData.featured_categories || []).join(', ') || (p.featured_categories || []).join(', ') || '';
+
+        const highlightedName = SearchEngine.highlight(rawName, tokens);
+        const highlightedComp = SearchEngine.highlight(rawComp, tokens);
+        const highlightedProps = SearchEngine.highlight(rawProps, tokens);
+        const highlightedUsage = rawUsage ? SearchEngine.highlight(rawUsage, tokens) : '';
+        const safeTitleName = rawName.replace(/"/g, '&quot;');
+
+        const lineBadgesHtml = lines.map(l =>
+            `<button type="button" onclick="navigateToCategory('${l.partnerName}', '${l.lineKey}', 'all')"
+                     class="text-[11px] bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 px-2 py-0.5 rounded font-semibold transition-colors">${l.lineTitle}</button>`
+        ).join(' ');
 
         groupedHTML += `
-            <tr class="bg-slate-200 border-y-2 border-blue-600 text-slate-900 f-size-sm">
-                <td colspan="4" class="py-2.5 px-4 tracking-wide">
-                    <div class="flex items-center justify-between">
-                        <span class="flex items-center gap-2 f-size-sm f-weight-bold text-slate-900">
-                            <i class="fa-solid fa-folder-open text-blue-700"></i>
-                            【${sec.brand.brandName}】 ${sectionTitle}
-                            <span class="f-size-xs f-weight-normal text-slate-700">(${sec.items.length} 項結果)</span>
-                        </span>
-                        <button onclick="navigateToCategory('${sec.partnerName}', '${sec.file.key}', 'all')"
-                                title="前往【${sec.brand.brandName}】${sectionTitle}分類專區"
-                                aria-label="前往【${sec.brand.brandName}】${sectionTitle}分類專區"
-                                class="px-3 py-1 bg-blue-700 hover:bg-blue-800 text-white rounded f-size-xs f-weight-bold flex items-center gap-1.5 transition-all active:scale-95 shadow-sm">
-                            <span>前往該分類專區</span>
-                            <i class="fa-solid fa-arrow-right f-size-xs" aria-hidden="true"></i>
+            <tr class="hover:bg-blue-50/50 border-b border-gray-200 f-size-sm transition-colors">
+                <td class="py-3 px-3.5 f-weight-bold text-slate-900 align-top">
+                    <div class="flex flex-col items-start gap-1 w-full">
+                        <div class="min-w-0 w-full">
+                            <div class="text-blue-950 f-weight-extrabold f-size-sm break-words leading-snug">${highlightedName}</div>
+                            <div class="f-size-xs text-slate-600 f-weight-normal mt-0.5 break-words">${highlightedComp}</div>
+                        </div>
+                        ${renderCompareIcon(p, primaryLine.partnerName, primaryLine.lineKey)}
+                    </div>
+                </td>
+                <td class="py-3 px-3.5 text-slate-800 f-weight-normal align-top leading-relaxed whitespace-pre-line">${highlightedProps}</td>
+                <td class="py-3 px-3.5 text-slate-800 f-weight-normal align-top leading-relaxed">
+                    ${highlightedUsage ? `<div class="mb-1.5 whitespace-pre-line">${highlightedUsage}</div>` : ''}
+                    <div class="flex flex-wrap gap-1">${lineBadgesHtml}</div>
+                </td>
+                <td class="py-3 px-3.5 text-slate-600 align-top text-center">
+                    <div class="flex flex-col items-center gap-1.5">
+                        <span class="f-size-xs text-slate-700 f-weight-bold">${primaryLine.brandName}</span>
+                        <button onclick="navigateToCategory('${primaryLine.partnerName}', '${primaryLine.lineKey}', 'all', decodeURIComponent('${encodeURIComponent(rawName).replace(/'/g, '%27')}'))"
+                                title="查看 ${safeTitleName} 詳細資訊"
+                                aria-label="查看 ${safeTitleName} 詳細資訊"
+                                class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded f-weight-bold f-size-xs shadow-sm flex items-center gap-1 transition-all active:scale-95">
+                            <i class="fa-solid fa-circle-info f-size-xs text-blue-700" aria-hidden="true"></i>
+                            <span>詳細資訊</span>
                         </button>
                     </div>
                 </td>
             </tr>`;
-
-        sec.items.forEach(({ product: p }) => {
-            const appData = getAppSpecificData(p, sec.file.key);
-            const rawName = p.product_name || '—';
-            const rawComp = p.composition_zh || p.chemical_component || p.composition_en || '—';
-            const rawProps = p.properties || p.performance || '—';
-            const rawUsage = p.main_usage || p.application_fields_zh || (appData.featured_categories || []).join(', ') || (p.featured_categories || []).join(', ') || '—';
-
-            const highlightedName = SearchEngine.highlight(rawName, tokens);
-            const highlightedComp = SearchEngine.highlight(rawComp, tokens);
-            const highlightedProps = SearchEngine.highlight(rawProps, tokens);
-            const highlightedUsage = SearchEngine.highlight(rawUsage, tokens);
-            const safeTitleName = rawName.replace(/"/g, '&quot;');
-
-            groupedHTML += `
-                <tr class="hover:bg-blue-50/50 border-b border-gray-200 f-size-sm transition-colors">
-                    <td class="py-3 px-3.5 f-weight-bold text-slate-900 align-top">
-                        <div class="flex flex-col items-start gap-1 w-full">
-                            <div class="min-w-0 w-full">
-                                <div class="text-blue-950 f-weight-extrabold f-size-sm break-words leading-snug">${highlightedName}</div>
-                                <div class="f-size-xs text-slate-600 f-weight-normal mt-0.5 break-words">${highlightedComp}</div>
-                            </div>
-                            ${renderCompareIcon(p, sec.partnerName, sec.file.key)}
-                        </div>
-                    </td>
-                    <td class="py-3 px-3.5 text-slate-800 f-weight-normal align-top leading-relaxed whitespace-pre-line">${highlightedProps}</td>
-                    <td class="py-3 px-3.5 text-slate-800 f-weight-normal align-top leading-relaxed whitespace-pre-line">${highlightedUsage}</td>
-                    <td class="py-3 px-3.5 text-slate-600 align-top text-center">
-                        <div class="flex flex-col items-center gap-1.5">
-                            <span class="f-size-xs text-slate-600 f-weight-bold">${sec.partnerName}</span>
-                            <button onclick="navigateToCategory('${sec.partnerName}', '${sec.file.key}', 'all', decodeURIComponent('${encodeURIComponent(rawName).replace(/'/g, '%27')}'))"
-                                    title="查看 ${safeTitleName} 詳細資訊"
-                                    aria-label="查看 ${safeTitleName} 詳細資訊"
-                                    class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded f-weight-bold f-size-xs shadow-sm flex items-center gap-1 transition-all active:scale-95">
-                                <i class="fa-solid fa-circle-info f-size-xs text-blue-700" aria-hidden="true"></i>
-                                <span>詳細資訊</span>
-                            </button>
-                        </div>
-                    </td>
-                </tr>`;
-        });
-    }
+    });
 
     document.getElementById('dir-match-count').innerText = totalMatchCount;
 
@@ -302,10 +392,8 @@ function switchPartner(partnerKey) {
     AppState.sortColumn = null;
     const configKey = partnerConfigMap[partnerKey] || 'mpi';
     const brandConfig = AppState.configs[configKey];
-    if (brandConfig && brandConfig.files && brandConfig.files[0]) {
-        AppState.productLine = brandConfig.files[0].key;
-        AppState.expandedMenus = [AppState.productLine];
-    }
+    AppState.productLine = '';
+    AppState.expandedMenus = [];
     AppState.category = 'all';
     AppState.filters = {};
     switchTab('products', false, false);
@@ -353,8 +441,8 @@ function updatePartnerUI(onRenderComplete = null, preserveExpanded = false) {
 
         ProductRepository.loadBrandData(partner).then(() => {
             const isLineInBrand = brandConfig.files.some(f => f.key === AppState.productLine);
-            if (!AppState.productLine || !isLineInBrand) {
-                AppState.productLine = brandConfig.files[0].key;
+            if (AppState.productLine && !isLineInBrand) {
+                AppState.productLine = '';
             }
 
             renderDirectoryTree();
@@ -362,6 +450,8 @@ function updatePartnerUI(onRenderComplete = null, preserveExpanded = false) {
 
             if (AppState.searchQuery) {
                 renderGroupedSearchResults(AppState.searchQuery);
+            } else if (!AppState.productLine) {
+                renderBrandOverviewCards();
             } else {
                 selectDirectoryNode(AppState.productLine, AppState.category || 'all', preserveExpanded);
             }
@@ -492,17 +582,22 @@ function updateBreadcrumbPath() {
     const pathElem = document.getElementById('dir-current-path');
     if (!pathElem) return;
 
-    if (!AppState.productLine) {
-        pathElem.innerText = uiText[AppState.lang].unselected_path;
-        return;
-    }
-
     const configKey = partnerConfigMap[AppState.partner] || 'mpi';
     const brandConfig = AppState.configs[configKey];
 
     let brandDisplayName = brandConfig?.brandName || AppState.partner;
     if (configKey === 'others' && AppState.lang === 'zh') {
         brandDisplayName = '其他特化材料';
+    }
+    const partnerSlug = (brandConfig?.slug || configKey || 'mpi').toLowerCase();
+
+    if (!AppState.productLine) {
+        pathElem.innerHTML = `
+            <a href="/products/" class="text-slate-500 hover:text-blue-900 hover:underline transition-colors font-medium">產品</a>
+            <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i>
+            <span class="f-weight-bold text-blue-950">${brandDisplayName}</span>
+        `;
+        return;
     }
 
     const currentFile = brandConfig?.files?.find(f => f.key === AppState.productLine);
@@ -514,7 +609,6 @@ function updateBreadcrumbPath() {
         ? AppState.category
         : uiText[AppState.lang].cat_all;
 
-    const partnerSlug = (brandConfig?.slug || configKey || 'mpi').toLowerCase();
     const lineSlug = (AppState.productLine || '').toLowerCase();
 
     pathElem.innerHTML = `
@@ -526,6 +620,88 @@ function updateBreadcrumbPath() {
         <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i>
         <span class="f-weight-bold text-blue-950">${catDisplay}</span>
     `;
+}
+
+function renderBrandOverviewCards() {
+    updateBreadcrumbPath();
+    updateRatingLegend();
+    updateProductLineNotice();
+
+    const configKey = partnerConfigMap[AppState.partner] || 'mpi';
+    const brandConfig = AppState.configs ? AppState.configs[configKey] : null;
+    if (!brandConfig || !brandConfig.files) return;
+
+    const partnerSlug = (brandConfig.slug || configKey || 'mpi').toLowerCase();
+    const brandName = (configKey === 'others' && AppState.lang === 'zh')
+        ? '其他特化材料'
+        : (brandConfig.brandName || AppState.partner);
+
+    let totalBrandProducts = 0;
+    brandConfig.files.forEach(f => {
+        totalBrandProducts += (AppState.allProductsCache[f.key] || []).length;
+    });
+    const matchCountEl = document.getElementById('dir-match-count');
+    if (matchCountEl) matchCountEl.innerText = totalBrandProducts;
+
+    const tableContainer = document.querySelector('.table-container');
+    if (!tableContainer) return;
+    const tableEl = tableContainer.querySelector('table');
+    if (tableEl) tableEl.classList.add('hidden');
+
+    let overviewEl = document.getElementById('brand-overview-cards');
+    if (!overviewEl) {
+        overviewEl = document.createElement('div');
+        overviewEl.id = 'brand-overview-cards';
+        tableContainer.appendChild(overviewEl);
+    }
+
+    const iconMap = {
+        'ptfe': 'fa-leaf', 'powder': 'fa-cubes', 'industrial': 'fa-industry',
+        'ink': 'fa-palette', 'ink_impact': 'fa-stamp', 'industrial_floor': 'fa-border-all',
+        'leather': 'fa-shoe-prints', 'wood': 'fa-tree', 'automotive_polishes': 'fa-car',
+        'tyzor': 'fa-vial', 'px': 'fa-oil-can', 'chain': 'fa-circle-nodes',
+        'silane': 'fa-atom', 'coating': 'fa-spray-can', 'carbon_black': 'fa-gem',
+        'coating_additive': 'fa-flask-vial', 'matting_agent': 'fa-cloud',
+        'cpo_adhesion_promoter': 'fa-link', 'adhesion_promoter': 'fa-magnet',
+        'maleic_acid_resin': 'fa-dna', 'polyester_resin': 'fa-gem'
+    };
+
+    const cardsHtml = brandConfig.files.map(file => {
+        const count = (AppState.allProductsCache[file.key] || []).length;
+        const title = AppState.lang === 'zh' ? file.titleZh : file.titleEn;
+        const sub = AppState.lang === 'zh' ? (file.titleEn || '') : (file.titleZh || '');
+        return `
+            <a href="products/${partnerSlug}/${file.key}/"
+               onclick="if(event.button===0&&!event.ctrlKey&&!event.metaKey){event.preventDefault();selectDirectoryNode('${file.key}','all');}"
+               class="group bg-white rounded-xl border border-slate-200 hover:border-blue-500 p-4 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between no-underline">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-2.5">
+                        <span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-900 flex items-center justify-center text-sm">
+                            <i class="fa-solid ${iconMap[file.key] || 'fa-folder'}"></i>
+                        </span>
+                        <span class="text-xs font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded-full">${count} 項產品</span>
+                    </div>
+                    <h4 class="text-base font-extrabold text-slate-900 group-hover:text-blue-800 leading-snug">${title}</h4>
+                    ${sub ? `<p class="text-xs text-slate-500 mt-0.5">${sub}</p>` : ''}
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-800">
+                    <span>展開此分類產品表</span>
+                    <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                </div>
+            </a>`;
+    }).join('');
+
+    overviewEl.className = 'p-4 sm:p-5 bg-slate-50/70 space-y-4';
+    overviewEl.innerHTML = `
+        <div class="bg-white rounded-xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+                <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${brandName} — 請選擇產品分類</h3>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">點擊下方任一分類卡片（或左側目錄），即可展開該分類的詳細規格與物性參數表。</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            ${cardsHtml}
+        </div>`;
 }
 
 function updateProductLineNotice() {
@@ -575,11 +751,14 @@ function renderProducts() {
     const t = uiText[AppState.lang];
 
     if (!AppState.productLine) {
-        document.getElementById('dir-match-count').innerText = 0;
-        document.getElementById('dir-current-path').innerText = t.unselected_path;
-        tbody.innerHTML = `<tr><td colspan="7" class="text-center py-12 text-slate-500 f-weight-bold f-size-sm"><i class="fa-solid fa-arrow-left mr-1"></i> ${t.select_catalog_tips}</td></tr>`;
+        renderBrandOverviewCards();
         return;
     }
+
+    const overviewEl = document.getElementById('brand-overview-cards');
+    if (overviewEl) overviewEl.remove();
+    const tableEl = document.querySelector('.table-container table');
+    if (tableEl) tableEl.classList.remove('hidden');
 
     updateBreadcrumbPath();
 

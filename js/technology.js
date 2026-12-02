@@ -3511,6 +3511,39 @@ function buildCategoryContentHtml(cat) {
     `;
 }
 
+function showTechOverview() {
+  TechState.activeCategory = '';
+  if (typeof AppState !== 'undefined') {
+    AppState.activeTechCategory = '';
+  }
+  document.querySelectorAll('.tech-sidebar-btn').forEach(btn => {
+    const numBadge = btn.querySelector('.tech-num-badge');
+    const titleEl = btn.querySelector('.tech-btn-title');
+    const subEl = btn.querySelector('.tech-btn-sub');
+    btn.className = "tech-sidebar-btn group flex items-center p-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 hover:border-blue-400 text-slate-800 hover:text-blue-950 no-underline transition-all";
+    if (numBadge) numBadge.className = "tech-num-badge w-5 h-5 rounded-md bg-slate-100 group-hover:bg-blue-50 text-slate-500 group-hover:text-blue-700 text-xs font-bold flex items-center justify-center shrink-0 transition-colors";
+    if (titleEl) titleEl.className = "tech-btn-title text-sm font-bold text-slate-800 group-hover:text-blue-950 truncate leading-snug";
+    if (subEl) subEl.className = "tech-btn-sub text-xs font-normal text-slate-500 group-hover:text-slate-600 truncate";
+  });
+  const breadcrumbCurrent = document.getElementById('tech-breadcrumb-current');
+  if (breadcrumbCurrent) {
+    breadcrumbCurrent.innerText = '請選擇技術分類';
+  }
+  const mainContainer = document.getElementById('tech-content-display');
+  if (mainContainer) {
+    mainContainer.innerHTML = `
+      <div id="tech-overview-collapsed" class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-12 text-center shadow-2xs">
+        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-900 flex items-center justify-center mx-auto mb-4 text-xl">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+        <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-2">特用化學品技術專區 (11 大應用專題)</h1>
+        <p class="text-sm text-slate-500 max-w-md mx-auto leading-relaxed">
+          目前內容已摺疊。請點選左側「<strong>技術分類</strong>」中的任一材料專題，即可展開該技術應用的詳細原理、手冊與配方建議。
+        </p>
+      </div>`;
+  }
+}
+
 /**
  * 切換技術產品分類 (11 大專題)
  */

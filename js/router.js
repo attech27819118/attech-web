@@ -52,9 +52,11 @@ function switchTab(tabId, updateUrl = true, shouldUpdatePartnerUI = true) {
         if (tabId === 'contact') {
             if (typeof prewarmBackendServer === 'function') prewarmBackendServer();
         } else if (tabId === 'technology') {
-            if (typeof switchTechCategory === 'function') {
-                const cat = (typeof AppState !== 'undefined' && AppState.activeTechCategory) || 'tyzor';
+            const cat = (typeof AppState !== 'undefined' && AppState.activeTechCategory) ? AppState.activeTechCategory : '';
+            if (cat && typeof switchTechCategory === 'function') {
                 switchTechCategory(cat, false);
+            } else if (typeof showTechOverview === 'function') {
+                showTechOverview();
             }
         }
     }
@@ -421,11 +423,14 @@ function parseUrlRoute() {
     // 技術專區 (Technology)
     if (rootSegment === 'technology' || rootSegment === 'tech') {
         const subSlug = segments[1];
-        switchTab('technology', false, false);
         if (!subSlug) {
+            if (typeof AppState !== 'undefined') AppState.activeTechCategory = '';
+            switchTab('technology', false, false);
             updatePageMeta('technology_index');
             return;
         }
+        if (typeof AppState !== 'undefined') AppState.activeTechCategory = subSlug;
+        switchTab('technology', false, false);
         if (typeof switchTechCategory === 'function') {
             switchTechCategory(subSlug, false);
         }
@@ -486,8 +491,8 @@ function parseUrlRoute() {
 
         if (rawLine && brandConfig?.files?.some(f => f.key === rawLine)) {
             AppState.productLine = rawLine;
-        } else if (brandConfig?.files?.[0]) {
-            AppState.productLine = brandConfig.files[0].key;
+        } else {
+            AppState.productLine = '';
         }
 
         AppState.category = rawCategory || 'all';
@@ -577,6 +582,8 @@ function parseUrlRoute() {
         }
         if (!rawPartner && !rawLine) {
             updatePageMeta('products_index');
+        } else if (rawPartner && !rawLine) {
+            updatePageMeta('brand');
         } else {
             updatePageMeta('products');
         }
@@ -637,16 +644,25 @@ function updateUrlRoute(usePush = false) {
         cleanPath = '/contact/';
         updatePageMeta('contact');
     } else if (activeTab === 'technology') {
-        const activeTechCat = (typeof AppState !== 'undefined' && AppState.activeTechCategory) || 'tyzor';
-        cleanPath = `/technology/${encodeURIComponent(activeTechCat)}/`;
-        updatePageMeta('technology', activeTechCat);
+        const activeTechCat = (typeof AppState !== 'undefined' && AppState.activeTechCategory) ? AppState.activeTechCategory : '';
+        if (!activeTechCat) {
+            cleanPath = '/technology/';
+            updatePageMeta('technology_index');
+        } else {
+            cleanPath = `/technology/${encodeURIComponent(activeTechCat)}/`;
+            updatePageMeta('technology', activeTechCat);
+        }
     } else if (activeTab === 'products') {
         if (AppState.searchQuery) {
             cleanPath = `/products/?q=${encodeURIComponent(AppState.searchQuery)}`;
             updatePageMeta('search', AppState.searchQuery);
+        } else if (!AppState.productLine) {
+            const partnerSlug = (AppState.partner || 'MPI').toLowerCase();
+            cleanPath = `/products/${encodeURIComponent(partnerSlug)}/`;
+            updatePageMeta('brand');
         } else {
             const partnerSlug = (AppState.partner || 'MPI').toLowerCase();
-            const lineSlug = AppState.productLine || 'ptfe';
+            const lineSlug = AppState.productLine;
             cleanPath = `/products/${encodeURIComponent(partnerSlug)}/${encodeURIComponent(lineSlug)}/`;
 
             if (AppState.selectedProduct) {
@@ -722,6 +738,14 @@ function updatePageMeta(type, extra = '') {
         titleEl.innerText = `${extra} | ${brandName} 宏威應用材料`;
     } else if (type === 'products_index') {
         titleEl.innerText = '特用化學品目錄 | 宏威應用材料 ATTech Materials';
+    } else if (type === 'brand') {
+        const configKey = partnerConfigMap[AppState.partner] || 'mpi';
+        const brandConfig = AppState.configs ? AppState.configs[configKey] : null;
+        const brandName = brandConfig?.brandName || AppState.partner || '特用化學品';
+        const brandTitle = (configKey === 'others')
+            ? '特化材料助劑系列 (聚酯樹脂/消光粉/馬林酸樹脂/矽烷/密著促進劑)'
+            : `${brandName} 特用化學品系列`;
+        titleEl.innerText = `${brandTitle} | 宏威應用材料 ATTech Materials`;
     } else if (type === 'products') {
         const configKey = partnerConfigMap[AppState.partner] || 'mpi';
         const brandConfig = AppState.configs ? AppState.configs[configKey] : null;

@@ -460,7 +460,7 @@
                                 <div class="flex items-center justify-between pb-3 mb-5 border-b border-slate-300">
                                     <span class="text-xl font-bold uppercase tracking-widest text-slate-600">技術專題目錄</span>
                                     <a class="text-xl text-blue-900 font-bold hover:underline cursor-pointer"
-                                        href="technology/tyzor/">
+                                        href="technology/">
                                         瀏覽所有技術專題 →
                                     </a>
                                 </div>
@@ -1004,29 +1004,29 @@
                     </h2>
 
                     <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
-                        <a href="products/mpi/ptfe/" id="btn-partner-MPI" aria-label="MPI Powders"
-                            class="flex h-14 items-center justify-center rounded border border-transparent bg-white p-2 shadow-sm  transition-all duration-200 active:scale-95 no-underline opacity-50">
+                        <a href="products/mpi/" id="btn-partner-MPI" aria-label="MPI Powders"
+                            class="flex h-14 items-center justify-center rounded border border-transparent bg-white p-2 shadow-sm ring-4 ring-blue-400 transition-all duration-200 active:scale-95 no-underline">
                             <img src="img/MCP-Logo.png" alt="MPI POWDERS" width="160" height="50" loading="lazy"
                                 decoding="async" onError="handleImageFallback(this, 'img/MCP-Logo.png');"
                                 class="fallback-img max-h-full max-w-full object-contain">
                         </a>
 
-                        <a href="products/dorfketal/tyzor/" id="btn-partner-DorfKetal" aria-label="DORF KETAL"
-                            class="flex h-14 items-center justify-center rounded border border-gray-200 bg-white p-2  shadow-sm transition-all duration-200 hover:bg-gray-50 hover:opacity-100 active:scale-95 no-underline opacity-50">
+                        <a href="products/dorfketal/" id="btn-partner-DorfKetal" aria-label="DORF KETAL"
+                            class="flex h-14 items-center justify-center rounded border border-gray-200 bg-white p-2 opacity-50 shadow-sm transition-all duration-200 hover:bg-gray-50 hover:opacity-100 active:scale-95 no-underline">
                             <img src="img/dorf-ketal.png" alt="DORF KETAL" width="160" height="50" loading="lazy"
                                 decoding="async" onError="handleImageFallback(this, 'img/dorf-ketal.png');"
                                 class="fallback-img max-h-full max-w-full object-contain">
                         </a>
 
-                        <a href="products/orion/coating/" id="btn-partner-Orion" aria-label="ORION"
-                            class="flex h-14 items-center justify-center rounded border border-slate-700 bg-slate-950 p-2  shadow-sm transition-all duration-200 hover:border-slate-500 hover:opacity-100 active:scale-95 no-underline ring-4 ring-blue-400 scale-[1.02] shadow-lg">
+                        <a href="products/orion/" id="btn-partner-Orion" aria-label="ORION"
+                            class="flex h-14 items-center justify-center rounded border border-slate-700 bg-slate-950 p-2 opacity-50 shadow-sm transition-all duration-200 hover:border-slate-500 hover:opacity-100 active:scale-95 no-underline">
                             <img src="img/orion_new_logo_white.png" alt="ORION" width="160" height="50" loading="lazy"
                                 decoding="async" onError="handleImageFallback(this, 'img/orion_new_logo_white.png');"
                                 class="fallback-img max-h-full max-w-full object-contain">
                         </a>
 
-                        <a href="products/others/polyester_resin/" id="btn-partner-Others" aria-label="其他品牌"
-                            class="group relative flex h-14 items-center justify-center overflow-hidden rounded border border-slate-700 bg-slate-950  shadow-sm transition-all duration-200 hover:border-slate-500 hover:opacity-100 active:scale-95 no-underline opacity-50">
+                        <a href="products/others/" id="btn-partner-Others" aria-label="其他品牌"
+                            class="group relative flex h-14 items-center justify-center overflow-hidden rounded border border-slate-700 bg-slate-950 opacity-50 shadow-sm transition-all duration-200 hover:border-slate-500 hover:opacity-100 active:scale-95 no-underline">
                             <img src="img/others.jpg" alt="其他特化材料" width="160" height="50" loading="lazy"
                                 decoding="async" onError="handleImageFallback(this, 'img/others.jpg');"
                                 class="fallback-img absolute inset-0 h-full w-full object-cover opacity-70 transition-transform duration-300 group-hover:scale-110">
@@ -1053,10 +1053,12 @@
                             <button onclick="toggleMobileSidebar()" type="button" id="sidebar-toggle-btn"
                                 aria-expanded="true" aria-controls="directory-tree-menu"
                                 class="w-full cursor-pointer hover:bg-slate-50 p-1 -m-1 rounded-lg transition-colors flex items-center justify-between text-left">
-                                <h3 class="f-size-sm f-weight-bold text-slate-700 uppercase tracking-wider flex items-center gap-1.5" id="ui-step-catalog">
-                <span class="flex items-center justify-center w-5 h-5 rounded bg-blue-100 text-blue-900 f-size-xs f-weight-bold">2</span>
-                應用與主要功能 <br>(Orion)
-            </h3>
+                                <h3 class="f-size-sm f-weight-bold text-slate-700 uppercase tracking-wider flex items-center gap-1.5"
+                                    id="ui-step-catalog">
+                                    <span
+                                        class="flex items-center justify-center w-5 h-5 rounded bg-blue-100 text-blue-900 f-size-xs f-weight-bold">2</span>
+                                    應用與主要功能
+                                </h3>
                                 <span class="text-xs text-blue-700 font-bold flex items-center gap-1">
                                     <span id="mobile-sidebar-toggle-text" class="md:hidden">切換目錄</span>
                                     <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200 rotate-180"
@@ -1073,8 +1075,9 @@
                             class="flex flex-col sm:flex-row justify-between sm:items-center gap-2 mb-3 pb-2.5 border-b border-gray-200">
                             <div class="flex flex-wrap items-center gap-3">
                                 <h3 class="f-size-base f-weight-bold text-slate-900 flex items-center gap-2">
-                                    <span id="dir-current-path" class="text-blue-950 f-weight-bold"><a href="/products/" class="text-slate-500 hover:text-blue-900 hover:underline transition-colors font-medium">產品</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/orion/" class="text-slate-600 hover:text-blue-900 hover:underline transition-colors font-semibold">Orion</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <a href="/products/orion/coating/" class="text-slate-700 hover:text-blue-900 hover:underline transition-colors font-semibold">Orion 塗料碳黑</a> <i class="fa-solid fa-chevron-right f-size-xs mx-1 text-slate-400"></i> <span class="f-weight-bold text-blue-950">全系列產品</span></span>
-                                    <span id="dir-match-count" class="bg-blue-100 text-blue-900 f-size-xs px-2 py-0.5 rounded-full f-weight-bold">40</span>
+                                    <span id="dir-current-path" class="text-blue-950 f-weight-bold">未選取分類</span>
+                                    <span id="dir-match-count"
+                                        class="bg-blue-100 text-blue-900 f-size-xs px-2 py-0.5 rounded-full f-weight-bold">0</span>
                                 </h3>
                                 <!-- 純文字評分提示 (僅在 MPI 時顯示) -->
                                 <div id="mpi-rating-legend"
@@ -1094,654 +1097,15 @@
                                 <thead>
                                     <!-- 表頭由 JS 策略動態插入 -->
                                 </thead>
-                                <tbody id="directory-matrix-body" class="divide-y divide-gray-200 text-slate-800 f-weight-normal">
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 171" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20171/" title="查看 COLOUR BLACK FW 171 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 171
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 171 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 295，原生平均粒徑約 11 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、水性、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、水性、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20171/" title="查看 COLOUR BLACK FW 171 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 255" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20255/" title="查看 COLOUR BLACK FW 255 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 255
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 255 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 306，原生平均粒徑約 11 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料、水性 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料、水性</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20255/" title="查看 COLOUR BLACK FW 255 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 310" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20310/" title="查看 COLOUR BLACK FW 310 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 310
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 310 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 310，原生平均粒徑約 11 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、水性、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、水性、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20310/" title="查看 COLOUR BLACK FW 310 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 200" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20200/" title="查看 COLOUR BLACK FW 200 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 200
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 200 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 286，原生平均粒徑約 13 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20200/" title="查看 COLOUR BLACK FW 200 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 2" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%202/" title="查看 COLOUR BLACK FW 2 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 2
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 2 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 283，原生平均粒徑約 13 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%202/" title="查看 COLOUR BLACK FW 2 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 285" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20285/" title="查看 COLOUR BLACK FW 285 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 285
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 285 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 291，原生平均粒徑約 11 nm。廣泛應用於 工業塗料與油墨 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">Orion 塗料碳黑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%20285/" title="查看 COLOUR BLACK FW 285 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 1" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%201/" title="查看 COLOUR BLACK FW 1 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 1
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 1 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 280，原生平均粒徑約 13 nm。廣泛應用於 汽車塗料、一般工業塗料、水性 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、水性</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%201/" title="查看 COLOUR BLACK FW 1 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK FW 18" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%2018/" title="查看 COLOUR BLACK FW 18 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK FW 18
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK FW 18 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 273，原生平均粒徑約 15 nm。廣泛應用於 汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、一般工業塗料、金屬漆、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20FW%2018/" title="查看 COLOUR BLACK FW 18 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK S 170" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20S%20170/" title="查看 COLOUR BLACK S 170 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK S 170
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK S 170 為 Orion Engineered Carbons 頂級碳黑材料，採用 MCG。具備優良著色力與分散穩定性，黑度值 (My) 達 270，原生平均粒徑約 17 nm。廣泛應用於 一般工業塗料、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20S%20170/" title="查看 COLOUR BLACK S 170 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="COLOUR BLACK S 160" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20S%20160/" title="查看 COLOUR BLACK S 160 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    COLOUR BLACK S 160
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">COLOUR BLACK S 160 為 Orion Engineered Carbons 頂級碳黑材料，採用 MCG。具備優良著色力與分散穩定性，黑度值 (My) 達 263，原生平均粒徑約 20 nm。廣泛應用於 一般工業塗料、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/COLOUR%20BLACK%20S%20160/" title="查看 COLOUR BLACK S 160 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® 95" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%2095/" title="查看 PRINTEX® 95 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® 95
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® 95 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 258，原生平均粒徑約 15 nm。廣泛應用於 一般工業塗料、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%2095/" title="查看 PRINTEX® 95 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="HIBLACK® 930L" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20930L/" title="查看 HIBLACK® 930L 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    HIBLACK® 930L
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">HIBLACK® 930L 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 14 nm。廣泛應用於 一般工業塗料、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20930L/" title="查看 HIBLACK® 930L 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="HIBLACK® 600L" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20600L/" title="查看 HIBLACK® 600L 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    HIBLACK® 600L
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">HIBLACK® 600L 為 Orion Engineered Carbons 頂級碳黑材料，採用 中色素爐黑 (Medium Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 260，原生平均粒徑約 16 nm。廣泛應用於 工業塗料與油墨 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">Orion 塗料碳黑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20600L/" title="查看 HIBLACK® 600L 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="HIBLACK® 21LB" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%2021LB/" title="查看 HIBLACK® 21LB 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    HIBLACK® 21LB
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">HIBLACK® 21LB 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 26 nm。廣泛應用於 一般工業塗料、水性、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、水性、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%2021LB/" title="查看 HIBLACK® 21LB 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="HIBLACK® 200L" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20200L/" title="查看 HIBLACK® 200L 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    HIBLACK® 200L
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">HIBLACK® 200L 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 28 nm。廣泛應用於 一般工業塗料、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20200L/" title="查看 HIBLACK® 200L 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="HIBLACK® 160" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20160/" title="查看 HIBLACK® 160 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    HIBLACK® 160
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">HIBLACK® 160 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 55 nm。廣泛應用於 一般工業塗料、建築塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/HIBLACK%C2%AE%20160/" title="查看 HIBLACK® 160 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="LAMP BLACK 101" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/LAMP%20BLACK%20101/" title="查看 LAMP BLACK 101 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    LAMP BLACK 101
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">LAMP BLACK 101 為 Orion Engineered Carbons 頂級碳黑材料，採用 LB。具備優良著色力與分散穩定性，黑度值 (My) 達 209，原生平均粒徑約 95 nm。廣泛應用於 一般工業塗料、建築塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/LAMP%20BLACK%20101/" title="查看 LAMP BLACK 101 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="NEROX® 600" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20600/" title="查看 NEROX® 600 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    NEROX® 600
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">NEROX® 600 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 256，原生平均粒徑約 22 nm。廣泛應用於 一般工業塗料、水性、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、水性、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20600/" title="查看 NEROX® 600 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="NEROX® 605" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20605/" title="查看 NEROX® 605 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    NEROX® 605
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">NEROX® 605 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 22 nm。廣泛應用於 一般工業塗料、濕式 PU 著色、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、濕式 PU 著色、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20605/" title="查看 NEROX® 605 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="NEROX® 505" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20505/" title="查看 NEROX® 505 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    NEROX® 505
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">NEROX® 505 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 255，原生平均粒徑約 24 nm。廣泛應用於 一般工業塗料、濕式 PU 著色、水性、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、濕式 PU 著色、水性、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20505/" title="查看 NEROX® 505 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="NEROX® 510" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20510/" title="查看 NEROX® 510 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    NEROX® 510
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">NEROX® 510 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 245，原生平均粒徑約 24 nm。廣泛應用於 電著塗料、一般工業塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">電著塗料、一般工業塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%20510/" title="查看 NEROX® 510 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="NEROX® 1000" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%201000/" title="查看 NEROX® 1000 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    NEROX® 1000
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">NEROX® 1000 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 50 nm。廣泛應用於 一般工業塗料、建築塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/NEROX%C2%AE%201000/" title="查看 NEROX® 1000 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® XE2 B" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20XE2%20B/" title="查看 PRINTEX® XE2 B 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® XE2 B
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® XE2 B 為 Orion Engineered Carbons 頂級碳黑材料，採用 ECB。具備優良著色力與分散穩定性，黑度值 (My) 達 261，原生平均粒徑約 30 nm。廣泛應用於 防靜電與導電塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">防靜電與導電塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20XE2%20B/" title="查看 PRINTEX® XE2 B 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® KAPPA 50" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20KAPPA%2050/" title="查看 PRINTEX® KAPPA 50 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® KAPPA 50
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® KAPPA 50 為 Orion Engineered Carbons 頂級碳黑材料，採用 CB。具備優良著色力與分散穩定性，黑度值 (My) 達 280，原生平均粒徑約 12 nm。廣泛應用於 汽車塗料、防靜電與導電塗料、水性、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、防靜電與導電塗料、水性、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20KAPPA%2050/" title="查看 PRINTEX® KAPPA 50 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® KAPPA 20" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20KAPPA%2020/" title="查看 PRINTEX® KAPPA 20 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® KAPPA 20
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® KAPPA 20 為 Orion Engineered Carbons 頂級碳黑材料，採用 CB。具備優良著色力與分散穩定性，黑度值 (My) 達 255，原生平均粒徑約 19 nm。廣泛應用於 汽車塗料、防靜電與導電塗料、水性、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">汽車塗料、防靜電與導電塗料、水性、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20KAPPA%2020/" title="查看 PRINTEX® KAPPA 20 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® L" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20L/" title="查看 PRINTEX® L 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® L
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® L 為 Orion Engineered Carbons 頂級碳黑材料，採用 CB。具備優良著色力與分散穩定性，黑度值 (My) 達 246，原生平均粒徑約 23 nm。廣泛應用於 防靜電與導電塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">防靜電與導電塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20L/" title="查看 PRINTEX® L 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® U" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20U/" title="查看 PRINTEX® U 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® U
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® U 為 Orion Engineered Carbons 頂級碳黑材料，採用 RCG。具備優良著色力與分散穩定性，黑度值 (My) 達 246，原生平均粒徑約 25 nm。廣泛應用於 一般工業塗料、建築塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20U/" title="查看 PRINTEX® U 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® V" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20V/" title="查看 PRINTEX® V 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® V
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® V 為 Orion Engineered Carbons 頂級碳黑材料，採用 RCG。具備優良著色力與分散穩定性，黑度值 (My) 達 246，原生平均粒徑約 25 nm。廣泛應用於 一般工業塗料、建築塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20V/" title="查看 PRINTEX® V 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® 200" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20200/" title="查看 PRINTEX® 200 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® 200
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® 200 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 230，原生平均粒徑約 47 nm。廣泛應用於 電著塗料、水性 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">電著塗料、水性</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20200/" title="查看 PRINTEX® 200 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® 300" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20300/" title="查看 PRINTEX® 300 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® 300
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® 300 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 242，原生平均粒徑約 27 nm。廣泛應用於 電著塗料、水性 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">電著塗料、水性</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20300/" title="查看 PRINTEX® 300 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="PRINTEX® G" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20G/" title="查看 PRINTEX® G 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    PRINTEX® G
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">PRINTEX® G 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 223，原生平均粒徑約 51 nm。廣泛應用於 一般工業塗料、建築塗料、水性、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、水性、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/PRINTEX%C2%AE%20G/" title="查看 PRINTEX® G 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 6" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%206/" title="查看 SPECIAL BLACK 6 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 6
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 6 為 Orion Engineered Carbons 頂級碳黑材料，採用 HCG。具備優良著色力與分散穩定性，黑度值 (My) 達 275，原生平均粒徑約 17 nm。廣泛應用於 一般工業塗料、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%206/" title="查看 SPECIAL BLACK 6 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 5" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%205/" title="查看 SPECIAL BLACK 5 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 5
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 5 為 Orion Engineered Carbons 頂級碳黑材料，採用 MCG。具備優良著色力與分散穩定性，黑度值 (My) 達 269，原生平均粒徑約 20 nm。廣泛應用於 一般工業塗料、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%205/" title="查看 SPECIAL BLACK 5 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 4" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%204/" title="查看 SPECIAL BLACK 4 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 4
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 4 為 Orion Engineered Carbons 頂級碳黑材料，採用 RCG。具備優良著色力與分散穩定性，黑度值 (My) 達 244，原生平均粒徑約 25 nm。廣泛應用於 一般工業塗料、建築塗料、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%204/" title="查看 SPECIAL BLACK 4 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 4A" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%204A/" title="查看 SPECIAL BLACK 4A 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 4A
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 4A 為 Orion Engineered Carbons 頂級碳黑材料，採用 RCG。具備優良著色力與分散穩定性，黑度值 (My) 達 244，原生平均粒徑約 25 nm。廣泛應用於 一般工業塗料、建築塗料、溶劑型、粉體塗料 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、溶劑型、粉體塗料</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%204A/" title="查看 SPECIAL BLACK 4A 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 250" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%20250/" title="查看 SPECIAL BLACK 250 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 250
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 250 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 220，原生平均粒徑約 47 nm。廣泛應用於 一般工業塗料、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%20250/" title="查看 SPECIAL BLACK 250 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="SPECIAL BLACK 100" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%20100/" title="查看 SPECIAL BLACK 100 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    SPECIAL BLACK 100
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">SPECIAL BLACK 100 為 Orion Engineered Carbons 頂級碳黑材料，採用 LCF。具備優良著色力與分散穩定性，黑度值 (My) 達 217，原生平均粒徑約 51 nm。廣泛應用於 一般工業塗料、建築塗料、溶劑型 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">一般工業塗料、建築塗料、溶劑型</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/SPECIAL%20BLACK%20100/" title="查看 SPECIAL BLACK 100 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="XPB 700" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/XPB%20700/" title="查看 XPB 700 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    XPB 700
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">XPB 700 為 Orion Engineered Carbons 頂級碳黑材料，採用 高色素爐黑 (High Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 15 nm。廣泛應用於 工業塗料與油墨 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">Orion 塗料碳黑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/XPB%20700/" title="查看 XPB 700 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="XPB 685" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/XPB%20685/" title="查看 XPB 685 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    XPB 685
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">XPB 685 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 23 nm。廣泛應用於 工業塗料與油墨 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">Orion 塗料碳黑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/XPB%20685/" title="查看 XPB 685 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr>
-        <tr class="hover:bg-blue-50/50 border-b border-gray-200 text-sm transition-colors" data-product-name="XPB 650" data-brand="orion" data-line="coating">
-            <td class="py-3 px-3.5 font-bold text-slate-900 align-top w-[25%]">
-                <a href="/products/orion/coating/XPB%20650/" title="查看 XPB 650 完整規格與應用" class="text-blue-950 font-extrabold text-sm hover:underline block leading-snug">
-                    XPB 650
-                </a>
-                <div class="text-xs text-slate-500 font-normal mt-0.5">—</div>
-            </td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[40%]">XPB 650 為 Orion Engineered Carbons 頂級碳黑材料，採用 標準色素爐黑 (Regular Color Furnace Black)。具備優良著色力與分散穩定性，黑度值 (My) 達 —，原生平均粒徑約 26 nm。廣泛應用於 工業塗料與油墨 等高性能著色體系。</td>
-            <td class="py-3 px-3.5 text-slate-800 font-normal align-top leading-relaxed whitespace-pre-line w-[25%]">Orion 塗料碳黑</td>
-            <td class="py-3 px-3.5 text-center align-top w-[10%]">
-                <a href="/products/orion/coating/XPB%20650/" title="查看 XPB 650 完整規格與應用" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-blue-300 text-blue-950 rounded font-bold text-xs shadow-xs inline-flex items-center gap-1 transition-all">
-                    <span>規格詳情</span>
-                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                </a>
-            </td>
-        </tr></tbody>
+                                <tbody id="directory-matrix-body"
+                                    class="divide-y divide-gray-200 text-slate-800 f-weight-normal"></tbody>
                             </table>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-                                                                                                                                                                                <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
+                                                                                                                                                                                                        <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
     <section id="tab-technology" class="tab-content" role="tabpanel" aria-labelledby="nav-technology">
         <style>
         .tech-layout-container {
@@ -3644,10 +3008,10 @@
             window.dataLayer = window.dataLayer || [];
             window.dataLayer.push({
                 event: 'view_item_list',
-                item_list_id: "coating",
-                item_list_name: "Orion 塗料碳黑",
+                item_list_id: "",
+                item_list_name: "",
                 product_brand: "Orion",
-                product_category: "Orion 塗料碳黑"
+                product_category: ""
             });
         })();
     </script>

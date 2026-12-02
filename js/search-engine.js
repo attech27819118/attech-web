@@ -5,6 +5,36 @@
  */
 
 class SearchEngine {
+    static SYNONYM_GROUPS = [
+        ['防水', '撥水', '疏水', 'water_repellency', 'water_beading', 'waterproof'],
+        ['消光', '消光粉', '消光劑', '啞光', 'matting', 'matte'],
+        ['碳黑', '炭黑', 'carbon', 'carbon black'],
+        ['鈦酸酯', '有機鈦', 'tyzor', 'titanate'],
+        ['鋯酸酯', '有機鋯', 'zirconate'],
+        ['矽烷', '硅烷', '偶合劑', 'silane'],
+        ['附著', '密著', '附著力', 'adhesion'],
+        ['耐磨', '抗磨', '耐刮', 'abrasion', 'scratch'],
+        ['滑爽', '滑度', '爽滑', 'slip', 'lubricity'],
+        ['聚酯', '聚酯樹脂', 'polyester', 'dynapol', 'dynacoll'],
+        ['蠟粉', '微粉蠟', '微粉化蠟', 'wax'],
+        ['無氟', 'ptfe取代', 'pfas', 'ptfe']
+    ];
+
+    static expandTokenSynonyms(token) {
+        const low = (token || '').toLowerCase();
+        const variants = [token];
+        for (const group of this.SYNONYM_GROUPS) {
+            if (group.some(g => g.toLowerCase() === low || (low.length >= 2 && g.toLowerCase().includes(low)))) {
+                for (const g of group) {
+                    if (!variants.some(v => v.toLowerCase() === g.toLowerCase())) {
+                        variants.push(g);
+                    }
+                }
+            }
+        }
+        return variants;
+    }
+
     /**
      * 解析搜尋字串為小寫且去重的關鍵字陣列（支援片語引號、空格、全形空格、逗號、加號）
      */
@@ -68,7 +98,7 @@ class SearchEngine {
      * - 應用領域/特選分類/主要用途符合：120
      * - 性能描述/物理特性數值符合：50
      */
-    static scoreProduct(p, tokens, lineKey = (typeof AppState !== 'undefined' ? AppState.productLine : ''), brandName = '') {
+    static scoreProduct(p, tokens, lineKey = (typeof AppState !== 'undefined' ? AppState.productLine : ''), brandName = '', allowPartial = false) {
         if (!p) return 0;
         if (!tokens || tokens.length === 0) return 1;
 
@@ -110,64 +140,122 @@ class SearchEngine {
         const pNameNorm = pName.replace(/[^a-zA-Z0-9\u4e00-\u9fa5]/g, '').toLowerCase();
 
         let totalScore = 0;
+        let matchedTokenCount = 0;
 
         for (const token of tokens) {
-            const regex = this.buildTokenRegex(token);
-            if (!regex) continue;
+            const variants = this.expandTokenSynonyms(token);
+            let bestVariantScore = 0;
 
-            const tokLower = token.toLowerCase();
-            const tokNorm = token.replace(/[^a-zA-Z0-9\u4e00-\u9fa5]/g, '').toLowerCase();
-            let tokenScore = 0;
+            for (const variant of variants) {
+                const regex = this.buildTokenRegex(variant);
+                if (!regex) continue;
 
-            // 1. 產品名稱精確命中
-            if (pName.toLowerCase() === tokLower) {
-                tokenScore = Math.max(tokenScore, 1000);
-            }
-            // 2. 產品名稱去符號標準化完全相同 (例如 SA501 匹配 SA 501 / SA-501)
-            else if (tokNorm && pNameNorm === tokNorm) {
-                tokenScore = Math.max(tokenScore, 800);
-            }
-            // 3. 產品名稱字首符合或標準化包含 (例如 PropylTex 匹配 propyl)
-            else if (pName.toLowerCase().startsWith(tokLower) || (tokNorm.length >= 3 && pNameNorm.startsWith(tokNorm))) {
-                tokenScore = Math.max(tokenScore, 600);
-            }
-            // 4. 產品名稱邊界命中 (例如 PropylTex 100S 命中 100S 或 100)
-            else if (regex.test(pName) || (tokNorm.length >= 3 && pNameNorm.includes(tokNorm))) {
-                tokenScore = Math.max(tokenScore, 400);
-            }
+                const tokLower = variant.toLowerCase();
+                const tokNorm = variant.replace(/[^a-zA-Z0-9\u4e00-\u9fa5]/g, '').toLowerCase();
+                let vScore = 0;
 
-            // 5. 品牌代號或品牌名稱命中
-            if (brandCode && regex.test(brandCode)) {
-                tokenScore = Math.max(tokenScore, 250);
-            }
-            if (brandName && regex.test(brandName)) {
-                tokenScore = Math.max(tokenScore, 200);
-            }
+                if (pName.toLowerCase() === tokLower) {
+                    vScore = Math.max(vScore, 1000);
+                } else if (tokNorm && pNameNorm === tokNorm) {
+                    vScore = Math.max(vScore, 800);
+                } else if (pName.toLowerCase().startsWith(tokLower) || (tokNorm.length >= 3 && pNameNorm.startsWith(tokNorm))) {
+                    vScore = Math.max(vScore, 600);
+                } else if (regex.test(pName) || (tokNorm.length >= 3 && pNameNorm.includes(tokNorm))) {
+                    vScore = Math.max(vScore, 400);
+                }
 
-            // 6. 化學組成 / 成分命中
-            if (comp && regex.test(comp)) {
-                tokenScore = Math.max(tokenScore, 180);
+                if (brandCode && regex.test(brandCode)) vScore = Math.max(vScore, 250);
+                if (brandName && regex.test(brandName)) vScore = Math.max(vScore, 200);
+                if (comp && regex.test(comp)) vScore = Math.max(vScore, 180);
+                if (usage && regex.test(usage)) vScore = Math.max(vScore, 120);
+                if (props && regex.test(props)) vScore = Math.max(vScore, 50);
+
+                // 同義詞擴展命中略低於原字直接命中，確保原字優先排前面
+                if (variant !== token && vScore > 0) {
+                    vScore = Math.max(30, Math.round(vScore * 0.85));
+                }
+                bestVariantScore = Math.max(bestVariantScore, vScore);
             }
 
-            // 7. 應用領域 / 特選分類 / 主要用途命中
-            if (usage && regex.test(usage)) {
-                tokenScore = Math.max(tokenScore, 120);
+            if (bestVariantScore === 0) {
+                if (!allowPartial) return 0;
+            } else {
+                matchedTokenCount++;
+                totalScore += bestVariantScore;
             }
-
-            // 8. 性能描述 / 特性數值內容命中
-            if (props && regex.test(props)) {
-                tokenScore = Math.max(tokenScore, 50);
-            }
-
-            // AND 邏輯：只要有任何一個 token 完全未在任何欄位命中，此產品即不符合
-            if (tokenScore === 0) {
-                return 0;
-            }
-
-            totalScore += tokenScore;
         }
 
+        if (allowPartial) {
+            return matchedTokenCount > 0 ? (matchedTokenCount * 10000 + totalScore) : 0;
+        }
         return totalScore;
+    }
+
+    /**
+     * 全域去重搜尋：同一產品只回傳一筆，並合併所有適用產品線標籤；
+     * 若多字嚴格 AND 查無結果，自動降級為 OR 部分符合推薦。
+     */
+    static searchAllUniqueProducts(tokens, configs, allProductsCache, partnerMap) {
+        if (!tokens || tokens.length === 0 || !configs) return { items: [], isPartial: false };
+
+        const reversePartnerMap = Object.fromEntries(
+            Object.entries(partnerMap || {}).map(([k, v]) => [v, k])
+        );
+
+        const runPass = (allowPartial) => {
+            const dedupMap = new Map();
+            for (const [configKey, brand] of Object.entries(configs)) {
+                const partnerName = reversePartnerMap[configKey] || configKey;
+                for (const file of (brand.files || [])) {
+                    const products = allProductsCache[file.key] || [];
+                    for (const p of products) {
+                        const score = this.scoreProduct(p, tokens, file.key, brand.brandName, allowPartial);
+                        if (score <= 0) continue;
+
+                        const pName = (p.product_name || p.name || '').trim();
+                        if (!pName) continue;
+                        const dedupKey = `${configKey}::${pName.toLowerCase()}`;
+
+                        const lineEntry = {
+                            partnerName,
+                            configKey,
+                            brandName: configKey === 'others' ? '特化材料' : (brand.brandName || partnerName),
+                            lineKey: file.key,
+                            lineTitle: file.titleZh || file.titleEn || file.key
+                        };
+
+                        if (!dedupMap.has(dedupKey)) {
+                            dedupMap.set(dedupKey, {
+                                product: p,
+                                score,
+                                primaryLine: lineEntry,
+                                lines: [lineEntry]
+                            });
+                        } else {
+                            const existing = dedupMap.get(dedupKey);
+                            if (score > existing.score) {
+                                existing.score = score;
+                                existing.primaryLine = lineEntry;
+                            }
+                            if (!existing.lines.some(l => l.lineKey === file.key)) {
+                                existing.lines.push(lineEntry);
+                            }
+                        }
+                    }
+                }
+            }
+            const items = Array.from(dedupMap.values());
+            items.sort((a, b) => b.score - a.score);
+            return items;
+        };
+
+        let items = runPass(false);
+        let isPartial = false;
+        if (items.length === 0 && tokens.length > 1) {
+            items = runPass(true);
+            isPartial = items.length > 0;
+        }
+        return { items, isPartial };
     }
 
     /**
