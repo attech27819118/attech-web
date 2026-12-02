@@ -3573,6 +3573,12 @@ function initTechnologyModule() {
   const display = document.getElementById('tech-content-display');
   if (!display) return;
   const currentSlug = (document.body && document.body.getAttribute('data-tech-slug')) || 'tyzor';
+  if (currentSlug === 'overview') {
+    if (typeof AppState !== 'undefined') {
+      AppState.activeTechCategory = '';
+    }
+    return;
+  }
 
   // 若頁面已由伺服器或靜態建置產生完成 (獨立子頁面)，維持既有 DOM 完整性，僅同步狀態與啟動首頁 PDF 封面渲染！
   const visiblePanel = display.querySelector('.tech-bookmark-body > div:not(.hidden)');

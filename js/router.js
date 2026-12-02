@@ -420,14 +420,12 @@ function parseUrlRoute() {
 
     // 技術專區 (Technology)
     if (rootSegment === 'technology' || rootSegment === 'tech') {
-        const subSlug = segments[1] || 'tyzor';
-        if (!segments[1]) {
-            const basePath = getAppBasePath();
-            const targetUrl = basePath ? `/${basePath}/technology/tyzor/` : '/technology/tyzor/';
-            window.location.replace(targetUrl);
+        const subSlug = segments[1];
+        switchTab('technology', false, false);
+        if (!subSlug) {
+            updatePageMeta('technology_index');
             return;
         }
-        switchTab('technology', false, false);
         if (typeof switchTechCategory === 'function') {
             switchTechCategory(subSlug, false);
         }
@@ -577,7 +575,11 @@ function parseUrlRoute() {
                 }
             });
         }
-        updatePageMeta('products');
+        if (!rawPartner && !rawLine) {
+            updatePageMeta('products_index');
+        } else {
+            updatePageMeta('products');
+        }
     }
 }
 
@@ -718,6 +720,8 @@ function updatePageMeta(type, extra = '') {
             brandName = '宏威特化';
         }
         titleEl.innerText = `${extra} | ${brandName} 宏威應用材料`;
+    } else if (type === 'products_index') {
+        titleEl.innerText = '特用化學品目錄 | 宏威應用材料 ATTech Materials';
     } else if (type === 'products') {
         const configKey = partnerConfigMap[AppState.partner] || 'mpi';
         const brandConfig = AppState.configs ? AppState.configs[configKey] : null;
@@ -725,6 +729,8 @@ function updatePageMeta(type, extra = '') {
         const lineTitle = currentFile ? currentFile.titleZh : '特用化學品目錄';
         const brandLabel = (AppState.partner === 'Others' || AppState.partner === 'others') ? '特化材料' : (brandConfig?.brandName || AppState.partner);
         titleEl.innerText = `${lineTitle} (${brandLabel}) | 宏威應用材料 ATTech Materials`;
+    } else if (type === 'technology_index') {
+        titleEl.innerText = `特用化學品技術專區 | ${baseTitle}`;
     } else if (type === 'technology') {
         let techName = '特用化學品技術專區';
         if (typeof TECH_CATEGORIES !== 'undefined') {
