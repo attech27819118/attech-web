@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:21:38.698Z",
+  "updatedAt": "2026-12-03T03:34:44.289Z",
   "items": [
     {
       "product_id": "others_aquabead-519",
@@ -677,29 +677,7 @@
       "brand_code": "others",
       "erp_no": "tech-5. MPI",
       "master_name": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MPP-635VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "targetRelPath": "public-assets/others/others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "docType": "TECH_PDF",
-      "sha256": "01f8dd2721d71567db56bc2b9243b1062bc9cae7c7deb31304f1558384a83b3e",
-      "allowWebDownload": true
-    },
-    {
-      "product_id": "others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf",
-      "brand_code": "others",
-      "erp_no": "tech-5. MPI",
-      "master_name": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MPP-620XF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "targetRelPath": "public-assets/others/others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "docType": "TECH_PDF",
-      "sha256": "01f8dd2721d71567db56bc2b9243b1062bc9cae7c7deb31304f1558384a83b3e",
-      "allowWebDownload": true
-    },
-    {
-      "product_id": "others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf",
-      "brand_code": "others",
-      "erp_no": "tech-5. MPI",
-      "master_name": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MPP-620F\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
       "targetRelPath": "public-assets/others/others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
       "docType": "TECH_PDF",
       "sha256": "01f8dd2721d71567db56bc2b9243b1062bc9cae7c7deb31304f1558384a83b3e",
@@ -714,28 +692,6 @@
       "targetRelPath": "public-assets/others/others_ti-mpi-mpp-611al-performance-study-en-202407-pdf/TI MPI MPP-611AL Performance Study EN 202407.pdf",
       "docType": "TECH_PDF",
       "sha256": "f293bae7cd0a4d766d4091f6f854af024de13ae344468ae3947346d6953f1ce3",
-      "allowWebDownload": true
-    },
-    {
-      "product_id": "others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf",
-      "brand_code": "others",
-      "erp_no": "tech-5. MPI",
-      "master_name": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MP-22XF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "targetRelPath": "public-assets/others/others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "docType": "TECH_PDF",
-      "sha256": "01f8dd2721d71567db56bc2b9243b1062bc9cae7c7deb31304f1558384a83b3e",
-      "allowWebDownload": true
-    },
-    {
-      "product_id": "others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf",
-      "brand_code": "others",
-      "erp_no": "tech-5. MPI",
-      "master_name": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "sourceAbsPath": "D:\\Jay\\vscode\\公司生態系統 - 複製\\attech0824\\techdatadb\\5. MPI\\4.MPI  wax 單一產品\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "targetRelPath": "public-assets/others/others_ti-mpi-mp-22-mp-620f-mp-635f-printing-ink-rub-resistance-study-en-202208-pdf/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-      "docType": "TECH_PDF",
-      "sha256": "01f8dd2721d71567db56bc2b9243b1062bc9cae7c7deb31304f1558384a83b3e",
       "allowWebDownload": true
     },
     {
