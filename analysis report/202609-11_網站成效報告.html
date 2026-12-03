@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATTech 宏威應用材料｜網站成效報告 (2026/09 - 2026/11)</title>
+  <style>
+    :root {
+      --navy: #0F2942;
+      --blue: #1F4E78;
+      --accent: #0284C7;
+      --teal: #0D9488;
+      --amber: #D97706;
+      --rose: #E11D48;
+      --bg: #F4F7FA;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-wrap: break-word;
+      line-break: strict;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: #fff;
+      padding: 2.5rem 1.5rem 2rem;
+    }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.03em;
+    }
+    header h1 { font-size: clamp(1.45rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 0.4rem; text-wrap: balance; }
+    header p { color: rgba(255,255,255,0.85); font-size: 0.98rem; text-wrap: pretty; }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 6px rgba(15,41,66,0.05);
+    }
+    nav .container {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.7rem 1.5rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    nav a:hover { background: #EFF6FF; color: var(--blue); }
+    main { padding: 2rem 1.5rem 4rem; }
+    section { margin-bottom: 2.5rem; scroll-margin-top: 64px; }
+    .sec-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .sec-title::before {
+      content: "";
+      width: 5px;
+      height: 1.25rem;
+      background: var(--accent);
+      border-radius: 3px;
+    }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.25rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+      box-shadow: 0 1px 3px rgba(15,41,66,0.04);
+      min-width: 0;
+    }
+    .kpi-label { font-size: 0.85rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .kpi-val { font-size: clamp(1.35rem, 2.2vw, 1.65rem); font-weight: 800; color: var(--navy); margin: 0.25rem 0; white-space: nowrap; }
+    .kpi-sub { font-size: 0.84rem; color: var(--teal); font-weight: 600; }
+    .kpi-sub.amber { color: var(--amber); }
+    .callout {
+      background: #EFF6FF;
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+      text-wrap: pretty;
+    }
+    .callout strong { color: var(--navy); }
+    h3 { font-size: 1.05rem; color: var(--blue); margin-bottom: 0.85rem; text-wrap: balance; }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #F8FAFC; color: var(--navy); font-weight: 700; font-size: 0.84rem; white-space: nowrap; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    tr:hover td { background: #F8FAFC; }
+    .pill {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .pill-green { background: #CCFBF1; color: #0F766E; }
+    .pill-rose { background: #FFE4E6; color: #BE123C; }
+    .pill-blue { background: #DBEAFE; color: #1D4ED8; }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    input[type="search"] {
+      padding: 0.45rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      width: 240px;
+      max-width: 100%;
+    }
+    .bar-row { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.55rem; font-size: 0.88rem; }
+    .bar-label { width: 145px; flex-shrink: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bar-track { flex: 1; background: #F1F5F9; height: 18px; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--blue), var(--accent)); border-radius: 6px; }
+    .bar-val { width: 42px; text-align: right; font-weight: 700; color: var(--navy); }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 1.5rem; border-top: 1px solid var(--border); }
+    @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">網站上線成效報告｜2026/09 – 2026/11</div>
+      <h1>ATTech 宏威應用材料｜網站流量與產品觀看分析</h1>
+      <p>資料來源：Google Search Console、Google Analytics 4 與 11 月商品查看明細（核心分析聚焦台灣市場，並附全站與海外對照）</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container">
+      <a href="#summary">1. 成果摘要</a>
+      <a href="#traffic">2. 流量與搜尋消長</a>
+      <a href="#intent">3. 高意圖頁面</a>
+      <a href="#products">4. 11月台灣產品觀看</a>
+      <a href="#actions">5. 下一步行動</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Section 1 -->
+    <section id="summary">
+      <div class="sec-title">1. 成果摘要（Executive Summary）</div>
+      <div class="callout">
+        <strong>核心結論：</strong>網站已脫離冷啟動期，正式建立穩定的自然搜尋獲客引擎。11 月 <strong>Google 自然搜尋</strong>工作階段（208 次）已正式超越直接流量（189 次），且<strong>「樣品索取與技術諮詢」</strong>瀏覽數較前兩月月均成長 <strong>+53.1%</strong>。
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="kpi-label">GA4 逐月活躍人次</div>
+          <div class="kpi-val">172 → 385</div>
+          <div class="kpi-sub">10月倍增(+101%)，11月續增(+11.4%)</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">11月 Google 自然搜尋</div>
+          <div class="kpi-val">208 工作階段</div>
+          <div class="kpi-sub">較 9-10 月均 +54.6%，躍居第一來源</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">11月台灣 GSC 搜尋</div>
+          <div class="kpi-val">132 點擊</div>
+          <div class="kpi-sub">平均排名 6.06 → 5.73｜CTR 8.58%</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">11月台灣產品觀看</div>
+          <div class="kpi-val">79 次 / 44 項</div>
+          <div class="kpi-sub amber">佔全站產品觀看 (118次) 66.9%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="traffic">
+      <div class="sec-title">2. 各月流量與自然搜尋消長</div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>GSC 全站各月曝光數與點擊數趨勢</h3>
+          <svg viewBox="0 0 460 220" width="100%" height="220" aria-label="GSC Monthly Chart">
+            <line x1="50" y1="175" x2="430" y2="175" stroke="#CBD5E1" stroke-width="1"/>
+            <line x1="50" y1="125" x2="430" y2="125" stroke="#F1F5F9" stroke-width="1"/>
+            <line x1="50" y1="75" x2="430" y2="75" stroke="#F1F5F9" stroke-width="1"/>
+            <line x1="50" y1="25" x2="430" y2="25" stroke="#F1F5F9" stroke-width="1"/>
+            <!-- Bars (Impressions: max 3500 => height 150) -->
+            <rect x="90" y="76.7" width="60" height="98.3" rx="5" fill="#93C5FD"/>
+            <text x="120" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">2,294</text>
+            <text x="120" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-09</text>
+
+            <rect x="205" y="59.7" width="60" height="115.3" rx="5" fill="#3B82F6"/>
+            <text x="235" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">2,690</text>
+            <text x="235" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-10</text>
+
+            <rect x="320" y="40.8" width="60" height="134.2" rx="5" fill="#1F4E78"/>
+            <text x="350" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2942">3,132</text>
+            <text x="350" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-11</text>
+
+            <!-- Clicks Line Overlay (135, 126, 149) -->
+            <polyline points="120,132 235,137 350,124" fill="none" stroke="#F59E0B" stroke-width="3"/>
+            <circle cx="120" cy="132" r="5" fill="#F59E0B"/>
+            <text x="120" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">135 點擊</text>
+            <circle cx="235" cy="137" r="5" fill="#F59E0B"/>
+            <text x="235" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">126 點擊</text>
+            <circle cx="350" cy="124" r="5" fill="#F59E0B"/>
+            <text x="350" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">149 點擊</text>
+          </svg>
+        </div>
+
+        <div class="card">
+          <h3>台灣地區 GSC 表現（9-10月均 vs 11月）</h3>
+          <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>指標（僅台灣）</th><th class="num">9-10月合計</th><th class="num">9-10月均</th><th class="num">11月單月</th><th class="num">變化</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="nowrap">點擊數</td><td class="num">244</td><td class="num">122.0</td><td class="num"><strong>132</strong></td><td class="num"><span class="pill pill-green">+8.2%</span></td></tr>
+              <tr><td class="nowrap">曝光數</td><td class="num">2,721</td><td class="num">1,360.5</td><td class="num"><strong>1,538</strong></td><td class="num"><span class="pill pill-green">+13.0%</span></td></tr>
+              <tr><td class="nowrap">點閱率 (CTR)</td><td class="num">8.97%</td><td class="num">8.97%</td><td class="num">8.58%</td><td class="num">-0.39%</td></tr>
+              <tr><td class="nowrap">平均排名</td><td class="num">6.06</td><td class="num">6.06</td><td class="num"><strong>5.73</strong></td><td class="num"><span class="pill pill-green">進步 0.33</span></td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p style="font-size:0.84rem; color:var(--muted); margin-top:0.8rem;">
+            台灣市場佔全站曝光 49.1%，卻貢獻全站搜尋點擊的 <strong>88.6%</strong>（132 / 149），為最高精準度市場。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.25rem;">
+        <h3>GA4 流量來源結構翻轉（月均工作階段對比）</h3>
+        <div class="grid-2">
+          <div>
+            <div class="bar-row"><div class="bar-label">Google 自然搜尋</div><div class="bar-track"><div class="bar-fill" style="width:100%;"></div></div><div class="bar-val">208</div></div>
+            <div class="bar-row"><div class="bar-label">直接流量 (Direct)</div><div class="bar-track"><div class="bar-fill" style="width:90.8%; background:#64748B;"></div></div><div class="bar-val">189</div></div>
+            <div class="bar-row"><div class="bar-label">Bing (含 cn.bing)</div><div class="bar-track"><div class="bar-fill" style="width:14.9%; background:#0D9488;"></div></div><div class="bar-val">31</div></div>
+            <div class="bar-row"><div class="bar-label">Yahoo 奇摩搜尋</div><div class="bar-track"><div class="bar-fill" style="width:2.4%; background:#0D9488;"></div></div><div class="bar-val">5</div></div>
+          </div>
+          <div style="font-size:0.9rem; color:var(--text);">
+            <p style="margin-bottom:0.5rem;"><strong>重點變化：</strong></p>
+            <ul style="padding-left:1.2rem;">
+              <li><code>google / organic</code>：從 9-10 月均 134.5 躍升至 11 月 <strong>208</strong>（<strong>+54.6%</strong>）。</li>
+              <li><code>bing / organic</code>：從 9-10 月合計 6 增至 11 月單月 <strong>12</strong>。</li>
+              <li><code>github.com / referral</code>：9-10 月曾有 26 工作階段，11 月歸零，顯示網站已由開發/測試期轉為真實自然流量驅動。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="intent">
+      <div class="sec-title">3. 高意圖頁面與轉換訊號（GA4 全站）</div>
+      <div class="card">
+        <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>11月排名</th><th>網頁標題</th><th class="num">11月瀏覽</th><th class="num">活躍使用者</th><th class="num">跳出率</th><th>狀態</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="nowrap">1</td><td>宏威應用材料 Discover The Link To Life</td><td class="num">133</td><td class="num">99</td><td class="num">35.0%</td><td class="nowrap"><span class="pill pill-blue">首頁入口</span></td></tr>
+            <tr><td class="nowrap">2</td><td><strong>樣品索取與技術諮詢｜宏威應用材料</strong></td><td class="num"><strong>75</strong></td><td class="num">36</td><td class="num">20.8%</td><td class="nowrap"><span class="pill pill-green">月均 +53.1%</span></td></tr>
+            <tr><td class="nowrap">3</td><td>Orion 塗料碳黑 (Orion)</td><td class="num">73</td><td class="num">52</td><td class="num">42.6%</td><td class="nowrap">主力產品線</td></tr>
+            <tr><td class="nowrap">4</td><td>Tyzor® 鈦/鋯酸酯全系列 (Dorf Ketal)</td><td class="num">72</td><td class="num">31</td><td class="num">20.9%</td><td class="nowrap">主力產品線</td></tr>
+            <tr><td class="nowrap">6</td><td>PTFE 取代 (Micro Powders)</td><td class="num">60</td><td class="num">25</td><td class="num">2.9%</td><td class="nowrap">高黏著度</td></tr>
+            <tr><td class="nowrap">7</td><td>聚酯樹脂 (特化材料)</td><td class="num">46</td><td class="num">22</td><td class="num">0.0%</td><td class="nowrap">高黏著度</td></tr>
+            <tr><td class="nowrap">9</td><td>粉體塗料助劑 特化材料系列</td><td class="num">28</td><td class="num">28</td><td class="num">82.1%</td><td class="nowrap"><span class="pill pill-rose">高跳出警示</span></td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section id="products">
+      <div class="sec-title">4. 11 月台灣產品觀看分析（排除海外數據）</div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>台灣熱門產品 Top 10（共 79 次觀看 / 44 項產品）</h3>
+          <div id="top-bars"></div>
+        </div>
+        <div class="card">
+          <h3>台灣縣市分布（11 月產品觀看）</h3>
+          <div class="table-wrap">
+          <table>
+            <thead><tr><th>縣市</th><th class="num">觀看次數</th><th class="num">佔比</th><th>主要行政區</th></tr></thead>
+            <tbody>
+              <tr><td class="nowrap">台北市</td><td class="num"><strong>29</strong></td><td class="num">36.7%</td><td>中山(12)、內湖(5)、中正(4)、大安(2)</td></tr>
+              <tr><td class="nowrap">高雄市</td><td class="num">9</td><td class="num">11.4%</td><td>三民(3)、苓雅(1)、左營(1)、未設定(4)</td></tr>
+              <tr><td class="nowrap">嘉義縣</td><td class="num">9</td><td class="num">11.4%</td><td>未設定(9)</td></tr>
+              <tr><td class="nowrap">新北市</td><td class="num">8</td><td class="num">10.1%</td><td>板橋(4)、新莊(3)、樹林(1)</td></tr>
+              <tr><td class="nowrap">桃園市</td><td class="num">8</td><td class="num">10.1%</td><td>楊梅(4)、中壢(2)、觀音(1)、桃園(1)</td></tr>
+              <tr><td class="nowrap">台中市</td><td class="num">6</td><td class="num">7.6%</td><td>北屯(3)、北區(3)</td></tr>
+              <tr><td class="nowrap">其他縣市</td><td class="num">10</td><td class="num">12.7%</td><td>彰化(3)、新竹市(2)、竹縣/嘉市/南市/基/屏(各1)</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.25rem;">
+        <div class="toolbar">
+          <h3 style="margin-bottom:0;">11 月台灣全部 44 項產品觀看明細</h3>
+          <input type="search" id="prodSearch" placeholder="搜尋產品名稱（如 Tyzor、Nipex）..." />
+        </div>
+        <div class="table-wrap" style="max-height: 360px; overflow-y: auto;">
+          <table>
+            <thead>
+              <tr><th>#</th><th>項目名稱</th><th class="num">台灣觀看次數</th><th class="num">全站總觀看</th><th class="num">台灣佔比</th></tr>
+            </thead>
+            <tbody id="prodTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section id="actions">
+      <div class="sec-title">5. 下一步優化行動建議</div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>① 收割高曝光潛力字詞</h3>
+          <p style="font-size:0.9rem; color:var(--muted);">
+            11 月 <code>tyzor tnbt</code>(172 曝光)、<code>tyzor pita</code>(131 曝光)、<code>tyzor 217</code>(127 曝光) 排在第 2–4 頁。建議優化產品頁 Title 與 Meta 描述，將既有曝光轉為點擊。
+          </p>
+        </div>
+        <div class="card">
+          <h3>② 改善高跳出率頁面</h3>
+          <p style="font-size:0.9rem; color:var(--muted);">
+            「粉體塗料助劑 特化材料系列」跳出率連續兩期超過 <strong>82%</strong>，建議檢查頁面載入速度、產品導覽連結與「樣品索取」按鈕位置。
+          </p>
+        </div>
+        <div class="card">
+          <h3>③ 補齊 GA4 轉換追蹤</h3>
+          <p style="font-size:0.9rem; color:var(--muted);">
+            目前 GA4 重要活動 (Conversions) 為 0。建議設定「樣品索取表單送出」與「聯絡按鈕點擊」事件，量化網站實際帶來的商機數。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ATTech 宏威應用材料｜網站成效分析報告（2026/09 – 2026/11）
+  </footer>
+
+  <script>
+    const products = [{"項目名稱": "Tyzor D 140", "tw_views": 8, "all_views": 8}, {"項目名稱": "Nipex® 170IQ", "tw_views": 5, "all_views": 5}, {"項目名稱": "Acematt OK 520", "tw_views": 4, "all_views": 4}, {"項目名稱": "CP 752", "tw_views": 4, "all_views": 4}, {"項目名稱": "GLYMO", "tw_views": 4, "all_views": 4}, {"項目名稱": "Hydrosil 2627", "tw_views": 3, "all_views": 3}, {"項目名稱": "Tyzor BTP", "tw_views": 3, "all_views": 3}, {"項目名稱": "Tyzor LA", "tw_views": 3, "all_views": 3}, {"項目名稱": "CP 711", "tw_views": 2, "all_views": 2}, {"項目名稱": "NEROX® 505", "tw_views": 2, "all_views": 4}, {"項目名稱": "PRINTEX® 25", "tw_views": 2, "all_views": 2}, {"項目名稱": "PRINTEX® XE2 B", "tw_views": 2, "all_views": 2}, {"項目名稱": "PX 3871", "tw_views": 2, "all_views": 2}, {"項目名稱": "RS 6208", "tw_views": 2, "all_views": 2}, {"項目名稱": "Tyzor IAM", "tw_views": 2, "all_views": 2}, {"項目名稱": "Unilink 4100", "tw_views": 2, "all_views": 3}, {"項目名稱": "酯化松香 MG-90S", "tw_views": 2, "all_views": 2}, {"項目名稱": "AMEO", "tw_views": 1, "all_views": 1}, {"項目名稱": "AMMO", "tw_views": 1, "all_views": 1}, {"項目名稱": "Acematt OK 412", "tw_views": 1, "all_views": 1}, {"項目名稱": "COLOUR BLACK FW 171", "tw_views": 1, "all_views": 1}, {"項目名稱": "COLOUR BLACK FW 200", "tw_views": 1, "all_views": 1}, {"項目名稱": "CP 705", "tw_views": 1, "all_views": 1}, {"項目名稱": "CPP 901", "tw_views": 1, "all_views": 1}, {"項目名稱": "ClearLink 1000", "tw_views": 1, "all_views": 1}, {"項目名稱": "Clearlink 1136", "tw_views": 1, "all_views": 2}, {"項目名稱": "Hydrosil 2926", "tw_views": 1, "all_views": 1}, {"項目名稱": "LAMP BLACK 101", "tw_views": 1, "all_views": 1}, {"項目名稱": "MEMO", "tw_views": 1, "all_views": 1}, {"項目名稱": "MPP-611AL", "tw_views": 1, "all_views": 1}, {"項目名稱": "Nipex® 150", "tw_views": 1, "all_views": 1}, {"項目名稱": "PRINTEX® KAPPA 50", "tw_views": 1, "all_views": 1}, {"項目名稱": "PX 3847", "tw_views": 1, "all_views": 1}, {"項目名稱": "RS 6069", "tw_views": 1, "all_views": 1}, {"項目名稱": "RS 6204", "tw_views": 1, "all_views": 1}, {"項目名稱": "Sivo 110", "tw_views": 1, "all_views": 1}, {"項目名稱": "Sivo 160", "tw_views": 1, "all_views": 1}, {"項目名稱": "Sivo 214", "tw_views": 1, "all_views": 1}, {"項目名稱": "Tyzor 217", "tw_views": 1, "all_views": 2}, {"項目名稱": "Tyzor 422", "tw_views": 1, "all_views": 1}, {"項目名稱": "Tyzor 436", "tw_views": 1, "all_views": 1}, {"項目名稱": "Tyzor TLF 11010", "tw_views": 1, "all_views": 1}, {"項目名稱": "Tyzor TnBT", "tw_views": 1, "all_views": 1}, {"項目名稱": "Tyzor TnBT LC", "tw_views": 1, "all_views": 1}];
+    const maxViews = products.length ? products[0].tw_views : 1;
+
+    // Top 10 bars
+    const topBars = document.getElementById("top-bars");
+    products.slice(0, 10).forEach(p => {
+      const pct = Math.round((p.tw_views / maxViews) * 100);
+      topBars.innerHTML += `
+        <div class="bar-row">
+          <div class="bar-label" title="${p.項目名稱}">${p.項目名稱}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+          <div class="bar-val">${p.tw_views}</div>
+        </div>`;
+    });
+
+    // Searchable table
+    const tbody = document.getElementById("prodTableBody");
+    const searchInput = document.getElementById("prodSearch");
+    function renderTable(filter = "") {
+      const q = filter.trim().toLowerCase();
+      const filtered = products.filter(p => p.項目名稱.toLowerCase().includes(q));
+      tbody.innerHTML = filtered.map((p, idx) => {
+        const share = ((p.tw_views / p.all_views) * 100).toFixed(0);
+        return `<tr>
+          <td>${idx + 1}</td>
+          <td><strong>${p.項目名稱}</strong></td>
+          <td class="num">${p.tw_views}</td>
+          <td class="num">${p.all_views}</td>
+          <td class="num">${share}%</td>
+        </tr>`;
+      }).join("");
+    }
+    renderTable();
+    searchInput.addEventListener("input", e => renderTable(e.target.value));
+  </script>
+</body>
+</html>
