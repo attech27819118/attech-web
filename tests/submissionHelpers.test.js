@@ -7,6 +7,8 @@ const {
   recentSubmissions,
   extractClientIpFromEvent,
   extractClientIpFromReq,
+  isPrivateOrLoopbackIp,
+  lookupIpOrg,
   formatAttributionSummary,
   renderAttributionEmailHtml
 } = require('../lib/submissionHelpers');
@@ -97,5 +99,27 @@ describe('ATTech 官網表單共用模組 (submissionHelpers) 測試', () => {
 
     const html = renderAttributionEmailHtml(payload, '203.0.113.5');
     assert.ok(html.includes('內部參考'));
+  });
+
+  it('lookupIpOrg 應略過私網 IP 並正確解析外部組織資訊', async () => {
+    assert.equal(isPrivateOrLoopbackIp('127.0.0.1'), true);
+    assert.equal(isPrivateOrLoopbackIp('192.168.1.50'), true);
+    assert.equal(isPrivateOrLoopbackIp('211.75.1.1'), false);
+    assert.equal(await lookupIpOrg('127.0.0.1'), null);
+
+    const fakeFetch = async () => ({
+      ok: true,
+      json: async () => ({
+        org: 'AS3462 Data Communication Business Group',
+        city: 'Taichung',
+        country: 'TW'
+      })
+    });
+    const info = await lookupIpOrg('211.75.1.1', { fetchImpl: fakeFetch });
+    assert.equal(info.org, 'Data Communication Business Group');
+    assert.equal(info.location, 'Taichung, TW');
+
+    const summary = formatAttributionSummary({ visitorId: 'abcd1234-0000' }, '211.75.1.1', info);
+    assert.ok(summary.includes('IP:211.75.1.1 (Data Communication Business Group / Taichung, TW)'));
   });
 });

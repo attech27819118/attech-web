@@ -406,6 +406,12 @@ async function handleContactSubmit(event) {
                         company_name: payload.company || ''
                     });
                 }
+                if (window.posthog && typeof window.posthog.capture === 'function') {
+                    window.posthog.capture('generate_lead', {
+                        company: payload.company || '',
+                        product_name: payload.sampleReq || '未指定產品'
+                    });
+                }
             } catch (gtagErr) {
                 console.warn('GA4 tracking error:', gtagErr);
             }

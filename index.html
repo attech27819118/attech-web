@@ -107,6 +107,20 @@
         })(window, document, "clarity", "script", "zn2nbcjpbw");
     </script>
 
+    <!-- PostHog (填入專案 phc_... 金鑰後即自動啟用，並與 attech_visitor_id 串接) -->
+    <script>
+        window.ATTECH_POSTHOG_KEY = window.ATTECH_POSTHOG_KEY || 'phc_ngmbFgsQdb3C7TPrWZcCFhX3j4W7jSYLoiYMXJ8raMM3';
+        window.ATTECH_POSTHOG_HOST = window.ATTECH_POSTHOG_HOST || 'https://us.i.posthog.com';
+        (function () {
+            if (window.__ATTECH_DISABLE_ANALYTICS__ || !window.ATTECH_POSTHOG_KEY) return;
+            !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias set_config reset opt_in_capturing opt_out_capturing has_opted_in_capturing reset_opt_in_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+            window.posthog.init(window.ATTECH_POSTHOG_KEY, {
+                api_host: window.ATTECH_POSTHOG_HOST,
+                person_profiles: 'identified_only'
+            });
+        })();
+    </script>
+
     <!-- Schema.org 結構化資料 (Organization + WebSite + Catalog ItemList) -->
     <script type="application/ld+json">
         {
@@ -1117,7 +1131,7 @@
                 </div>
             </div>
         </section>
-                                                                                                                                                                                                                                    <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
+                                                                                                                                                                                                                                            <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
     <section id="tab-technology" class="tab-content" role="tabpanel" aria-labelledby="nav-technology">
         <style>
         .tech-layout-container {

@@ -18,6 +18,7 @@ const {
     createStyledPDF,
     cleanupOldSubmissions,
     extractClientIpFromReq,
+    lookupIpOrg,
     renderAttributionEmailText,
     renderAttributionEmailHtml,
     appendToGoogleSheet
@@ -564,8 +565,12 @@ D & E. 測試紀錄與備註
             ];
         }
 
-        const attrText = renderAttributionEmailText(data.attribution, clientIp);
-        const attrHtml = renderAttributionEmailHtml(data.attribution, clientIp);
+        const ipInfo = clientIp ? await lookupIpOrg(clientIp) : null;
+        if (ipInfo && data && typeof data === 'object' && !data.ipInfo) {
+            data.ipInfo = ipInfo;
+        }
+        const attrText = renderAttributionEmailText(data.attribution, clientIp, ipInfo);
+        const attrHtml = renderAttributionEmailHtml(data.attribution, clientIp, ipInfo);
         if (attrText) textContent += attrText;
         if (attrHtml) htmlContent += attrHtml;
 

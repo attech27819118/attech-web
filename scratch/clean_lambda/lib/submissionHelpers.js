@@ -156,6 +156,43 @@ function extractClientIpFromReq(req) {
     return normalizeIp(raw);
 }
 
+function isPrivateOrLoopbackIp(ip) {
+    if (!ip || typeof ip !== 'string') return true;
+    if (ip === '127.0.0.1' || ip === '::1' || ip === 'localhost') return true;
+    if (/^(10\.|192\.168\.|127\.|169\.254\.)/.test(ip)) return true;
+    if (/^172\.(1[6-9]|2\d|3[0-1])\./.test(ip)) return true;
+    if (/^(fc|fd|fe80:)/i.test(ip)) return true;
+    return false;
+}
+
+async function lookupIpOrg(ip, opts = {}) {
+    if (isPrivateOrLoopbackIp(ip)) return null;
+    const fetchFn = opts.fetchImpl || (typeof fetch === 'function' ? fetch : null);
+    if (!fetchFn) return null;
+
+    const timeoutMs = Number(opts.timeoutMs) || 1500;
+    const token = opts.token !== undefined ? opts.token : (process.env.IPINFO_TOKEN || '');
+    const url = `https://ipinfo.io/${encodeURIComponent(ip)}/json${token ? `?token=${encodeURIComponent(token)}` : ''}`;
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+        const res = await fetchFn(url, { signal: controller.signal });
+        if (!res || !res.ok) return null;
+        const json = await res.json();
+        if (!json || typeof json !== 'object') return null;
+
+        const org = typeof json.org === 'string' ? json.org.replace(/^AS\d+\s+/i, '').trim() : '';
+        const location = [json.city, json.region, json.country].filter(Boolean).join(', ');
+        if (!org && !location) return null;
+        return { org, location, rawOrg: json.org || '' };
+    } catch {
+        return null;
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
 function formatTouchLabel(touch) {
     if (!touch || typeof touch !== 'object') return '';
     const src = touch.source || 'direct';
@@ -196,7 +233,7 @@ function formatDateTaipei(ts) {
     }
 }
 
-function formatAttributionSummary(attribution, clientIp) {
+function formatAttributionSummary(attribution, clientIp, ipInfo) {
     const parts = [];
     const attr = attribution && typeof attribution === 'object' ? attribution : null;
 
@@ -204,7 +241,8 @@ function formatAttributionSummary(attribution, clientIp) {
         parts.push(`訪客ID:${String(attr.visitorId).slice(0, 8)}`);
     }
     if (clientIp) {
-        parts.push(`IP:${clientIp}`);
+        const orgTag = ipInfo?.org ? ` (${ipInfo.org}${ipInfo.location ? ` / ${ipInfo.location}` : ''})` : '';
+        parts.push(`IP:${clientIp}${orgTag}`);
     }
     if (attr?.visitCount) {
         const firstDate = formatDateTaipei(attr.firstVisitAt);
@@ -236,14 +274,14 @@ function escapeHtml(str) {
         .replace(/"/g, '&quot;');
 }
 
-function renderAttributionEmailText(attribution, clientIp) {
-    const summary = formatAttributionSummary(attribution, clientIp);
+function renderAttributionEmailText(attribution, clientIp, ipInfo) {
+    const summary = formatAttributionSummary(attribution, clientIp, ipInfo);
     if (!summary) return '';
     return `\n[內部參考 - 訪客來源與站內足跡]\n${summary}\n`;
 }
 
-function renderAttributionEmailHtml(attribution, clientIp) {
-    const summary = formatAttributionSummary(attribution, clientIp);
+function renderAttributionEmailHtml(attribution, clientIp, ipInfo) {
+    const summary = formatAttributionSummary(attribution, clientIp, ipInfo);
     if (!summary) return '';
     return `
                 <div style="margin-top: 14px; padding: 10px 12px; background-color: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 6px; font-size: 12px; color: #475569; line-height: 1.6;">
@@ -257,7 +295,7 @@ async function appendToGoogleSheet(data, pdfBuffer, pdfFilename, logPrefix = '[G
     if (!webhookUrl) return;
 
     try {
-        const attributionNote = formatAttributionSummary(data.attribution, data.clientIp);
+        const attributionNote = formatAttributionSummary(data.attribution, data.clientIp, data.ipInfo);
         const combinedInternalNote = [data.internalNote, attributionNote].filter(Boolean).join(' | ');
         const payload = {
             applyDate: data.applyDate || new Date().toISOString().split('T')[0].replace(/-/g, '/'),
@@ -299,6 +337,8 @@ module.exports = {
     cleanupOldSubmissions,
     extractClientIpFromEvent,
     extractClientIpFromReq,
+    isPrivateOrLoopbackIp,
+    lookupIpOrg,
     formatAttributionSummary,
     renderAttributionEmailText,
     renderAttributionEmailHtml,

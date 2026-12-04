@@ -172,6 +172,16 @@
             safeSet(ss, KEYS.LAST_TOUCH, JSON.stringify(currentTouch));
         }
 
+        // 若已載入 PostHog，將匿名 visitorId 綁定為 distinct_id
+        if (typeof window !== 'undefined' && window.posthog && typeof window.posthog.identify === 'function') {
+            try {
+                window.posthog.identify(visitorId, {
+                    first_source: (safeParse(safeGet(ls, KEYS.FIRST_TOUCH), {}) || {}).source || 'direct',
+                    visit_count: meta.visitCount
+                });
+            } catch (e) {}
+        }
+
         return { visitorId: visitorId, meta: meta };
     }
 
@@ -195,6 +205,12 @@
             journey = journey.slice(journey.length - MAX_JOURNEY_ITEMS);
         }
         safeSet(ls, KEYS.JOURNEY, JSON.stringify(journey));
+
+        if (typeof window !== 'undefined' && window.posthog && typeof window.posthog.capture === 'function') {
+            try {
+                window.posthog.capture(String(type), { label: cleanLabel });
+            } catch (e) {}
+        }
     }
 
     function getAttributionPayload(opts) {
