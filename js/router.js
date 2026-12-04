@@ -240,6 +240,9 @@ function openModal(productName, type) {
         downloadBtn.href = localPath;
         downloadBtn.download = `${productName}_${type.toUpperCase()}.pdf`;
         downloadBtn.onclick = function () {
+            if (window.ATTechAttribution) {
+                window.ATTechAttribution.trackEvent('download_tds', productName);
+            }
             if (typeof gtag === 'function') {
                 gtag('event', 'download_tds', {
                     event_category: 'TDS_Document',
@@ -257,6 +260,9 @@ function openModal(productName, type) {
     }
 
     // 發送 GA4 TDS 文件預覽事件
+    if (window.ATTechAttribution) {
+        window.ATTechAttribution.trackEvent('view_tds', productName);
+    }
     if (typeof gtag === 'function') {
         gtag('event', 'view_tds', {
             event_category: 'TDS_Document',
@@ -510,6 +516,9 @@ function parseUrlRoute() {
             if (document.querySelector('.product-seo-detail')) {
                 document.body.classList.add('is-product-detail');
                 updatePageMeta('product', decodedProductName);
+                if (window.ATTechAttribution) {
+                    window.ATTechAttribution.trackEvent('view_item', decodedProductName);
+                }
                 if (typeof gtag === 'function') {
                     gtag('event', 'view_item', {
                         currency: 'TWD',

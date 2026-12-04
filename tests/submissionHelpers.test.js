@@ -4,8 +4,13 @@ const {
   formatList,
   createStyledPDF,
   cleanupOldSubmissions,
-  recentSubmissions
+  recentSubmissions,
+  extractClientIpFromEvent,
+  extractClientIpFromReq,
+  formatAttributionSummary,
+  renderAttributionEmailHtml
 } = require('../lib/submissionHelpers');
+const attribution = require('../js/attribution');
 
 describe('ATTech 官網表單共用模組 (submissionHelpers) 測試', () => {
   it('formatList 應正確格式化陣列與空值', () => {
@@ -35,5 +40,62 @@ describe('ATTech 官網表單共用模組 (submissionHelpers) 測試', () => {
     assert.equal(recentSubmissions.has('expired'), false);
     assert.equal(recentSubmissions.has('fresh'), true);
     recentSubmissions.clear();
+  });
+
+  it('extractClientIpFromEvent 與 extractClientIpFromReq 應正確解析 IPv4 / x-forwarded-for', () => {
+    assert.equal(
+      extractClientIpFromEvent({ requestContext: { http: { sourceIp: '203.0.113.5' } } }),
+      '203.0.113.5'
+    );
+    assert.equal(
+      extractClientIpFromEvent({ headers: { 'X-Forwarded-For': '198.51.100.2, 10.0.0.1' } }),
+      '198.51.100.2'
+    );
+    assert.equal(
+      extractClientIpFromReq({ headers: {}, socket: { remoteAddress: '::ffff:192.0.2.9' } }),
+      '192.0.2.9'
+    );
+  });
+
+  it('attribution 模組應產生穩定 visitorId、記錄來源並產出軌跡摘要', () => {
+    const createMemoryStorage = () => {
+      const map = new Map();
+      return {
+        getItem: (k) => (map.has(k) ? map.get(k) : null),
+        setItem: (k, v) => map.set(k, String(v))
+      };
+    };
+    const ls = createMemoryStorage();
+    const ss = createMemoryStorage();
+    const opts = {
+      localStorage: ls,
+      sessionStorage: ss,
+      href: 'https://www.attech.com.tw/?utm_source=google&utm_medium=cpc#products',
+      referrer: 'https://www.google.com/search?q=attech',
+      hostname: 'www.attech.com.tw'
+    };
+
+    const { visitorId, meta } = attribution.initSession(opts);
+    assert.ok(visitorId && visitorId.length >= 8);
+    assert.equal(meta.visitCount, 1);
+
+    attribution.trackEvent('search', '導熱', opts);
+    attribution.trackEvent('view_item', 'TP-300', opts);
+    attribution.trackEvent('view_item', 'TP-300', opts); // 30s 內去重
+    attribution.trackEvent('download_tds', 'TP-300', opts);
+
+    const payload = attribution.getAttributionPayload(opts);
+    assert.equal(payload.visitorId, visitorId);
+    assert.equal(payload.journey.length, 3);
+    assert.equal(payload.firstTouch.source, 'google');
+
+    const summary = formatAttributionSummary(payload, '203.0.113.5');
+    assert.ok(summary.includes(visitorId.slice(0, 8)));
+    assert.ok(summary.includes('IP:203.0.113.5'));
+    assert.ok(summary.includes('搜尋「導熱」'));
+    assert.ok(summary.includes('下載TDS TP-300'));
+
+    const html = renderAttributionEmailHtml(payload, '203.0.113.5');
+    assert.ok(html.includes('內部參考'));
   });
 });

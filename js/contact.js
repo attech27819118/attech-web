@@ -347,7 +347,10 @@ async function handleContactSubmit(event) {
         ],
         docs,
         pastSamples: pastSamples || '無',
-        remarks: remarks || '無'
+        remarks: remarks || '無',
+        attribution: (window.ATTechAttribution && typeof window.ATTechAttribution.getAttributionPayload === 'function')
+            ? window.ATTechAttribution.getAttributionPayload()
+            : null
     };
 
     const submitBtn = document.getElementById('form-submit');

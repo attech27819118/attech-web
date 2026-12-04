@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ATTech 宏威應用材料｜網站成效報告 (2026/09 - 2026/11)</title>
+  <title>ATTech 宏威應用材料｜台灣市場網頁成長分析報告 (2026/09 - 2026/11)</title>
   <style>
     :root {
       --navy: #0F2942;
@@ -12,8 +12,7 @@
       --accent: #0284C7;
       --teal: #0D9488;
       --amber: #D97706;
-      --rose: #E11D48;
-      --bg: #F4F7FA;
+      --bg: #F1F5F9;
       --card: #FFFFFF;
       --text: #1E293B;
       --muted: #64748B;
@@ -32,41 +31,45 @@
       color: var(--text);
       line-height: 1.65;
       overflow-wrap: break-word;
-      line-break: strict;
+    }
+
+    /* 寬版容器：讓所有表格與圖表都有充足橫幅 */
+    .container {
+      width: 94%;
+      max-width: 1560px;
+      margin: 0 auto;
     }
 
     header {
-      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      background: linear-gradient(135deg, #091E32 0%, var(--navy) 45%, var(--blue) 100%);
       color: #fff;
-      padding: 2.5rem 1.5rem 2rem;
-    }
-
-    .container {
-      max-width: 1140px;
-      margin: 0 auto;
+      padding: 2.75rem 0 2.25rem;
+      border-bottom: 4px solid var(--accent);
     }
 
     .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 0.25rem 0.75rem;
+      background: rgba(2, 132, 199, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 0.3rem 0.9rem;
       border-radius: 999px;
-      font-size: 0.82rem;
-      margin-bottom: 0.75rem;
-      letter-spacing: 0.03em;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.04em;
     }
 
     header h1 {
-      font-size: clamp(1.45rem, 3vw, 1.9rem);
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-      text-wrap: balance;
+      font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.01em;
     }
 
     header p {
-      color: rgba(255, 255, 255, 0.85);
-      font-size: 0.98rem;
-      text-wrap: pretty;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.02rem;
+      max-width: 980px;
     }
 
     nav {
@@ -74,23 +77,23 @@
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
-      z-index: 20;
-      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.05);
+      z-index: 30;
+      box-shadow: 0 2px 8px rgba(15, 41, 66, 0.06);
     }
 
     nav .container {
       display: flex;
-      gap: 0.5rem;
+      gap: 0.6rem;
       overflow-x: auto;
-      padding: 0.7rem 1.5rem;
+      padding: 0.75rem 0;
     }
 
     nav a {
       text-decoration: none;
       color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 0.4rem 0.9rem;
+      font-size: 0.94rem;
+      font-weight: 700;
+      padding: 0.45rem 1rem;
       border-radius: 8px;
       white-space: nowrap;
       transition: all 0.15s;
@@ -102,76 +105,83 @@
     }
 
     main {
-      padding: 2rem 1.5rem 4rem;
+      padding: 2.25rem 0 4.5rem;
     }
 
     section {
-      margin-bottom: 2.5rem;
-      scroll-margin-top: 64px;
+      margin-bottom: 3rem;
+      scroll-margin-top: 72px;
     }
 
     .sec-title {
-      font-size: 1.3rem;
-      font-weight: 700;
+      font-size: 1.4rem;
+      font-weight: 800;
       color: var(--navy);
-      margin-bottom: 1rem;
+      margin-bottom: 1.1rem;
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.65rem;
     }
 
     .sec-title::before {
       content: "";
-      width: 5px;
-      height: 1.25rem;
+      width: 6px;
+      height: 1.4rem;
       background: var(--accent);
       border-radius: 3px;
     }
 
     .grid-4 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 1rem;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 1.25rem;
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.25rem;
+    }
+
+    .stack-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+
+      .grid-4,
+      .grid-3,
+      .insight-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem 1.4rem;
-      box-shadow: 0 1px 3px rgba(15, 41, 66, 0.04);
+      border-radius: 14px;
+      padding: 1.4rem 1.65rem;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.04);
       min-width: 0;
     }
 
     .kpi-label {
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       color: var(--muted);
-      font-weight: 600;
-      white-space: nowrap;
+      font-weight: 700;
     }
 
     .kpi-val {
-      font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+      font-size: clamp(1.5rem, 2.4vw, 1.9rem);
       font-weight: 800;
       color: var(--navy);
-      margin: 0.25rem 0;
-      white-space: nowrap;
+      margin: 0.35rem 0;
     }
 
     .kpi-sub {
-      font-size: 0.84rem;
+      font-size: 0.88rem;
       color: var(--teal);
       font-weight: 600;
     }
@@ -182,23 +192,48 @@
 
     .callout {
       background: #EFF6FF;
-      border-left: 4px solid var(--accent);
-      padding: 1rem 1.25rem;
-      border-radius: 0 10px 10px 0;
-      margin-bottom: 1.25rem;
-      font-size: 0.95rem;
-      text-wrap: pretty;
+      border-left: 5px solid var(--accent);
+      padding: 1.1rem 1.4rem;
+      border-radius: 0 12px 12px 0;
+      margin-bottom: 1.4rem;
+      font-size: 0.98rem;
     }
 
     .callout strong {
       color: var(--navy);
     }
 
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+
+    .insight-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--teal);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+    }
+
+    .insight-box h4 {
+      color: var(--navy);
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .insight-box p {
+      font-size: 0.92rem;
+      color: #334155;
+    }
+
     h3 {
-      font-size: 1.05rem;
+      font-size: 1.12rem;
       color: var(--blue);
-      margin-bottom: 0.85rem;
-      text-wrap: balance;
+      margin-bottom: 1rem;
+      font-weight: 700;
     }
 
     .table-wrap {
@@ -210,22 +245,30 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.9rem;
+      font-size: 0.94rem;
     }
 
     th,
     td {
-      padding: 0.6rem 0.75rem;
+      padding: 0.72rem 1rem;
       border-bottom: 1px solid var(--border);
       text-align: left;
+      vertical-align: middle;
     }
 
     th {
       background: #F8FAFC;
       color: var(--navy);
       font-weight: 700;
-      font-size: 0.84rem;
+      font-size: 0.88rem;
       white-space: nowrap;
+      border-bottom: 2px solid #CBD5E1;
+    }
+
+    .sticky-head thead th {
+      position: sticky;
+      top: 0;
+      z-index: 5;
     }
 
     td.num,
@@ -245,9 +288,9 @@
 
     .pill {
       display: inline-block;
-      padding: 0.15rem 0.55rem;
+      padding: 0.2rem 0.65rem;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       font-weight: 700;
       white-space: nowrap;
     }
@@ -257,14 +300,19 @@
       color: #0F766E;
     }
 
-    .pill-rose {
-      background: #FFE4E6;
-      color: #BE123C;
+    .pill-amber {
+      background: #FEF3C7;
+      color: #B45309;
+    }
+
+    .pill-gray {
+      background: #E2E8F0;
+      color: #475569;
     }
 
     .pill-blue {
       background: #DBEAFE;
-      color: #1D4ED8;
+      color: #1E40AF;
     }
 
     .toolbar {
@@ -272,40 +320,146 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 0.9rem;
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text);
+      padding: 0.42rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .filter-btn:hover {
+      background: #EFF6FF;
+      border-color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
     }
 
     input[type="search"] {
-      padding: 0.45rem 0.8rem;
+      padding: 0.48rem 0.9rem;
       border: 1px solid var(--border);
       border-radius: 8px;
-      font-size: 0.9rem;
-      width: 240px;
+      font-size: 0.92rem;
+      width: 280px;
       max-width: 100%;
     }
 
-    .bar-row {
+    /* Dual bar chart for GA4 districts */
+    .legend {
       display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      margin-bottom: 0.55rem;
-      font-size: 0.88rem;
+      gap: 1.25rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
     }
 
-    .bar-label {
-      width: 145px;
-      flex-shrink: 0;
-      font-weight: 600;
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .dual-bar-row {
+      display: grid;
+      grid-template-columns: 165px 1fr 92px;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .dual-bar-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
+    .dual-bar-tracks {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mini-track {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      height: 14px;
+    }
+
+    .mini-fill {
+      height: 100%;
+      border-radius: 4px;
+      min-width: 4px;
+    }
+
+    .mini-fill.prev {
+      background: #94A3B8;
+    }
+
+    .mini-fill.curr {
+      background: linear-gradient(90deg, var(--blue), var(--accent));
+    }
+
+    .mini-num {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .dual-bar-badge {
+      text-align: right;
+    }
+
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.65rem;
+      font-size: 0.92rem;
+    }
+
+    .bar-label {
+      width: 175px;
+      flex-shrink: 0;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--navy);
+    }
+
     .bar-track {
       flex: 1;
       background: #F1F5F9;
-      height: 18px;
+      height: 22px;
       border-radius: 6px;
       overflow: hidden;
     }
@@ -317,24 +471,20 @@
     }
 
     .bar-val {
-      width: 42px;
+      width: 52px;
       text-align: right;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--navy);
+      font-variant-numeric: tabular-nums;
     }
 
     footer {
       text-align: center;
       color: var(--muted);
-      font-size: 0.82rem;
-      padding: 1.5rem;
+      font-size: 0.86rem;
+      padding: 1.75rem 0;
       border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 700px) {
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
+      background: #fff;
     }
   </style>
 </head>
@@ -342,259 +492,371 @@
 <body>
   <header>
     <div class="container">
-      <div class="badge">網站上線成效報告｜2026/09 – 2026/11</div>
-      <h1>ATTech 宏威應用材料｜網站流量與產品觀看分析</h1>
-      <p>資料來源：Google Search Console、Google Analytics 4 與 11 月商品查看明細（核心分析聚焦台灣市場，並附全站與海外對照）</p>
+      <div class="badge">100% 純台灣市場數據｜2026/09 – 2026/11</div>
+      <h1>ATTech 宏威應用材料｜台灣地區網頁成長分析報告</h1>
+      <p>整理台灣本地客戶在 Google 搜尋網站的成長表現、各縣市行政區的來訪變化，以及 11 月最受關注的產品項目（確保前後月份比較標準一致）</p>
     </div>
   </header>
 
   <nav>
     <div class="container">
-      <a href="#summary">1. 成果摘要</a>
-      <a href="#traffic">2. 流量與搜尋消長</a>
-      <a href="#intent">3. 高意圖頁面</a>
-      <a href="#products">4. 11月台灣產品觀看</a>
+      <a href="#summary">1. 成長摘要與重點</a>
+      <a href="#gsc-tw">2. Google 搜尋成長</a>
+      <a href="#ga4-tw">3. 各地區來訪變化</a>
+      <a href="#products">4. 11月熱門產品與縣市</a>
     </div>
   </nav>
 
   <main class="container">
     <!-- Section 1 -->
     <section id="summary">
-      <div class="sec-title">1. 成果摘要（Executive Summary）</div>
+      <div class="sec-title">1. 成長摘要與重點</div>
       <div class="callout">
-        <strong>核心結論：</strong>網站已脫離冷啟動期，正式建立穩定的自然搜尋獲客引擎。11 月 <strong>Google 自然搜尋</strong>工作階段（208 次）已正式超越直接流量（189
-        次），且<strong>「樣品索取與技術諮詢」</strong>瀏覽數較前兩月月均成長 <strong>+53.1%</strong>。
+        <strong>統計範圍說明：</strong>這份報告聚焦<strong>台灣本地客戶</strong>的網站表現，包含 Google 搜尋結果（台灣地區）、網站流量統計中可辨識的台灣 23 個行政區，以及 11
+        月新開啟的台灣單一產品瀏覽紀錄。
       </div>
       <div class="grid-4">
         <div class="card">
-          <div class="kpi-label">GA4 逐月活躍人次</div>
-          <div class="kpi-val">172 → 385</div>
-          <div class="kpi-sub">10月倍增(+101%)，11月續增(+11.4%)</div>
+          <div class="kpi-label">11月從 Google 搜尋點進網站</div>
+          <div class="kpi-val">132 次</div>
+          <div class="kpi-sub">比 9–10 月平均 (122.0 次) 多出 +8.2%</div>
         </div>
         <div class="card">
-          <div class="kpi-label">11月 Google 自然搜尋</div>
-          <div class="kpi-val">208 工作階段</div>
-          <div class="kpi-sub">較 9-10 月均 +54.6%，躍居第一來源</div>
+          <div class="kpi-label">11月在 Google 搜尋被看見</div>
+          <div class="kpi-val">1,538 次</div>
+          <div class="kpi-sub">比 9–10 月平均 (1,360.5 次) 多出 +13.0%</div>
         </div>
         <div class="card">
-          <div class="kpi-label">11月台灣 GSC 搜尋</div>
-          <div class="kpi-val">132 點擊</div>
-          <div class="kpi-sub">平均排名 6.06 → 5.73｜CTR 8.58%</div>
+          <div class="kpi-label">台灣 Google 搜尋平均排名</div>
+          <div class="kpi-val">第 6.06 → 5.73 名</div>
+          <div class="kpi-sub">往前進步 0.33 名｜點擊率維持 8.58% 高水準</div>
         </div>
         <div class="card">
-          <div class="kpi-label">11月台灣產品觀看</div>
-          <div class="kpi-val">79 次 / 44 項</div>
-          <div class="kpi-sub amber">佔全站產品觀看 (118次) 66.9%</div>
+          <div class="kpi-label">11月台灣產品瀏覽基準</div>
+          <div class="kpi-val">76 次 / 43 項</div>
+          <div class="kpi-sub amber">11月第一個月開始記錄｜Tyzor® 與碳黑最熱門</div>
+        </div>
+      </div>
+
+      <div class="insight-grid">
+        <div class="insight-box">
+          <h4>📈 網站更容易被搜到，排名也往前進</h4>
+          <p>11 月台灣客戶在 Google 搜尋看見我們網站的次數成長 <strong>+13.0%</strong>，實際點進來的次數也增加 <strong>+8.2%</strong>，平均排名推進到第
+            <strong>5.73 名</strong>（第一頁前段），代表越來越多人能透過搜尋找到公司產品。
+          </p>
+        </div>
+        <div class="insight-box">
+          <h4>🏭 北中南主要地區訪客同步增加</h4>
+          <p>
+            在各主要行政區中，<strong>台北大安（7人，+40%）</strong>、<strong>桃園中壢（7人，+75%）</strong>、<strong>台北中正（7人，+180%）</strong>表現領先，<strong>高雄三民</strong>與<strong>台北內湖（各5人，+900%）</strong>在
+            11 月也明顯變多。</p>
+        </div>
+        <div class="insight-box">
+          <h4>🧪 43 項產品有人看，主力品項明確</h4>
+          <p>11 月起開始記錄單一產品的瀏覽次數，台灣外部訪客共看了 <strong>76 次</strong>、涵蓋 <strong>43 項產品</strong>，其中 <strong>Tyzor D 140
+              (8次)</strong> 與 <strong>Nipex® 170IQ (5次)</strong> 最多人看，且與北中南工業縣市的需求相當吻合。</p>
         </div>
       </div>
     </section>
 
     <!-- Section 2 -->
-    <section id="traffic">
-      <div class="sec-title">2. 各月流量與自然搜尋消長</div>
-      <div class="grid-2">
+    <section id="gsc-tw">
+      <div class="sec-title">2. 台灣 Google 搜尋成長表現（僅統計台灣地區）</div>
+      <div class="stack-col">
         <div class="card">
-          <h3>GSC 全站各月曝光數與點擊數趨勢</h3>
-          <svg viewBox="0 0 460 220" width="100%" height="220" aria-label="GSC Monthly Chart">
-            <line x1="50" y1="175" x2="430" y2="175" stroke="#CBD5E1" stroke-width="1" />
-            <line x1="50" y1="125" x2="430" y2="125" stroke="#F1F5F9" stroke-width="1" />
-            <line x1="50" y1="75" x2="430" y2="75" stroke="#F1F5F9" stroke-width="1" />
-            <line x1="50" y1="25" x2="430" y2="25" stroke="#F1F5F9" stroke-width="1" />
-            <!-- Bars (Impressions: max 3500 => height 150) -->
-            <rect x="90" y="76.7" width="60" height="98.3" rx="5" fill="#93C5FD" />
-            <text x="120" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">2,294</text>
-            <text x="120" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-09</text>
-
-            <rect x="205" y="59.7" width="60" height="115.3" rx="5" fill="#3B82F6" />
-            <text x="235" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">2,690</text>
-            <text x="235" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-10</text>
-
-            <rect x="320" y="40.8" width="60" height="134.2" rx="5" fill="#1F4E78" />
-            <text x="350" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2942">3,132</text>
-            <text x="350" y="195" text-anchor="middle" font-size="12" fill="#475569">2026-11</text>
-
-            <!-- Clicks Line Overlay (135, 126, 149) -->
-            <polyline points="120,132 235,137 350,124" fill="none" stroke="#F59E0B" stroke-width="3" />
-            <circle cx="120" cy="132" r="5" fill="#F59E0B" />
-            <text x="120" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">135 點擊</text>
-            <circle cx="235" cy="137" r="5" fill="#F59E0B" />
-            <text x="235" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">126 點擊</text>
-            <circle cx="350" cy="124" r="5" fill="#F59E0B" />
-            <text x="350" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">149 點擊</text>
+          <h3>被看見次數與點進網站次數對比（9–10月平均 vs 11月）</h3>
+          <svg viewBox="0 0 480 230" width="100%" height="230" aria-label="Taiwan GSC Growth Chart">
+            <line x1="55" y1="185" x2="445" y2="185" stroke="#CBD5E1" stroke-width="1.5" />
+            <line x1="55" y1="135" x2="445" y2="135" stroke="#F1F5F9" stroke-width="1" />
+            <line x1="55" y1="85" x2="445" y2="85" stroke="#F1F5F9" stroke-width="1" />
+            <line x1="55" y1="35" x2="445" y2="35" stroke="#F1F5F9" stroke-width="1" />
+            <!-- 9-10月均 曝光 1360.5 -->
+            <rect x="115" y="65" width="84" height="120" rx="6" fill="#60A5FA" />
+            <text x="157" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="#1E3A8A">1,360.5 曝光</text>
+            <text x="157" y="206" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">9–10月月均</text>
+            <!-- 11月 曝光 1538 -->
+            <rect x="285" y="49" width="84" height="136" rx="6" fill="#1F4E78" />
+            <text x="327" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2942">1,538 曝光
+              (+13.0%)</text>
+            <text x="327" y="206" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">2026年11月</text>
+            <!-- Clicks line -->
+            <polyline points="157,138 327,126" fill="none" stroke="#F59E0B" stroke-width="3.5" />
+            <circle cx="157" cy="138" r="5.5" fill="#F59E0B" />
+            <text x="157" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#B45309">122.0 點擊</text>
+            <circle cx="327" cy="126" r="5.5" fill="#F59E0B" />
+            <text x="327" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#B45309">132 點擊
+              (+8.2%)</text>
           </svg>
         </div>
 
         <div class="card">
-          <h3>台灣地區 GSC 表現（9-10月均 vs 11月）</h3>
+          <h3>台灣地區 Google 搜尋詳細數據</h3>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>指標（僅台灣）</th>
-                  <th class="num">9-10月合計</th>
-                  <th class="num">9-10月均</th>
+                  <th>項目（僅台灣）</th>
+                  <th class="num">9–10月兩個月加總</th>
+                  <th class="num">9–10月平均每月</th>
                   <th class="num">11月單月</th>
-                  <th class="num">變化</th>
+                  <th class="num">11月與前兩月平均比較</th>
+                  <th>白話解讀</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td class="nowrap">點擊數</td>
+                  <td class="nowrap"><strong>點進網站次數</strong></td>
                   <td class="num">244</td>
                   <td class="num">122.0</td>
                   <td class="num"><strong>132</strong></td>
-                  <td class="num"><span class="pill pill-green">+8.2%</span></td>
+                  <td class="num"><span class="pill pill-green">+8.2% (+10次)</span></td>
+                  <td>從 Google 搜尋主動點進網站的訪客穩定增加</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">曝光數</td>
+                  <td class="nowrap"><strong>被看見次數（曝光）</strong></td>
                   <td class="num">2,721</td>
                   <td class="num">1,360.5</td>
                   <td class="num"><strong>1,538</strong></td>
-                  <td class="num"><span class="pill pill-green">+13.0%</span></td>
+                  <td class="num"><span class="pill pill-green">+13.0% (+177.5次)</span></td>
+                  <td>更多產品頁與技術介紹開始出現在搜尋結果中</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">點閱率 (CTR)</td>
+                  <td class="nowrap"><strong>點擊率</strong></td>
                   <td class="num">8.97%</td>
                   <td class="num">8.97%</td>
                   <td class="num">8.58%</td>
-                  <td class="num">-0.39%</td>
+                  <td class="num"><span class="pill pill-gray">-0.39 個百分點</span></td>
+                  <td>在被看見次數大增 13% 的情況下，仍維持 8.5% 以上的高點擊率</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">平均排名</td>
+                  <td class="nowrap"><strong>平均搜尋排名</strong></td>
                   <td class="num">6.06</td>
                   <td class="num">6.06</td>
                   <td class="num"><strong>5.73</strong></td>
-                  <td class="num"><span class="pill pill-green">進步 0.33</span></td>
+                  <td class="num"><span class="pill pill-green">進步 0.33 名</span></td>
+                  <td>平均排在 Google 第一頁前 6 名，更容易被客戶點選</td>
                 </tr>
               </tbody>
             </table>
-          </div>
-          <p style="font-size:0.84rem; color:var(--muted); margin-top:0.8rem;">
-            台灣市場佔全站曝光 49.1%，卻貢獻全站搜尋點擊的 <strong>88.6%</strong>（132 / 149），為最高精準度市場。
-          </p>
-        </div>
-      </div>
-
-      <div class="card" style="margin-top:1.25rem;">
-        <h3>GA4 流量來源結構翻轉（月均工作階段對比）</h3>
-        <div class="grid-2">
-          <div>
-            <div class="bar-row">
-              <div class="bar-label">Google 自然搜尋</div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:100%;"></div>
-              </div>
-              <div class="bar-val">208</div>
-            </div>
-            <div class="bar-row">
-              <div class="bar-label">直接流量 (Direct)</div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:90.8%; background:#64748B;"></div>
-              </div>
-              <div class="bar-val">189</div>
-            </div>
-            <div class="bar-row">
-              <div class="bar-label">Bing (含 cn.bing)</div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:14.9%; background:#0D9488;"></div>
-              </div>
-              <div class="bar-val">31</div>
-            </div>
-            <div class="bar-row">
-              <div class="bar-label">Yahoo 奇摩搜尋</div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#0D9488;"></div>
-              </div>
-              <div class="bar-val">5</div>
-            </div>
-          </div>
-          <div style="font-size:0.9rem; color:var(--text);">
-            <p style="margin-bottom:0.5rem;"><strong>重點變化：</strong></p>
-            <ul style="padding-left:1.2rem;">
-              <li><code>google / organic</code>：從 9-10 月均 134.5 躍升至 11 月 <strong>208</strong>（<strong>+54.6%</strong>）。
-              </li>
-              <li><code>bing / organic</code>：從 9-10 月合計 6 增至 11 月單月 <strong>12</strong>。</li>
-              <li><code>github.com / referral</code>：9-10 月曾有 26 工作階段，11 月歸零，顯示網站已由開發/測試期轉為真實自然流量驅動。</li>
-            </ul>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Section 3 -->
-    <section id="intent">
-      <div class="sec-title">3. 高意圖頁面與轉換訊號（GA4 全站）</div>
+    <section id="ga4-tw">
+      <div class="sec-title">3. 台灣各地區來訪人數變化</div>
+      <div class="stack-col" style="margin-bottom: 1.5rem;">
+        <div class="card">
+          <h3>前 10 大行政區來訪人數成長對比</h3>
+          <div class="legend">
+            <span><i class="dot" style="background:#94A3B8;"></i> 9–10月平均每月人數</span>
+            <span><i class="dot" style="background:#0284C7;"></i> 11月單月人數</span>
+          </div>
+
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="中山區（台北/基隆）">中山區（台北/基隆）</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:100.0%;"></div><span class="mini-num">7.0</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:100.0%;"></div><span class="mini-num"><strong>7</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-gray">持平</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="台北大安區">台北大安區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:71.4%;"></div><span class="mini-num">5.0</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:100.0%;"></div><span class="mini-num"><strong>7</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+40%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="桃園中壢區">桃園中壢區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:57.1%;"></div><span class="mini-num">4.0</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:100.0%;"></div><span class="mini-num"><strong>7</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+75%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="中正區（台北/基隆）">中正區（台北/基隆）</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:35.7%;"></div><span class="mini-num">2.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:100.0%;"></div><span class="mini-num"><strong>7</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+180%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="高雄三民區">高雄三民區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:7.1%;"></div><span class="mini-num">0.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:71.4%;"></div><span class="mini-num"><strong>5</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+900%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="台北內湖區">台北內湖區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:7.1%;"></div><span class="mini-num">0.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:71.4%;"></div><span class="mini-num"><strong>5</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+900%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="新北板橋區">新北板橋區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:64.3%;"></div><span class="mini-num">4.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:57.1%;"></div><span class="mini-num"><strong>4</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-amber">-11%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="台北松山區">台北松山區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:21.4%;"></div><span class="mini-num">1.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:57.1%;"></div><span class="mini-num"><strong>4</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+167%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="桃園龜山區">桃園龜山區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:14.3%;"></div><span class="mini-num">1.0</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:57.1%;"></div><span class="mini-num"><strong>4</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+300%</span></div>
+          </div>
+          <div class="dual-bar-row">
+            <div class="dual-bar-label" title="新北三峽區">新北三峽區</div>
+            <div class="dual-bar-tracks">
+              <div class="mini-track">
+                <div class="mini-fill prev" style="width:21.4%;"></div><span class="mini-num">1.5</span>
+              </div>
+              <div class="mini-track">
+                <div class="mini-fill curr" style="width:42.9%;"></div><span class="mini-num"><strong>3</strong></span>
+              </div>
+            </div>
+            <div class="dual-bar-badge"><span class="pill pill-green">+100%</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>成長最明顯的地區與背後意義</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>成長亮點地區</th>
+                  <th class="num">9–10月平均每月</th>
+                  <th class="num">11月單月</th>
+                  <th class="num">成長幅度</th>
+                  <th>客戶分布與需求觀察</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="nowrap"><strong>桃園中壢區</strong></td>
+                  <td class="num">4.0</td>
+                  <td class="num"><strong>7</strong></td>
+                  <td class="num"><span class="pill pill-green">+75%</span></td>
+                  <td>桃園工業區與工廠端來訪人數明顯變多</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>台北大安區</strong></td>
+                  <td class="num">5.0</td>
+                  <td class="num"><strong>7</strong></td>
+                  <td class="num"><span class="pill pill-green">+40%</span></td>
+                  <td>台北市核心商務與研發端穩定成長</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>台北中正區</strong></td>
+                  <td class="num">2.5</td>
+                  <td class="num"><strong>7</strong></td>
+                  <td class="num"><span class="pill pill-green">+180%</span></td>
+                  <td>11 月單月來訪人數就超過前兩個月的總和，企業採購端相當活躍</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>高雄三民區</strong></td>
+                  <td class="num">0.5</td>
+                  <td class="num"><strong>5</strong></td>
+                  <td class="num"><span class="pill pill-green">+900%</span></td>
+                  <td>南部化工、塗料與材料相關買主在 11 月明顯增加</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>台北內湖區</strong></td>
+                  <td class="num">0.5</td>
+                  <td class="num"><strong>5</strong></td>
+                  <td class="num"><span class="pill pill-green">+900%</span></td>
+                  <td>內湖科技園區企業與研發單位來訪，且高度集中查看 Nipex® 170IQ</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>桃園龜山 / 台北松山</strong></td>
+                  <td class="num">1.0 / 1.5</td>
+                  <td class="num"><strong>4 / 4</strong></td>
+                  <td class="num"><span class="pill pill-green">+300% / +167%</span></td>
+                  <td>北台灣工業區與商辦區同步升溫</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
       <div class="card">
-        <div class="table-wrap">
+        <div class="toolbar">
+          <h3 style="margin-bottom:0;">台灣外部 23 個行政區完整來訪名單（9–10月平均每月 vs 11月單月）</h3>
+          <input type="search" id="ga4Search" placeholder="搜尋行政區（如 中壢、內湖、三民）..." />
+        </div>
+        <div class="table-wrap sticky-head" style="max-height: 440px; overflow-y: auto;">
           <table>
             <thead>
               <tr>
-                <th>11月排名</th>
-                <th>網頁標題</th>
-                <th class="num">11月瀏覽</th>
-                <th class="num">活躍使用者</th>
-                <th class="num">跳出率</th>
-                <th>狀態</th>
+                <th>#</th>
+                <th>台灣行政區</th>
+                <th>系統英文名稱</th>
+                <th class="num">9–10月兩個月加總</th>
+                <th class="num">9–10月平均每月</th>
+                <th class="num">11月單月</th>
+                <th class="num">每月人數增減</th>
+                <th class="num">成長率</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td class="nowrap">1</td>
-                <td>宏威應用材料 Discover The Link To Life</td>
-                <td class="num">133</td>
-                <td class="num">99</td>
-                <td class="num">35.0%</td>
-                <td class="nowrap"><span class="pill pill-blue">首頁入口</span></td>
-              </tr>
-              <tr>
-                <td class="nowrap">2</td>
-                <td><strong>樣品索取與技術諮詢｜宏威應用材料</strong></td>
-                <td class="num"><strong>75</strong></td>
-                <td class="num">36</td>
-                <td class="num">20.8%</td>
-                <td class="nowrap"><span class="pill pill-green">月均 +53.1%</span></td>
-              </tr>
-              <tr>
-                <td class="nowrap">3</td>
-                <td>Orion 塗料碳黑 (Orion)</td>
-                <td class="num">73</td>
-                <td class="num">52</td>
-                <td class="num">42.6%</td>
-                <td class="nowrap">主力產品線</td>
-              </tr>
-              <tr>
-                <td class="nowrap">4</td>
-                <td>Tyzor® 鈦/鋯酸酯全系列 (Dorf Ketal)</td>
-                <td class="num">72</td>
-                <td class="num">31</td>
-                <td class="num">20.9%</td>
-                <td class="nowrap">主力產品線</td>
-              </tr>
-              <tr>
-                <td class="nowrap">6</td>
-                <td>PTFE 取代 (Micro Powders)</td>
-                <td class="num">60</td>
-                <td class="num">25</td>
-                <td class="num">2.9%</td>
-                <td class="nowrap">高黏著度</td>
-              </tr>
-              <tr>
-                <td class="nowrap">7</td>
-                <td>聚酯樹脂 (特化材料)</td>
-                <td class="num">46</td>
-                <td class="num">22</td>
-                <td class="num">0.0%</td>
-                <td class="nowrap">高黏著度</td>
-              </tr>
-              <tr>
-                <td class="nowrap">9</td>
-                <td>粉體塗料助劑 特化材料系列</td>
-                <td class="num">28</td>
-                <td class="num">28</td>
-                <td class="num">82.1%</td>
-                <td class="nowrap"><span class="pill pill-rose">高跳出警示</span></td>
-              </tr>
-            </tbody>
+            <tbody id="ga4TableBody"></tbody>
           </table>
         </div>
       </div>
@@ -602,87 +864,171 @@
 
     <!-- Section 4 -->
     <section id="products">
-      <div class="sec-title">4. 11 月台灣產品觀看分析（排除海外數據）</div>
-      <div class="grid-2">
+      <div class="sec-title">4. 11 月台灣熱門產品與縣市分布</div>
+      <div class="callout">
+        <strong>資料說明：</strong>「個別產品被瀏覽幾次」是從 <strong>2026 年 11 月才開始記錄</strong>的新功能（所以 9–10 月沒有產品明細是正常的）。11 月台灣客戶共看了
+        <strong>76 次、涵蓋 43 項產品</strong>，這組數字將作為 12 月起每月比較熱度變化的起點。
+      </div>
+
+      <div class="grid-4" style="margin-bottom: 1.5rem;">
+
+        <div class="card cat-card" style="border-top: 4px solid #0284C7;">
+          <div class="kpi-label">消光劑 / 樹脂 / 特化助劑</div>
+          <div class="kpi-val" style="color:#0284C7;">27 次 <span
+              style="font-size:0.95rem;font-weight:600;color:var(--muted);">(35.5%)</span></div>
+          <div class="kpi-sub" style="color:var(--text);font-weight:500;">涵蓋 16 項產品｜Acematt OK 520 (4)、CP 752 (4)
+            領銜，涵蓋塗料、樹脂與改質應用</div>
+        </div>
+        <div class="card cat-card" style="border-top: 4px solid #1F4E78;">
+          <div class="kpi-label">Tyzor® 鈦/鋯酸酯系列</div>
+          <div class="kpi-val" style="color:#1F4E78;">21 次 <span
+              style="font-size:0.95rem;font-weight:600;color:var(--muted);">(27.6%)</span></div>
+          <div class="kpi-sub" style="color:var(--text);font-weight:500;">涵蓋 9 項產品｜Tyzor D 140 (8) 居全台之冠，另有 BTP、LA、IAM
+            等多項受關注</div>
+        </div>
+        <div class="card cat-card" style="border-top: 4px solid #0F766E;">
+          <div class="kpi-label">碳黑系列</div>
+          <div class="kpi-val" style="color:#0F766E;">15 次 <span
+              style="font-size:0.95rem;font-weight:600;color:var(--muted);">(19.7%)</span></div>
+          <div class="kpi-sub" style="color:var(--text);font-weight:500;">涵蓋 9 項產品｜Nipex® 170IQ (5)、PRINTEX® 與 NEROX®
+            505 為主力，集中北台研發區</div>
+        </div>
+        <div class="card cat-card" style="border-top: 4px solid #B45309;">
+          <div class="kpi-label">矽烷與改質劑系列</div>
+          <div class="kpi-val" style="color:#B45309;">13 次 <span
+              style="font-size:0.95rem;font-weight:600;color:var(--muted);">(17.1%)</span></div>
+          <div class="kpi-sub" style="color:var(--text);font-weight:500;">涵蓋 9 項產品｜GLYMO (3) 橫跨台北/桃園/高雄，Hydrosil 2627
+            (3) 集中桃園楊梅工業區</div>
+        </div>
+      </div>
+
+      <div class="stack-col" style="margin-bottom: 1.5rem;">
         <div class="card">
-          <h3>台灣熱門產品 Top 10（共 79 次觀看 / 44 項產品）</h3>
+          <h3>台灣熱門產品 Top 10（11月觀看次數）</h3>
           <div id="top-bars"></div>
         </div>
         <div class="card">
-          <h3>台灣縣市分布（11 月產品觀看）</h3>
+          <h3>11 月台灣 13 縣市產品觀看分布（共 76 次）</h3>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th>縣市</th>
                   <th class="num">觀看次數</th>
-                  <th class="num">佔比</th>
-                  <th>主要行政區</th>
+                  <th class="num">佔台灣比重</th>
+                  <th>行政區分布明細</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td class="nowrap">台北市</td>
+                  <td class="nowrap"><strong>台北市</strong></td>
                   <td class="num"><strong>29</strong></td>
-                  <td class="num">36.7%</td>
-                  <td>中山(12)、內湖(5)、中正(4)、大安(2)</td>
+                  <td class="num">38.2%</td>
+                  <td>中山區(12)、內湖區(5)、中正區(4)、未設定行政區(4)、大安區(2)、信義區(1)、北投區(1)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">高雄市</td>
-                  <td class="num">9</td>
-                  <td class="num">11.4%</td>
-                  <td>三民(3)、苓雅(1)、左營(1)、未設定(4)</td>
+                  <td class="nowrap"><strong>嘉義縣</strong></td>
+                  <td class="num"><strong>9</strong></td>
+                  <td class="num">11.8%</td>
+                  <td>未設定行政區(9)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">嘉義縣</td>
-                  <td class="num">9</td>
-                  <td class="num">11.4%</td>
-                  <td>未設定(9)</td>
+                  <td class="nowrap"><strong>高雄市</strong></td>
+                  <td class="num"><strong>9</strong></td>
+                  <td class="num">11.8%</td>
+                  <td>未設定行政區(4)、三民區(3)、左營區(1)、苓雅區(1)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">新北市</td>
-                  <td class="num">8</td>
-                  <td class="num">10.1%</td>
-                  <td>板橋(4)、新莊(3)、樹林(1)</td>
+                  <td class="nowrap"><strong>新北市</strong></td>
+                  <td class="num"><strong>8</strong></td>
+                  <td class="num">10.5%</td>
+                  <td>板橋區(4)、新莊區(3)、樹林區(1)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">桃園市</td>
-                  <td class="num">8</td>
-                  <td class="num">10.1%</td>
-                  <td>楊梅(4)、中壢(2)、觀音(1)、桃園(1)</td>
+                  <td class="nowrap"><strong>桃園市</strong></td>
+                  <td class="num"><strong>8</strong></td>
+                  <td class="num">10.5%</td>
+                  <td>楊梅區(4)、中壢區(2)、桃園區(1)、觀音區(1)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">台中市</td>
-                  <td class="num">6</td>
-                  <td class="num">7.6%</td>
-                  <td>北屯(3)、北區(3)</td>
+                  <td class="nowrap"><strong>台中市</strong></td>
+                  <td class="num"><strong>3</strong></td>
+                  <td class="num">3.9%</td>
+                  <td>北區(3)</td>
                 </tr>
                 <tr>
-                  <td class="nowrap">其他縣市</td>
-                  <td class="num">10</td>
-                  <td class="num">12.7%</td>
-                  <td>彰化(3)、新竹市(2)、竹縣/嘉市/南市/基/屏(各1)</td>
+                  <td class="nowrap"><strong>彰化縣</strong></td>
+                  <td class="num"><strong>3</strong></td>
+                  <td class="num">3.9%</td>
+                  <td>員林市(2)、彰化市(1)</td>
                 </tr>
+                <tr>
+                  <td class="nowrap"><strong>新竹市</strong></td>
+                  <td class="num"><strong>2</strong></td>
+                  <td class="num">2.6%</td>
+                  <td>東區(2)</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>台南市</strong></td>
+                  <td class="num"><strong>1</strong></td>
+                  <td class="num">1.3%</td>
+                  <td>東區(1)</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>嘉義市</strong></td>
+                  <td class="num"><strong>1</strong></td>
+                  <td class="num">1.3%</td>
+                  <td>東區(1)</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>基隆市</strong></td>
+                  <td class="num"><strong>1</strong></td>
+                  <td class="num">1.3%</td>
+                  <td>未設定行政區(1)</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>屏東縣</strong></td>
+                  <td class="num"><strong>1</strong></td>
+                  <td class="num">1.3%</td>
+                  <td>屏東市(1)</td>
+                </tr>
+                <tr>
+                  <td class="nowrap"><strong>新竹縣</strong></td>
+                  <td class="num"><strong>1</strong></td>
+                  <td class="num">1.3%</td>
+                  <td>湖口鄉(1)</td>
+                </tr>
+
               </tbody>
             </table>
           </div>
         </div>
       </div>
 
-      <div class="card" style="margin-top:1.25rem;">
+      <div class="card">
         <div class="toolbar">
-          <h3 style="margin-bottom:0;">11 月台灣全部 44 項產品觀看明細</h3>
-          <input type="search" id="prodSearch" placeholder="搜尋產品名稱（如 Tyzor、Nipex）..." />
+          <h3 style="margin-bottom:0;">11 月台灣全部 43 項產品觀看完整明細</h3>
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+            <div class="filter-group" id="catFilters">
+              <button class="filter-btn active" data-cat="ALL">全部 (43)</button>
+              <button class="filter-btn" data-cat="消光劑 / 樹脂 / 特化助劑">消光劑/樹脂/助劑</button>
+              <button class="filter-btn" data-cat="Tyzor® 鈦/鋯酸酯系列">Tyzor® 系列</button>
+              <button class="filter-btn" data-cat="碳黑系列">碳黑系列</button>
+              <button class="filter-btn" data-cat="矽烷與改質劑系列">矽烷/改質劑</button>
+            </div>
+            <input type="search" id="prodSearch" placeholder="搜尋產品或縣市（如 Tyzor、台北）..." />
+          </div>
         </div>
-        <div class="table-wrap" style="max-height: 360px; overflow-y: auto;">
+        <div class="table-wrap sticky-head" style="max-height: 480px; overflow-y: auto;">
           <table>
             <thead>
               <tr>
                 <th>#</th>
-                <th>項目名稱</th>
+                <th>產品名稱</th>
+                <th>產品線分類</th>
                 <th class="num">台灣觀看次數</th>
-                <th class="num">全站總觀看</th>
-                <th class="num">台灣佔比</th>
+                <th class="num">佔台灣總觀看比重</th>
+                <th>主要觀看縣市</th>
               </tr>
             </thead>
             <tbody id="prodTableBody"></tbody>
@@ -690,49 +1036,91 @@
         </div>
       </div>
     </section>
-
-
   </main>
 
   <footer>
-    ATTech 宏威應用材料｜網站成效分析報告（2026/09 – 2026/11）
+    ATTech 宏威應用材料｜100% 純台灣市場網頁成長分析報告（2026/09 – 2026/11）
   </footer>
 
   <script>
-    const products = [{ "項目名稱": "Tyzor D 140", "tw_views": 8, "all_views": 8 }, { "項目名稱": "Nipex® 170IQ", "tw_views": 5, "all_views": 5 }, { "項目名稱": "Acematt OK 520", "tw_views": 4, "all_views": 4 }, { "項目名稱": "CP 752", "tw_views": 4, "all_views": 4 }, { "項目名稱": "GLYMO", "tw_views": 4, "all_views": 4 }, { "項目名稱": "Hydrosil 2627", "tw_views": 3, "all_views": 3 }, { "項目名稱": "Tyzor BTP", "tw_views": 3, "all_views": 3 }, { "項目名稱": "Tyzor LA", "tw_views": 3, "all_views": 3 }, { "項目名稱": "CP 711", "tw_views": 2, "all_views": 2 }, { "項目名稱": "NEROX® 505", "tw_views": 2, "all_views": 4 }, { "項目名稱": "PRINTEX® 25", "tw_views": 2, "all_views": 2 }, { "項目名稱": "PRINTEX® XE2 B", "tw_views": 2, "all_views": 2 }, { "項目名稱": "PX 3871", "tw_views": 2, "all_views": 2 }, { "項目名稱": "RS 6208", "tw_views": 2, "all_views": 2 }, { "項目名稱": "Tyzor IAM", "tw_views": 2, "all_views": 2 }, { "項目名稱": "Unilink 4100", "tw_views": 2, "all_views": 3 }, { "項目名稱": "酯化松香 MG-90S", "tw_views": 2, "all_views": 2 }, { "項目名稱": "AMEO", "tw_views": 1, "all_views": 1 }, { "項目名稱": "AMMO", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Acematt OK 412", "tw_views": 1, "all_views": 1 }, { "項目名稱": "COLOUR BLACK FW 171", "tw_views": 1, "all_views": 1 }, { "項目名稱": "COLOUR BLACK FW 200", "tw_views": 1, "all_views": 1 }, { "項目名稱": "CP 705", "tw_views": 1, "all_views": 1 }, { "項目名稱": "CPP 901", "tw_views": 1, "all_views": 1 }, { "項目名稱": "ClearLink 1000", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Clearlink 1136", "tw_views": 1, "all_views": 2 }, { "項目名稱": "Hydrosil 2926", "tw_views": 1, "all_views": 1 }, { "項目名稱": "LAMP BLACK 101", "tw_views": 1, "all_views": 1 }, { "項目名稱": "MEMO", "tw_views": 1, "all_views": 1 }, { "項目名稱": "MPP-611AL", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Nipex® 150", "tw_views": 1, "all_views": 1 }, { "項目名稱": "PRINTEX® KAPPA 50", "tw_views": 1, "all_views": 1 }, { "項目名稱": "PX 3847", "tw_views": 1, "all_views": 1 }, { "項目名稱": "RS 6069", "tw_views": 1, "all_views": 1 }, { "項目名稱": "RS 6204", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Sivo 110", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Sivo 160", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Sivo 214", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Tyzor 217", "tw_views": 1, "all_views": 2 }, { "項目名稱": "Tyzor 422", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Tyzor 436", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Tyzor TLF 11010", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Tyzor TnBT", "tw_views": 1, "all_views": 1 }, { "項目名稱": "Tyzor TnBT LC", "tw_views": 1, "all_views": 1 }];
-    const maxViews = products.length ? products[0].tw_views : 1;
+    const products = [{ "name": "Tyzor D 140", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 8, "share": 10.526315789473683, "regions": "台北市(8)" }, { "name": "Nipex® 170IQ", "category": "碳黑系列", "views": 5, "share": 6.578947368421052, "regions": "台北市(4)、新竹市" }, { "name": "Acematt OK 520", "category": "消光劑 / 樹脂 / 特化助劑", "views": 4, "share": 5.263157894736842, "regions": "彰化縣(2)、基隆市、高雄市" }, { "name": "CP 752", "category": "消光劑 / 樹脂 / 特化助劑", "views": 4, "share": 5.263157894736842, "regions": "嘉義縣(3)、嘉義市" }, { "name": "GLYMO", "category": "矽烷與改質劑系列", "views": 3, "share": 3.9473684210526314, "regions": "台北市、桃園市、高雄市" }, { "name": "Hydrosil 2627", "category": "矽烷與改質劑系列", "views": 3, "share": 3.9473684210526314, "regions": "桃園市(3)" }, { "name": "Tyzor BTP", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 3, "share": 3.9473684210526314, "regions": "台中市(3)" }, { "name": "Tyzor LA", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 3, "share": 3.9473684210526314, "regions": "台北市(3)" }, { "name": "CP 711", "category": "消光劑 / 樹脂 / 特化助劑", "views": 2, "share": 2.631578947368421, "regions": "嘉義縣(2)" }, { "name": "NEROX® 505", "category": "碳黑系列", "views": 2, "share": 2.631578947368421, "regions": "台北市(2)" }, { "name": "PRINTEX® 25", "category": "碳黑系列", "views": 2, "share": 2.631578947368421, "regions": "台北市(2)" }, { "name": "PX 3871", "category": "消光劑 / 樹脂 / 特化助劑", "views": 2, "share": 2.631578947368421, "regions": "新北市(2)" }, { "name": "RS 6208", "category": "消光劑 / 樹脂 / 特化助劑", "views": 2, "share": 2.631578947368421, "regions": "嘉義縣(2)" }, { "name": "Tyzor IAM", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 2, "share": 2.631578947368421, "regions": "台北市(2)" }, { "name": "Unilink 4100", "category": "消光劑 / 樹脂 / 特化助劑", "views": 2, "share": 2.631578947368421, "regions": "新北市(2)" }, { "name": "酯化松香 MG-90S", "category": "消光劑 / 樹脂 / 特化助劑", "views": 2, "share": 2.631578947368421, "regions": "台南市、彰化縣" }, { "name": "AMEO", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "AMMO", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "桃園市" }, { "name": "Acematt OK 412", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "新竹縣" }, { "name": "COLOUR BLACK FW 171", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "COLOUR BLACK FW 200", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "新竹市" }, { "name": "CP 705", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "嘉義縣" }, { "name": "CPP 901", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "桃園市" }, { "name": "ClearLink 1000", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "Clearlink 1136", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "Hydrosil 2926", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "桃園市" }, { "name": "LAMP BLACK 101", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "MEMO", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "桃園市" }, { "name": "MPP-611AL", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "Nipex® 150", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "PRINTEX® KAPPA 50", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "屏東縣" }, { "name": "PRINTEX® XE2 B", "category": "碳黑系列", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "PX 3847", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "新北市" }, { "name": "RS 6069", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "RS 6204", "category": "消光劑 / 樹脂 / 特化助劑", "views": 1, "share": 1.3157894736842104, "regions": "嘉義縣" }, { "name": "Sivo 110", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "高雄市" }, { "name": "Sivo 160", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "Sivo 214", "category": "矽烷與改質劑系列", "views": 1, "share": 1.3157894736842104, "regions": "新北市" }, { "name": "Tyzor 217", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "Tyzor 436", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }, { "name": "Tyzor TLF 11010", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 1, "share": 1.3157894736842104, "regions": "新北市" }, { "name": "Tyzor TnBT", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 1, "share": 1.3157894736842104, "regions": "新北市" }, { "name": "Tyzor TnBT LC", "category": "Tyzor® 鈦/鋯酸酯系列", "views": 1, "share": 1.3157894736842104, "regions": "台北市" }];
+    const ga4Districts = [{ "en": "Zhongshan District", "zh": "中山區（台北/基隆）", "u_9_10": 14, "avg_9_10": 7.0, "u_11": 7, "diff": 0.0, "pct": 0.0, "is_new": false }, { "en": "Da’an District", "zh": "台北大安區", "u_9_10": 10, "avg_9_10": 5.0, "u_11": 7, "diff": 2.0, "pct": 40.0, "is_new": false }, { "en": "Zhongli District", "zh": "桃園中壢區", "u_9_10": 8, "avg_9_10": 4.0, "u_11": 7, "diff": 3.0, "pct": 75.0, "is_new": false }, { "en": "Zhongzheng District", "zh": "中正區（台北/基隆）", "u_9_10": 5, "avg_9_10": 2.5, "u_11": 7, "diff": 4.5, "pct": 180.0, "is_new": false }, { "en": "Sanmin District", "zh": "高雄三民區", "u_9_10": 1, "avg_9_10": 0.5, "u_11": 5, "diff": 4.5, "pct": 900.0, "is_new": false }, { "en": "Neihu District", "zh": "台北內湖區", "u_9_10": 1, "avg_9_10": 0.5, "u_11": 5, "diff": 4.5, "pct": 900.0, "is_new": false }, { "en": "Banqiao District", "zh": "新北板橋區", "u_9_10": 9, "avg_9_10": 4.5, "u_11": 4, "diff": -0.5, "pct": -11.11111111111111, "is_new": false }, { "en": "Songshan District", "zh": "台北松山區", "u_9_10": 3, "avg_9_10": 1.5, "u_11": 4, "diff": 2.5, "pct": 166.66666666666669, "is_new": false }, { "en": "Guishan District", "zh": "桃園龜山區", "u_9_10": 2, "avg_9_10": 1.0, "u_11": 4, "diff": 3.0, "pct": 300.0, "is_new": false }, { "en": "Sanxia District", "zh": "新北三峽區", "u_9_10": 3, "avg_9_10": 1.5, "u_11": 3, "diff": 1.5, "pct": 100.0, "is_new": false }, { "en": "Taoyuan District", "zh": "桃園區", "u_9_10": 2, "avg_9_10": 1.0, "u_11": 3, "diff": 2.0, "pct": 200.0, "is_new": false }, { "en": "Lingya District", "zh": "高雄苓雅區", "u_9_10": 8, "avg_9_10": 4.0, "u_11": 2, "diff": -2.0, "pct": -50.0, "is_new": false }, { "en": "Zuoying District", "zh": "高雄左營區", "u_9_10": 4, "avg_9_10": 2.0, "u_11": 2, "diff": 0.0, "pct": 0.0, "is_new": false }, { "en": "Changhua City", "zh": "彰化市", "u_9_10": 3, "avg_9_10": 1.5, "u_11": 2, "diff": 0.5, "pct": 33.33333333333333, "is_new": false }, { "en": "Yangmei District", "zh": "桃園楊梅區", "u_9_10": 2, "avg_9_10": 1.0, "u_11": 2, "diff": 1.0, "pct": 100.0, "is_new": false }, { "en": "Guanyin District", "zh": "桃園觀音區", "u_9_10": 1, "avg_9_10": 0.5, "u_11": 2, "diff": 1.5, "pct": 300.0, "is_new": false }, { "en": "Beitou District", "zh": "台北北投區", "u_9_10": 0, "avg_9_10": 0.0, "u_11": 2, "diff": 2.0, "pct": 100.0, "is_new": true }, { "en": "Xinyi District", "zh": "台北信義區", "u_9_10": 6, "avg_9_10": 3.0, "u_11": 1, "diff": -2.0, "pct": -66.66666666666666, "is_new": false }, { "en": "Yongkang District", "zh": "台南永康區", "u_9_10": 5, "avg_9_10": 2.5, "u_11": 1, "diff": -1.5, "pct": -60.0, "is_new": false }, { "en": "Hukou Township", "zh": "新竹湖口鄉", "u_9_10": 4, "avg_9_10": 2.0, "u_11": 1, "diff": -1.0, "pct": -50.0, "is_new": false }, { "en": "Yuanlin City", "zh": "彰化員林市", "u_9_10": 4, "avg_9_10": 2.0, "u_11": 1, "diff": -1.0, "pct": -50.0, "is_new": false }, { "en": "Zhonghe District", "zh": "新北中和區", "u_9_10": 6, "avg_9_10": 3.0, "u_11": 0, "diff": -3.0, "pct": -100.0, "is_new": false }, { "en": "Zhubei City", "zh": "新竹竹北市", "u_9_10": 4, "avg_9_10": 2.0, "u_11": 0, "diff": -2.0, "pct": -100.0, "is_new": false }];
+    const maxViews = products.length ? products[0].views : 1;
 
     // Top 10 bars
     const topBars = document.getElementById("top-bars");
     products.slice(0, 10).forEach(p => {
-      const pct = Math.round((p.tw_views / maxViews) * 100);
+      const pct = Math.round((p.views / maxViews) * 100);
       topBars.innerHTML += `
         <div class="bar-row">
-          <div class="bar-label" title="${p.項目名稱}">${p.項目名稱}</div>
+          <div class="bar-label" title="${p.name}">${p.name}</div>
           <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
-          <div class="bar-val">${p.tw_views}</div>
+          <div class="bar-val">${p.views} 次</div>
         </div>`;
     });
 
-    // Searchable table
-    const tbody = document.getElementById("prodTableBody");
-    const searchInput = document.getElementById("prodSearch");
-    function renderTable(filter = "") {
-      const q = filter.trim().toLowerCase();
-      const filtered = products.filter(p => p.項目名稱.toLowerCase().includes(q));
-      tbody.innerHTML = filtered.map((p, idx) => {
-        const share = ((p.tw_views / p.all_views) * 100).toFixed(0);
-        return `<tr>
-          <td>${idx + 1}</td>
-          <td><strong>${p.項目名稱}</strong></td>
-          <td class="num">${p.tw_views}</td>
-          <td class="num">${p.all_views}</td>
-          <td class="num">${share}%</td>
-        </tr>`;
+    // GA4 table
+    const ga4Body = document.getElementById("ga4TableBody");
+    const ga4Search = document.getElementById("ga4Search");
+    function renderGa4(q = "") {
+      const s = q.trim().toLowerCase();
+      const rows = ga4Districts.filter(d =>
+        d.zh.toLowerCase().includes(s) || d.en.toLowerCase().includes(s)
+      );
+      ga4Body.innerHTML = rows.map((d, i) => {
+        const diffStr = (d.diff >= 0 ? "+" : "") + d.diff.toFixed(1);
+        let pctPill = "";
+        if (d.is_new) pctPill = '<span class="pill pill-green">11月新進</span>';
+        else if (d.pct > 0) pctPill = `<span class="pill pill-green">+${d.pct.toFixed(0)}%</span>`;
+        else if (d.pct === 0) pctPill = '<span class="pill pill-gray">持平</span>';
+        else pctPill = `<span class="pill pill-amber">${d.pct.toFixed(0)}%</span>`;
+        return `
+          <tr>
+            <td>${i + 1}</td>
+            <td class="nowrap"><strong>${d.zh}</strong></td>
+            <td class="nowrap" style="color:var(--muted);">${d.en}</td>
+            <td class="num">${d.u_9_10}</td>
+            <td class="num">${d.avg_9_10.toFixed(1)}</td>
+            <td class="num"><strong>${d.u_11}</strong></td>
+            <td class="num">${diffStr}</td>
+            <td class="num">${pctPill}</td>
+          </tr>`;
       }).join("");
     }
-    renderTable();
-    searchInput.addEventListener("input", e => renderTable(e.target.value));
+    renderGa4();
+    ga4Search.addEventListener("input", e => renderGa4(e.target.value));
+
+    // Product table with category + search
+    const prodBody = document.getElementById("prodTableBody");
+    const prodSearch = document.getElementById("prodSearch");
+    let activeCat = "ALL";
+    function renderProducts() {
+      const q = prodSearch.value.trim().toLowerCase();
+      const filtered = products.filter(p => {
+        const catOk = activeCat === "ALL" || p.category === activeCat;
+        const txtOk = !q || p.name.toLowerCase().includes(q) || p.regions.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+        return catOk && txtOk;
+      });
+      prodBody.innerHTML = filtered.map((p, idx) => `
+        <tr>
+          <td>${idx + 1}</td>
+          <td class="nowrap"><strong>${p.name}</strong></td>
+          <td class="nowrap"><span class="pill pill-blue">${p.category}</span></td>
+          <td class="num"><strong>${p.views}</strong></td>
+          <td class="num">${p.share.toFixed(1)}%</td>
+          <td>${p.regions}</td>
+        </tr>`).join("");
+    }
+    renderProducts();
+    prodSearch.addEventListener("input", renderProducts);
+    document.querySelectorAll("#catFilters .filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#catFilters .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCat = btn.dataset.cat;
+        renderProducts();
+      });
+    });
   </script>
 </body>
 

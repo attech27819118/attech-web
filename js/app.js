@@ -133,6 +133,9 @@ async function executeFullSearch(queryVal) {
         if (typeof gtag === 'function') {
             gtag('event', 'search', { search_term: query });
         }
+        if (window.ATTechAttribution) {
+            window.ATTechAttribution.trackEvent('search', query);
+        }
     } else {
         updateSearchLayout(false);
         renderProducts();
@@ -840,6 +843,9 @@ function toggleProductDetail(index, productName) {
         if (parentRow) parentRow.classList.add('row-expanded');
         if (!AppState.expandedDetails.includes(productName)) AppState.expandedDetails.push(productName);
         AppState.selectedProduct = productName;
+        if (window.ATTechAttribution && productName) {
+            window.ATTechAttribution.trackEvent('view_item', productName);
+        }
         if (typeof gtag === 'function' && productName) {
             gtag('event', 'select_item', {
                 item_list_id: AppState.productLine || '',

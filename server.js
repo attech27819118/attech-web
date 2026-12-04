@@ -17,6 +17,9 @@ const {
     formatList,
     createStyledPDF,
     cleanupOldSubmissions,
+    extractClientIpFromReq,
+    renderAttributionEmailText,
+    renderAttributionEmailHtml,
     appendToGoogleSheet
 } = require('./lib/submissionHelpers');
 
@@ -242,6 +245,10 @@ app.get('/api/file-path', (req, res) => {
 app.post('/api/send-email', async (req, res) => {
     try {
         const data = req.body;
+        const clientIp = extractClientIpFromReq(req);
+        if (clientIp && data && typeof data === 'object' && !data.clientIp) {
+            data.clientIp = clientIp;
+        }
         const { company, contact, email, type } = data;
 
         if (!company || !contact || !email) {
@@ -556,6 +563,11 @@ D & E. 測試紀錄與備註
                 }
             ];
         }
+
+        const attrText = renderAttributionEmailText(data.attribution, clientIp);
+        const attrHtml = renderAttributionEmailHtml(data.attribution, clientIp);
+        if (attrText) textContent += attrText;
+        if (attrHtml) htmlContent += attrHtml;
 
         // 動態生成美觀單頁 PDF 附件
         try {

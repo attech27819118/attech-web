@@ -75,6 +75,9 @@ function toggleCompareProduct(productName, partnerKey = null, lineKey = null, pr
         });
 
         // 發送 GA4 加入規格比較事件與商品選取事件
+        if (window.ATTechAttribution) {
+            window.ATTechAttribution.trackEvent('add_to_compare', productName);
+        }
         if (typeof gtag === 'function') {
             gtag('event', 'add_to_compare', {
                 event_category: 'Product_Comparison',

@@ -12,6 +12,9 @@ const {
     formatList,
     createStyledPDF,
     cleanupOldSubmissions,
+    extractClientIpFromEvent,
+    renderAttributionEmailText,
+    renderAttributionEmailHtml,
     appendToGoogleSheet: _appendToGoogleSheet
 } = require('./lib/submissionHelpers');
 
@@ -46,6 +49,10 @@ exports.handler = async (event, context) => {
             data = event;
         }
 
+        const clientIp = extractClientIpFromEvent(event);
+        if (clientIp && !data.clientIp) {
+            data.clientIp = clientIp;
+        }
         const { company, contact, email, type } = data;
 
         if (!company || !contact || !email) {
@@ -361,6 +368,11 @@ D & E. 曾測試紀錄與備註
                 }
             ];
         }
+
+        const attrText = renderAttributionEmailText(data.attribution, clientIp);
+        const attrHtml = renderAttributionEmailHtml(data.attribution, clientIp);
+        if (attrText) textContent += attrText;
+        if (attrHtml) htmlContent += attrHtml;
 
         let pdfBuffer = null;
         const pdfFilename = isQuickMode ? `${company}_快速樣品申請單.pdf` : `${company}_詳細樣品申請單.pdf`;
