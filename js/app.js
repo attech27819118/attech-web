@@ -846,22 +846,42 @@ function toggleProductDetail(index, productName) {
         if (window.ATTechAttribution && productName) {
             window.ATTechAttribution.trackEvent('view_item', productName);
         }
+        // 先更新 URL 與 document.title，再補送 page_view / view_item，確保分析工具取得正確的產品網址與標題
+        if (typeof updateHashRoute === 'function') updateHashRoute(false);
         if (typeof gtag === 'function' && productName) {
+            const itemPayload = {
+                item_id: productName,
+                item_name: productName,
+                item_brand: AppState.partner || 'MPI',
+                item_category: AppState.productLine || ''
+            };
             gtag('event', 'select_item', {
                 item_list_id: AppState.productLine || '',
                 item_list_name: AppState.category || '',
-                items: [{
-                    item_id: productName,
-                    item_name: productName,
-                    item_brand: AppState.partner || 'MPI',
-                    item_category: AppState.productLine || ''
-                }],
+                items: [itemPayload],
                 product_name: productName,
                 product_brand: AppState.partner || 'MPI',
                 product_category: AppState.productLine || ''
             });
+            gtag('event', 'view_item', {
+                currency: 'TWD',
+                value: 0,
+                items: [itemPayload],
+                product_name: productName,
+                product_brand: AppState.partner || 'MPI',
+                product_category: AppState.productLine || ''
+            });
+            gtag('event', 'page_view', {
+                page_location: window.location.href,
+                page_path: window.location.pathname + window.location.search,
+                page_title: document.title
+            });
         }
-        if (typeof updateHashRoute === 'function') updateHashRoute(false);
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+            window.posthog.capture('$pageview', {
+                $current_url: window.location.href
+            });
+        }
     } else {
         detailRow.classList.add('hidden');
         if (arrowIcon) arrowIcon.classList.remove('rotate-90', 'text-blue-900');
