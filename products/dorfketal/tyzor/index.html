@@ -208,7 +208,8 @@
         }
 
         body.is-searching #section-partner,
-        body.is-searching #directory-sidebar {
+        body.is-searching #directory-sidebar,
+        body.is-searching #mobile-category-bar {
             display: none !important;
         }
 
@@ -1173,7 +1174,7 @@
 
         <!-- Tab 2: 產品與規格 -->
         <section id="tab-products" class="tab-content active" role="tabpanel" aria-labelledby="nav-products">
-            <div class="optimized-container px-4 py-6">
+            <div class="optimized-container px-3 md:px-4 py-4 md:py-6">
 
                 <!-- STEP 1：品牌篩選 -->
                 <section id="section-partner"
@@ -1227,10 +1228,21 @@
                     <h3 class="f-size-base f-weight-bold text-slate-800" id="ui-coming-soon-title">資料建置中</h3>
                 </section>
 
+                <!-- 手機版頂部橫向分類膠囊列 + 目錄抽屜按鈕 -->
+                <div id="mobile-category-bar" class="md:hidden mb-3 flex items-center gap-2">
+                    <div id="mobile-category-pills" class="mobile-category-scroll flex-1 min-w-0 items-center gap-1.5 py-0.5" aria-label="快速分類切換"></div>
+                    <button type="button" onclick="openMobileCategoryDrawer()" id="mobile-drawer-open-btn"
+                        aria-label="開啟完整產品分類目錄"
+                        class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold shadow-xs active:scale-95 transition-all cursor-pointer">
+                        <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                        <span>分類目錄</span>
+                    </button>
+                </div>
+
                 <!-- 雙欄工作面板 -->
                 <div id="section-directory-finder" class="flex flex-col md:flex-row gap-5 items-start">
                     <aside id="directory-sidebar"
-                        class="w-full md:w-64 shrink-0 md:sticky md:top-20 max-h-[calc(100vh-6rem)] overflow-y-auto custom-scrollbar space-y-3">
+                        class="hidden md:block w-full md:w-64 shrink-0 md:sticky md:top-20 space-y-3">
                         <div class="bg-white border border-gray-200 rounded-xl p-3.5 shadow-sm">
                             <button onclick="toggleMobileSidebar()" type="button" id="sidebar-toggle-btn"
                                 aria-expanded="true" aria-controls="directory-tree-menu"
@@ -1250,7 +1262,7 @@
                     </aside>
 
                     <div id="directory-main"
-                        class="flex-1 w-full bg-white border border-gray-200 rounded-xl shadow-sm p-5 overflow-visible">
+                        class="flex-1 min-w-0 w-full bg-white border border-gray-200 rounded-xl shadow-sm p-3 md:p-5 overflow-visible">
                         <div
                             class="flex flex-col sm:flex-row justify-between sm:items-center gap-2 mb-3 pb-2.5 border-b border-gray-200">
                             <div class="flex flex-wrap items-center gap-3">
@@ -1264,14 +1276,26 @@
                                     評分提示：+++ 卓越 ++ 良好 + 有效
                                 </div>
                             </div>
-                            <div class="flex items-center gap-3">
-                                <div class="f-size-xs text-slate-600 sm:hidden flex items-center gap-1 f-weight-medium">
-                                    <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i> 可左右滑動查看完整規格
+                            <div class="flex items-center justify-between md:justify-end gap-2">
+                                <div id="mobile-table-scroll-hint" class="f-size-xs text-slate-600 hidden items-center gap-1 f-weight-medium">
+                                    <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i> 可左右滑動
+                                </div>
+                                <div id="mobile-view-toggle" class="md:hidden inline-flex items-center rounded-lg bg-slate-100 p-0.5 border border-slate-200 text-xs font-bold">
+                                    <button type="button" onclick="setMobileViewMode('card')" id="btn-mobile-view-card"
+                                        class="px-2.5 py-1 rounded-md bg-white text-blue-950 shadow-2xs transition-all cursor-pointer">
+                                        <i class="fa-solid fa-grip mr-1" aria-hidden="true"></i>卡片
+                                    </button>
+                                    <button type="button" onclick="setMobileViewMode('table')" id="btn-mobile-view-table"
+                                        class="px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-all cursor-pointer">
+                                        <i class="fa-solid fa-table mr-1" aria-hidden="true"></i>表格
+                                    </button>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="table-container sticky-table custom-scrollbar w-full overflow-x-auto">
+                        <div id="mobile-product-cards" class="md:hidden space-y-3"></div>
+
+                        <div class="table-container sticky-table custom-scrollbar w-full overflow-x-auto hidden md:block">
                             <table class="w-full text-left border-collapse f-size-sm table-auto min-w-full">
                                 <thead>
                                     <!-- 表頭由 JS 策略動態插入 -->
@@ -1713,8 +1737,28 @@
                     </div>
                 </div>
             </div>
+
+            <!-- 手機版分類目錄抽屜 (Bottom Sheet) -->
+            <div id="mobile-category-drawer" class="fixed inset-0 z-[60] md:hidden hidden" role="dialog" aria-modal="true" aria-labelledby="mobile-drawer-title">
+                <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-[1px]" onclick="closeMobileCategoryDrawer()"></div>
+                <div class="absolute bottom-0 left-0 right-0 bg-white rounded-t-2xl shadow-2xl max-h-[82vh] flex flex-col">
+                    <div class="flex items-center justify-between px-4 py-3 border-b border-slate-200 shrink-0">
+                        <h3 id="mobile-drawer-title" class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-folder-tree text-blue-700" aria-hidden="true"></i>
+                            <span>產品線與應用分類</span>
+                        </h3>
+                        <button type="button" onclick="closeMobileCategoryDrawer()" aria-label="關閉分類目錄"
+                            class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer">
+                            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <div class="overflow-y-auto p-3.5 custom-scrollbar">
+                        <nav id="mobile-drawer-tree-menu" class="space-y-1" aria-label="手機版產品分類目錄"></nav>
+                    </div>
+                </div>
+            </div>
         </section>
-                                                                                                                                                                                                                                            <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
+                                                                                                                                                                                                                                                    <!-- Tab: 技術專區 (Technology) - 獨立分頁一頁式緊湊呈現 (統一白色風格：左側條列式切換，右側資料顯示) -->
     <section id="tab-technology" class="tab-content" role="tabpanel" aria-labelledby="nav-technology">
         <style>
         .tech-layout-container {

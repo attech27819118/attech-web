@@ -249,6 +249,11 @@ function renderGroupedSearchResults(query) {
 
     const totalMatchCount = uniqueResults.length;
     let groupedHTML = '';
+    let mobileCardsHTML = '';
+
+    const mobileCardsEl = document.getElementById('mobile-product-cards');
+    const viewToggleEl = document.getElementById('mobile-view-toggle');
+    if (viewToggleEl) viewToggleEl.classList.remove('hidden');
 
     if (thead) {
         thead.innerHTML = `
@@ -338,15 +343,37 @@ function renderGroupedSearchResults(query) {
                     </div>
                 </td>
             </tr>`;
+
+        mobileCardsHTML += `
+            <article class="mobile-product-card bg-white rounded-xl border border-slate-200 p-3.5 shadow-2xs">
+                <div class="flex items-start justify-between gap-2.5">
+                    <div class="min-w-0 flex-1">
+                        <div class="text-base font-extrabold text-blue-950 break-words leading-snug">${highlightedName}</div>
+                        <div class="text-xs text-slate-600 mt-0.5 break-words">${highlightedComp}</div>
+                    </div>
+                    <div class="shrink-0 -mt-1">
+                        ${renderCompareIcon(p, primaryLine.partnerName, primaryLine.lineKey)}
+                    </div>
+                </div>
+                <div class="mt-2.5 pt-2.5 border-t border-slate-100 text-xs text-slate-700 leading-relaxed whitespace-pre-line">${highlightedProps}</div>
+                ${highlightedUsage ? `<div class="mt-2 text-xs text-slate-600 leading-relaxed"><span class="font-semibold text-slate-700">用途：</span>${highlightedUsage}</div>` : ''}
+                <div class="mt-2.5 flex flex-wrap gap-1">${lineBadgesHtml}</div>
+                <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-slate-600">${primaryLine.brandName}</span>
+                    <button type="button" onclick="navigateToCategory('${primaryLine.partnerName}', '${primaryLine.lineKey}', 'all', decodeURIComponent('${encodeURIComponent(rawName).replace(/'/g, '%27')}'))"
+                            class="px-3 py-1 bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-950 rounded-md font-bold text-xs inline-flex items-center gap-1 cursor-pointer">
+                        <i class="fa-solid fa-circle-info text-blue-700" aria-hidden="true"></i>
+                        <span>詳細資訊</span>
+                    </button>
+                </div>
+            </article>`;
     });
 
     document.getElementById('dir-match-count').innerText = totalMatchCount;
 
     if (totalMatchCount === 0) {
         const hasMultipleTokens = tokens.length > 1;
-        tbody.innerHTML = `
-    <tr>
-        <td colspan="4" class="text-center py-12 text-slate-500">
+        const emptySearchHtml = `
             <i class="fa-solid fa-filter-circle-xmark f-size-4xl mb-3 text-slate-400"></i>
             <p class="f-weight-bold f-size-base text-slate-800 mb-1">
                 ${hasMultipleTokens ? `找不到同時符合「${tokens.join(' + ')}」的產品` : t.no_match_title}
@@ -358,13 +385,26 @@ function renderGroupedSearchResults(query) {
                 <button onclick="resetFilters()" class="px-4 py-2 bg-blue-950 text-white rounded-lg f-size-sm f-weight-bold hover:bg-blue-900 shadow transition-all">
                     ${t.btn_clear_filters}
                 </button>
-            </div>
-        </td>
-    </tr>`;
+            </div>`;
+        tbody.innerHTML = `<tr><td colspan="4" class="text-center py-12 text-slate-500">${emptySearchHtml}</td></tr>`;
+        if (mobileCardsEl) {
+            mobileCardsEl.innerHTML = `<div class="text-center py-10 px-4 text-slate-500">${emptySearchHtml}</div>`;
+        }
+        applyMobileViewMode();
         return;
     }
 
     tbody.innerHTML = groupedHTML;
+    if (mobileCardsEl) {
+        const partialBanner = (isPartial && totalMatchCount > 0)
+            ? `<div class="bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xl px-3 py-2 font-semibold">
+                <i class="fa-solid fa-circle-info mr-1.5 text-amber-600"></i>
+                找不到同時符合所有關鍵字的產品，以下為部分符合「${tokens.join('、')}」的推薦結果：
+               </div>`
+            : '';
+        mobileCardsEl.innerHTML = partialBanner + mobileCardsHTML;
+    }
+    applyMobileViewMode();
 }
 
 function resetSearchInputFields() {
@@ -579,6 +619,8 @@ function renderDirectoryTree() {
     if (AppState.productLine) {
         updateNodeActiveStyles(AppState.productLine, AppState.category);
     }
+    renderMobileCategoryPills();
+    renderMobileDrawerTree();
 }
 
 function updateBreadcrumbPath() {
@@ -648,6 +690,13 @@ function renderBrandOverviewCards() {
 
     const tableContainer = document.querySelector('.table-container');
     if (!tableContainer) return;
+    tableContainer.classList.remove('hidden');
+    const mobileCardsEl = document.getElementById('mobile-product-cards');
+    if (mobileCardsEl) mobileCardsEl.innerHTML = '';
+    const viewToggleEl = document.getElementById('mobile-view-toggle');
+    if (viewToggleEl) viewToggleEl.classList.add('hidden');
+    const scrollHintEl = document.getElementById('mobile-table-scroll-hint');
+    if (scrollHintEl) scrollHintEl.classList.add('hidden');
     const tableEl = tableContainer.querySelector('table');
     if (tableEl) tableEl.classList.add('hidden');
 
@@ -805,23 +854,31 @@ function renderProducts() {
     if (thead) thead.innerHTML = DynamicTableRenderer.getHeaderHTML(activeFields);
 
     const colCount = activeFields.columns ? activeFields.columns.length : activeFields.length;
+    const mobileCardsEl = document.getElementById('mobile-product-cards');
+    const viewToggleEl = document.getElementById('mobile-view-toggle');
+    if (viewToggleEl) viewToggleEl.classList.remove('hidden');
 
     if (filtered.length === 0) {
-        tbody.innerHTML = `
-    <tr>
-        <td colspan="${colCount}" class="text-center py-10 text-slate-500">
+        const emptyHtml = `
             <i class="fa-solid fa-filter-circle-xmark f-size-3xl mb-2 text-slate-400"></i>
             <p class="f-weight-bold f-size-base text-slate-800 mb-0.5">${t.no_match_title}</p>
             <p class="f-size-sm text-slate-600 f-weight-normal mb-3">${t.no_match_sub}</p>
             <button onclick="resetFilters()" class="px-3.5 py-1.5 bg-blue-100 text-blue-950 rounded-lg f-size-sm f-weight-bold hover:bg-blue-200 border border-blue-200">
                 ${t.btn_clear_filters}
-            </button>
-        </td>
-    </tr>`;
+            </button>`;
+        tbody.innerHTML = `<tr><td colspan="${colCount}" class="text-center py-10 text-slate-500">${emptyHtml}</td></tr>`;
+        if (mobileCardsEl) {
+            mobileCardsEl.innerHTML = `<div class="text-center py-10 px-4 text-slate-500">${emptyHtml}</div>`;
+        }
+        applyMobileViewMode();
         return;
     }
 
     tbody.innerHTML = filtered.map((p, idx) => DynamicTableRenderer.getRowHTML(p, idx, activeFields, currentPartnerKey)).join('');
+    if (mobileCardsEl && typeof DynamicTableRenderer.getMobileCardHTML === 'function') {
+        mobileCardsEl.innerHTML = filtered.map((p, idx) => DynamicTableRenderer.getMobileCardHTML(p, idx, activeFields, currentPartnerKey)).join('');
+    }
+    applyMobileViewMode();
     if (typeof initProductImpressionObserver === 'function') {
         setTimeout(initProductImpressionObserver, 100);
     }
@@ -1005,23 +1062,197 @@ function updateNodeActiveStyles(lineKey, categoryKey) {
         btn.classList.remove('dir-node-active', 'bg-blue-100', 'text-blue-950', 'f-weight-bold');
     });
 
-    const activeBtn = document.querySelector(`button[data-line="${lineKey}"][data-cat="${categoryKey}"]`);
-    if (activeBtn) {
-        activeBtn.classList.add('dir-node-active');
-        const sidebar = activeBtn.closest('aside');
-        if (sidebar) {
-            const sidebarRect = sidebar.getBoundingClientRect();
-            const btnRect = activeBtn.getBoundingClientRect();
-            if (btnRect.top < sidebarRect.top || btnRect.bottom > sidebarRect.bottom) {
-                sidebar.scrollTop += (btnRect.top - sidebarRect.top) - 20;
-            }
-        }
+    const activeBtns = document.querySelectorAll(`button[data-line="${lineKey}"][data-cat="${categoryKey}"]`);
+    if (activeBtns.length > 0) {
+        activeBtns.forEach(activeBtn => activeBtn.classList.add('dir-node-active'));
     } else {
         const parentBtn = document.getElementById(`node-${lineKey}-all`);
         if (parentBtn) {
             parentBtn.classList.add('dir-node-active');
         }
     }
+}
+
+let currentMobileViewMode = 'card';
+
+function setMobileViewMode(mode) {
+    currentMobileViewMode = mode === 'table' ? 'table' : 'card';
+    applyMobileViewMode();
+}
+
+function applyMobileViewMode() {
+    const cardsEl = document.getElementById('mobile-product-cards');
+    const tableContainer = document.querySelector('.table-container');
+    const btnCard = document.getElementById('btn-mobile-view-card');
+    const btnTable = document.getElementById('btn-mobile-view-table');
+    const scrollHint = document.getElementById('mobile-table-scroll-hint');
+
+    const isTable = currentMobileViewMode === 'table';
+    if (cardsEl) {
+        cardsEl.classList.toggle('hidden', isTable);
+    }
+    if (tableContainer && AppState.productLine) {
+        tableContainer.classList.toggle('hidden', !isTable);
+        tableContainer.classList.add('md:block');
+    }
+    if (scrollHint) {
+        scrollHint.classList.toggle('hidden', !isTable);
+        scrollHint.classList.toggle('flex', isTable);
+        scrollHint.classList.add('md:hidden');
+    }
+    if (btnCard && btnTable) {
+        if (isTable) {
+            btnTable.className = 'px-2.5 py-1 rounded-md bg-white text-blue-950 shadow-2xs transition-all cursor-pointer';
+            btnCard.className = 'px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+        } else {
+            btnCard.className = 'px-2.5 py-1 rounded-md bg-white text-blue-950 shadow-2xs transition-all cursor-pointer';
+            btnTable.className = 'px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition-all cursor-pointer';
+        }
+    }
+}
+
+function toggleMobileCardDetail(index, productName) {
+    const detailEl = document.getElementById(`mobile-detail-${index}`);
+    const arrowEl = document.getElementById(`mobile-arrow-${index}`);
+    if (!detailEl) return;
+    const willShow = detailEl.classList.contains('hidden');
+    detailEl.classList.toggle('hidden', !willShow);
+    if (arrowEl) {
+        arrowEl.classList.toggle('rotate-180', willShow);
+    }
+    if (willShow) {
+        if (!AppState.expandedDetails.includes(productName)) AppState.expandedDetails.push(productName);
+        AppState.selectedProduct = productName;
+    } else {
+        AppState.expandedDetails = AppState.expandedDetails.filter(n => n !== productName);
+    }
+}
+
+function openMobileCategoryDrawer() {
+    const drawer = document.getElementById('mobile-category-drawer');
+    if (drawer) {
+        drawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeMobileCategoryDrawer() {
+    const drawer = document.getElementById('mobile-category-drawer');
+    if (drawer) {
+        drawer.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+}
+
+function renderMobileCategoryPills() {
+    const pillsEl = document.getElementById('mobile-category-pills');
+    const configKey = partnerConfigMap[AppState.partner] || 'mpi';
+    const brandConfig = AppState.configs ? AppState.configs[configKey] : null;
+    if (!pillsEl || !brandConfig || !brandConfig.files) return;
+
+    if (!AppState.productLine) {
+        pillsEl.innerHTML = brandConfig.files.map(file => {
+            const title = AppState.lang === 'zh' ? file.titleZh : file.titleEn;
+            const safeLine = file.key.replace(/'/g, "\\'");
+            return `<button type="button" onclick="selectDirectoryNode('${safeLine}', 'all')"
+                class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-blue-400 hover:text-blue-950 shadow-2xs transition-all cursor-pointer whitespace-nowrap">${title}</button>`;
+        }).join('');
+        return;
+    }
+
+    const activeFile = brandConfig.files.find(f => f.key === AppState.productLine);
+    const cachedProducts = AppState.allProductsCache[AppState.productLine] || [];
+    const categorySet = new Set();
+    cachedProducts.forEach(p => {
+        const appData = getAppSpecificData(p, AppState.productLine);
+        const cats = appData.featured_categories || p.featured_categories;
+        if (Array.isArray(cats)) cats.forEach(c => c && categorySet.add(c));
+    });
+
+    const definedOrder = activeFile?.categoryMap ? Object.keys(activeFile.categoryMap) : [];
+    const sortedCategories = Array.from(categorySet).sort((a, b) => {
+        const idxA = definedOrder.indexOf(a);
+        const idxB = definedOrder.indexOf(b);
+        if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+        if (idxA !== -1) return -1;
+        if (idxB !== -1) return 1;
+        return a.localeCompare(b, 'zh-TW');
+    });
+
+    const safeLine = AppState.productLine.replace(/'/g, "\\'");
+    const isAllActive = !AppState.category || AppState.category === 'all';
+    const allLabel = uiText[AppState.lang]?.cat_all || '全部產品';
+    const pills = [
+        `<button type="button" onclick="selectDirectoryNode('${safeLine}', 'all')"
+            class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${isAllActive ? 'bg-blue-950 text-white shadow-xs' : 'bg-white border border-slate-200 text-slate-700'}">${allLabel}</button>`
+    ];
+
+    sortedCategories.forEach(cat => {
+        const isActive = AppState.category === cat;
+        const safeCat = cat.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+        pills.push(`<button type="button" onclick="selectDirectoryNode('${safeLine}', '${safeCat}')"
+            class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${isActive ? 'bg-blue-950 text-white shadow-xs' : 'bg-white border border-slate-200 text-slate-700'}">${cat}</button>`);
+    });
+
+    pillsEl.innerHTML = pills.join('');
+}
+
+function renderMobileDrawerTree() {
+    const drawerMenu = document.getElementById('mobile-drawer-tree-menu');
+    const drawerTitle = document.getElementById('mobile-drawer-title');
+    const configKey = partnerConfigMap[AppState.partner] || 'mpi';
+    const brandConfig = AppState.configs ? AppState.configs[configKey] : null;
+    if (!drawerMenu || !brandConfig || !brandConfig.files) return;
+
+    const brandName = (configKey === 'others' && AppState.lang === 'zh') ? '其他特化材料' : (brandConfig.brandName || AppState.partner);
+    if (drawerTitle) {
+        drawerTitle.innerHTML = `<i class="fa-solid fa-folder-tree text-blue-700" aria-hidden="true"></i><span>${brandName} — 產品線與分類</span>`;
+    }
+
+    drawerMenu.innerHTML = brandConfig.files.map(file => {
+        const lineKey = file.key;
+        const lineTitle = AppState.lang === 'zh' ? file.titleZh : file.titleEn;
+        const cachedProducts = AppState.allProductsCache[lineKey] || [];
+        const categorySet = new Set();
+        cachedProducts.forEach(p => {
+            const appData = getAppSpecificData(p, lineKey);
+            const cats = appData.featured_categories || p.featured_categories;
+            if (Array.isArray(cats)) cats.forEach(c => c && categorySet.add(c));
+        });
+        const definedOrder = file.categoryMap ? Object.keys(file.categoryMap) : [];
+        const sortedCategories = Array.from(categorySet).sort((a, b) => {
+            const idxA = definedOrder.indexOf(a);
+            const idxB = definedOrder.indexOf(b);
+            if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+            if (idxA !== -1) return -1;
+            if (idxB !== -1) return 1;
+            return a.localeCompare(b, 'zh-TW');
+        });
+
+        const isLineActive = AppState.productLine === lineKey && (!AppState.category || AppState.category === 'all');
+        const safeLine = lineKey.replace(/'/g, "\\'");
+
+        const subHtml = sortedCategories.map(cat => {
+            const count = cachedProducts.filter(p => ProductFilterEngine.matchCategory(p, cat, configKey, lineKey)).length;
+            const isCatActive = AppState.productLine === lineKey && AppState.category === cat;
+            const safeCat = cat.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+            return `<button type="button" onclick="selectDirectoryNode('${safeLine}', '${safeCat}'); closeMobileCategoryDrawer();"
+                class="w-full text-left pl-6 pr-3 py-2 rounded-lg text-sm flex items-center justify-between cursor-pointer ${isCatActive ? 'bg-blue-50 text-blue-950 font-extrabold' : 'text-slate-700 font-semibold hover:bg-slate-50'}">
+                <span>• ${cat}</span>
+                <span class="text-xs px-2 py-0.5 rounded-full ${isCatActive ? 'bg-blue-200 text-blue-950' : 'bg-slate-100 text-slate-700'} font-bold">${count}</span>
+            </button>`;
+        }).join('');
+
+        return `
+        <div class="border-b border-slate-100 last:border-0 pb-2 mb-2">
+            <button type="button" onclick="selectDirectoryNode('${safeLine}', 'all'); closeMobileCategoryDrawer();"
+                class="w-full text-left px-3 py-2 rounded-lg text-sm font-extrabold flex items-center justify-between cursor-pointer ${isLineActive ? 'bg-blue-950 text-white' : 'text-slate-900 bg-slate-50 hover:bg-slate-100'}">
+                <span>${lineTitle}</span>
+                <span class="text-xs px-2 py-0.5 rounded-full ${isLineActive ? 'bg-white/20 text-white' : 'bg-white text-slate-700 border border-slate-200'} font-bold">${cachedProducts.length}</span>
+            </button>
+            ${subHtml ? `<div class="mt-1 space-y-0.5">${subHtml}</div>` : ''}
+        </div>`;
+    }).join('');
 }
 
 // DOM Ready & Bootstrap
@@ -1055,6 +1286,25 @@ document.addEventListener("DOMContentLoaded", () => {
             const row = e.target.closest('tr[data-product-name]');
             if (row) {
                 toggleProductDetail(row.dataset.index, row.dataset.productName);
+            }
+        });
+    }
+
+    const mobileCardsEl = document.getElementById('mobile-product-cards');
+    if (mobileCardsEl) {
+        mobileCardsEl.addEventListener('click', (e) => {
+            const targetBtn = e.target.closest('button[data-action]');
+            if (targetBtn) {
+                e.stopPropagation();
+                if (targetBtn.dataset.action === 'toggle-compare') {
+                    toggleCompareProduct(targetBtn.dataset.product, targetBtn.dataset.partner, targetBtn.dataset.line);
+                    return;
+                }
+                if (targetBtn.dataset.action === 'request-sample') {
+                    requestProductSample(targetBtn.dataset.product);
+                    return;
+                }
+                openModal(targetBtn.dataset.product, targetBtn.dataset.action);
             }
         });
     }

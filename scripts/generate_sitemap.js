@@ -15,6 +15,30 @@ if (!fs.existsSync(configPath)) {
 
 const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 
+let publishedFilter = null;
+const whitelistPath = process.env.PUBLISHED_PRODUCTS_PATH;
+if (whitelistPath && fs.existsSync(whitelistPath)) {
+    try {
+        const parsed = JSON.parse(fs.readFileSync(whitelistPath, 'utf8'));
+        publishedFilter = {
+            productIds: new Set((parsed.productIds || []).map(v => String(v).trim()).filter(Boolean)),
+            productNames: new Set((parsed.productNames || []).map(v => String(v).trim().toLowerCase()).filter(Boolean))
+        };
+    } catch (err) {
+        console.warn('Warning: failed to parse PUBLISHED_PRODUCTS_PATH:', err.message);
+    }
+}
+
+function isProductPublished(p) {
+    if (!publishedFilter) return true;
+    if (!p || typeof p !== 'object') return false;
+    const pid = String(p.product_id || '').trim();
+    if (pid && publishedFilter.productIds.has(pid)) return true;
+    const pName = String(p.product_name || p.name || '').trim().toLowerCase();
+    if (pName && publishedFilter.productNames.has(pName)) return true;
+    return false;
+}
+
 // Helper to escape XML
 function escapeXml(unsafe) {
     return unsafe.replace(/[<>&'"]/g, c => {
@@ -84,6 +108,7 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
                 addUrl(lineUrl, 'weekly', '0.85');
 
                 const products = masterData.filter(p => {
+                    if (!isProductPublished(p)) return false;
                     const apps = p.applications || p.applications_data;
                     return apps && apps[lineSlug];
                 });
@@ -107,7 +132,7 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
                 if (fs.existsSync(jsonFilePath)) {
                     try {
                         const data = JSON.parse(fs.readFileSync(jsonFilePath, 'utf8'));
-                        const items = Array.isArray(data) ? data : (data.products || []);
+                        const items = (Array.isArray(data) ? data : (data.products || [])).filter(isProductPublished);
                         
                         for (const p of items) {
                             const pName = p.product_name || p.name;

@@ -14,6 +14,31 @@ if (!fs.existsSync(templatePath) || !fs.existsSync(configPath)) {
 const templateHtml = fs.readFileSync(templatePath, 'utf8');
 const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 
+// Optional publish whitelist passed from ecosystem-hub build-local
+let publishedFilter = null;
+const whitelistPath = process.env.PUBLISHED_PRODUCTS_PATH;
+if (whitelistPath && fs.existsSync(whitelistPath)) {
+    try {
+        const parsed = JSON.parse(fs.readFileSync(whitelistPath, 'utf8'));
+        publishedFilter = {
+            productIds: new Set((parsed.productIds || []).map(v => String(v).trim()).filter(Boolean)),
+            productNames: new Set((parsed.productNames || []).map(v => String(v).trim().toLowerCase()).filter(Boolean))
+        };
+    } catch (err) {
+        console.warn('Warning: failed to parse PUBLISHED_PRODUCTS_PATH:', err.message);
+    }
+}
+
+function isProductPublished(p) {
+    if (!publishedFilter) return true;
+    if (!p || typeof p !== 'object') return false;
+    const pid = String(p.product_id || '').trim();
+    if (pid && publishedFilter.productIds.has(pid)) return true;
+    const pName = String(p.product_name || p.name || '').trim().toLowerCase();
+    if (pName && publishedFilter.productNames.has(pName)) return true;
+    return false;
+}
+
 // Helper to escape HTML
 function escapeHtml(str) {
     if (!str) return '';
@@ -31,7 +56,7 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
     if (brandObj.masterPath) {
         const masterFilePath = path.join(rootDir, brandObj.masterPath.replace(/^\.?\//, ''));
         if (fs.existsSync(masterFilePath)) {
-            const masterData = JSON.parse(fs.readFileSync(masterFilePath, 'utf8'));
+            const masterData = JSON.parse(fs.readFileSync(masterFilePath, 'utf8')).filter(isProductPublished);
             allProductsCache['mpi_master'] = masterData;
             for (const file of brandObj.files) {
                 allProductsCache[file.key] = masterData.filter(p => {
@@ -47,7 +72,8 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
                 if (fs.existsSync(jsonFilePath)) {
                     try {
                         const data = JSON.parse(fs.readFileSync(jsonFilePath, 'utf8'));
-                        allProductsCache[file.key] = Array.isArray(data) ? data : (data.products || []);
+                        const items = Array.isArray(data) ? data : (data.products || []);
+                        allProductsCache[file.key] = items.filter(isProductPublished);
                     } catch (e) {
                         allProductsCache[file.key] = [];
                     }
@@ -725,14 +751,20 @@ ${preRenderedContent}
     return html;
 }
 
+const generatedProductDirs = new Set();
+
 // 建立資料夾並寫入 index.html
 function writeStaticHtmlFile(relativePath, htmlContent) {
-    const targetDir = path.join(rootDir, relativePath.replace(/^\//, ''));
+    const cleanRel = relativePath.replace(/^\//, '');
+    const targetDir = path.join(rootDir, cleanRel);
     if (!fs.existsSync(targetDir)) {
         fs.mkdirSync(targetDir, { recursive: true });
     }
     const filePath = path.join(targetDir, 'index.html');
     fs.writeFileSync(filePath, htmlContent, 'utf8');
+    if (cleanRel.startsWith('products/')) {
+        generatedProductDirs.add(path.resolve(targetDir));
+    }
 }
 
 console.log('🚀 開始建置靜態預渲染 (SSG) 頁面...');
@@ -1238,6 +1270,28 @@ for (const [brandKey, brandObj] of Object.entries(config)) {
             // Windows 與 Linux 檔案路徑：以安全名稱作為資料夾名
             writeStaticHtmlFile(`/products/${partnerSlug}/${lineSlug}/${pName}`, prodPageHtml);
             generatedCount++;
+        }
+    }
+}
+
+// 清理已下架或不在本次白名單內的舊產品靜態頁目錄
+if (publishedFilter) {
+    const productsRoot = path.join(rootDir, 'products');
+    if (fs.existsSync(productsRoot)) {
+        for (const brandEntry of fs.readdirSync(productsRoot, { withFileTypes: true })) {
+            if (!brandEntry.isDirectory()) continue;
+            const brandDir = path.join(productsRoot, brandEntry.name);
+            for (const lineEntry of fs.readdirSync(brandDir, { withFileTypes: true })) {
+                if (!lineEntry.isDirectory()) continue;
+                const lineDir = path.join(brandDir, lineEntry.name);
+                for (const prodEntry of fs.readdirSync(lineDir, { withFileTypes: true })) {
+                    if (!prodEntry.isDirectory()) continue;
+                    const prodDir = path.resolve(path.join(lineDir, prodEntry.name));
+                    if (!generatedProductDirs.has(prodDir)) {
+                        fs.rmSync(prodDir, { recursive: true, force: true });
+                    }
+                }
+            }
         }
     }
 }

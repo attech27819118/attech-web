@@ -1338,6 +1338,119 @@ const DynamicTableRenderer = {
     <tr id="detail-${index}" class="${isExpanded ? '' : 'hidden'} bg-slate-100/80 border-b border-gray-200">
         <td colspan="${columns.length}" class="p-4 overflow-hidden">${detailCardHTML}</td>
     </tr>`;
+    },
+
+    getMobileCardHTML(p, index, activeFields, partnerKey) {
+        const pKey = (partnerConfigMap[partnerKey] || partnerKey || 'mpi').toLowerCase();
+        const isMpi = pKey === 'mpi';
+        const lKey = AppState.productLine || 'ptfe';
+        const columns = activeFields.columns || activeFields || [];
+        const headerRow = (activeFields.headerRows && activeFields.headerRows.length === 1) ? activeFields.headerRows[0] : null;
+        const safeProductName = (p.product_name || '').replace(/"/g, '&quot;');
+        const safeProductJs = (p.product_name || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+        const prodUrl = getProductUrl(p.product_name, partnerKey, lKey);
+
+        const compRaw = p['composition_' + AppState.lang] || p.composition_zh || p.chemical_component || p.composition || p.chemistry || '';
+        const compHtml = (compRaw && compRaw !== '—')
+            ? `<div class="text-xs text-slate-600 mt-0.5 leading-snug break-words">${compRaw}</div>`
+            : '';
+
+        const extractLabel = (rawTitle, fallback) => {
+            if (!rawTitle) return fallback;
+            return rawTitle
+                .replace(/<span[^>]*class="th-unit"[^>]*>([\s\S]*?)<\/span>/gi, ' $1')
+                .replace(/<[^>]+>/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        };
+
+        const specItems = [];
+        const appTags = [];
+
+        columns.forEach((col, cIdx) => {
+            if (!col || col.id === 'product_name' || col.id === 'tds' || col.id === 'categories') return;
+            const rawTitle = col.title || (headerRow && headerRow[cIdx] ? headerRow[cIdx].title : '') || '';
+            const isAppCol = /class="th-app"/.test(rawTitle);
+            const rawVal = col.getValue ? col.getValue(p) : '—';
+            const label = extractLabel(rawTitle, col.propKey || col.id || '');
+
+            if (isAppCol) {
+                if (rawVal === '✓' && label) appTags.push(label);
+                return;
+            }
+
+            if (specItems.length < 4 && hasValidValue(rawVal)) {
+                const displayVal = col.render ? col.render(p) : rawVal;
+                specItems.push({ label, value: displayVal });
+            }
+        });
+
+        const specsGridHtml = specItems.length > 0
+            ? `<div class="grid grid-cols-2 gap-2 mt-3 pt-2.5 border-t border-slate-100">
+                ${specItems.map(item => `
+                    <div class="bg-slate-50 rounded-lg px-2.5 py-1.5 border border-slate-100 min-w-0">
+                        <div class="text-[11px] text-slate-500 font-semibold truncate">${item.label}</div>
+                        <div class="text-xs text-slate-900 font-bold mt-0.5 break-words">${item.value}</div>
+                    </div>`).join('')}
+               </div>`
+            : '';
+
+        const mpiBadgesHtml = isMpi ? `<div class="mt-2.5">${renderCategorizedBadges(p)}</div>` : '';
+
+        const fallbackApps = !isMpi && appTags.length === 0
+            ? (p['application_fields_' + AppState.lang] || p.application_fields_zh || p.main_usage || '')
+            : '';
+        const appTagsHtml = appTags.length > 0
+            ? `<div class="flex flex-wrap gap-1 mt-2.5">
+                ${appTags.map(tag => `<span class="text-[11px] px-2 py-0.5 rounded-full bg-blue-50 text-blue-900 border border-blue-200 font-semibold">${tag}</span>`).join('')}
+               </div>`
+            : (fallbackApps && fallbackApps !== '—'
+                ? `<div class="text-xs text-slate-600 mt-2.5 leading-relaxed line-clamp-2"><span class="font-semibold text-slate-700">適用領域：</span>${fallbackApps}</div>`
+                : '');
+
+        const t = uiText[AppState.lang];
+        const docsHtml = `
+            ${p.website && p.website !== 'N/A' ? `<button type="button" data-action="tds" data-product="${safeProductName}" class="px-2 py-1 rounded-md bg-red-50 text-red-700 border border-red-200 text-xs font-bold inline-flex items-center gap-1 cursor-pointer"><i class="fa-solid fa-file-pdf"></i><span>TDS</span></button>` : ''}
+            ${p.tech_data_url && p.tech_data_url !== 'N/A' ? `<button type="button" data-action="data" data-product="${safeProductName}" class="px-2 py-1 rounded-md bg-blue-50 text-blue-800 border border-blue-200 text-xs font-bold inline-flex items-center gap-1 cursor-pointer"><i class="fa-solid fa-file-lines"></i><span>技術資料</span></button>` : ''}`;
+
+        const isExpanded = AppState.expandedDetails.includes(p.product_name);
+        const mpiExpandBtn = isMpi
+            ? `<button type="button" onclick="toggleMobileCardDetail(${index}, '${safeProductJs}')" class="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold inline-flex items-center gap-1 cursor-pointer">
+                <span>${isExpanded ? '收合規格' : '展開規格'}</span>
+                <i id="mobile-arrow-${index}" class="fa-solid fa-chevron-down text-[10px] transition-transform ${isExpanded ? 'rotate-180' : ''}"></i>
+               </button>`
+            : '';
+
+        const mpiDetailHtml = isMpi
+            ? `<div id="mobile-detail-${index}" class="${isExpanded ? '' : 'hidden'} mt-3 pt-3 border-t border-slate-200">${renderAccordionDetailCard(p)}</div>`
+            : '';
+
+        return `
+        <article class="mobile-product-card bg-white rounded-xl border border-slate-200 p-3.5 shadow-2xs" data-product-name="${safeProductName}">
+            <div class="flex items-start justify-between gap-2.5">
+                <div class="min-w-0 flex-1">
+                    <a href="${prodUrl}" class="text-base font-extrabold text-blue-950 hover:underline leading-snug break-words block">${p.product_name}</a>
+                    ${compHtml}
+                </div>
+                <div class="shrink-0 -mt-1">
+                    ${renderCompareIcon(p, partnerKey, lKey)}
+                </div>
+            </div>
+            ${specsGridHtml}
+            ${mpiBadgesHtml}
+            ${appTagsHtml}
+            <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                    ${docsHtml}
+                    ${mpiExpandBtn}
+                </div>
+                <a href="${prodUrl}" class="ml-auto inline-flex items-center gap-1 text-xs font-bold text-blue-800 hover:text-blue-950 no-underline">
+                    <span>${t?.view_full_specs || '完整規格'}</span>
+                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </a>
+            </div>
+            ${mpiDetailHtml}
+        </article>`;
     }
 };
 
