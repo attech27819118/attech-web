@@ -182,6 +182,13 @@
             } catch (e) {}
         }
 
+        // 錯誤追蹤：啟用 PostHog 未捕捉例外自動擷取（window.onerror / unhandledrejection）
+        if (typeof window !== 'undefined' && window.posthog && typeof window.posthog.set_config === 'function') {
+            try {
+                window.posthog.set_config({ capture_exceptions: true });
+            } catch (e) {}
+        }
+
         return { visitorId: visitorId, meta: meta };
     }
 
