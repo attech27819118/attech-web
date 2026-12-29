@@ -532,6 +532,12 @@ function requestProductSample(productName) {
         console.warn('GA4 sample click tracking error:', gtagErr);
     }
 
+    try {
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+            window.posthog.capture('request_sample_click', { product_name: productName });
+        }
+    } catch (phErr) {}
+
     if (typeof closeCompareModal === 'function') closeCompareModal();
     if (typeof toggleTdsModal === 'function') toggleTdsModal(false);
     if (typeof switchTab === 'function') switchTab('contact');

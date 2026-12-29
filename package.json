@@ -1,5 +1,9 @@
 {
   "dependencies": {
+    "@opentelemetry/api-logs": "^0.223.3",
+    "@opentelemetry/exporter-logs-otlp-http": "^0.223.3",
+    "@opentelemetry/resources": "^2.12.2",
+    "@opentelemetry/sdk-logs": "^0.223.3",
     "aws-amplify": "^6.20.0",
     "cors": "^2.8.6",
     "dotenv": "^16.6.1",

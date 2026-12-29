@@ -24,6 +24,9 @@ const {
     appendToGoogleSheet
 } = require('./lib/submissionHelpers');
 
+const { initPosthogLogger, posthogLog, shutdownPosthogLogger } = require('./lib/posthogLogger');
+initPosthogLogger();
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -638,6 +641,7 @@ D & E. 測試紀錄與備註
             }
 
             console.log(`[Resend Sent] ${company} - ${contact} (${type}) ID: ${sendResult.data?.id}`);
+            posthogLog('info', 'form_email_sent', { mail_provider: 'resend', form_type: String(type || 'unknown').slice(0, 50) });
         } else {
             // SMTP 發信模式
             const mailOptions = {
@@ -653,6 +657,7 @@ D & E. 測試紀錄與備註
 
             await transporter.sendMail(mailOptions);
             console.log(`[SMTP Sent] ${company} - ${contact} (${type})`);
+            posthogLog('info', 'form_email_sent', { mail_provider: 'smtp', form_type: String(type || 'unknown').slice(0, 50) });
         }
 
 // Google 試算表與雲端硬碟已於發信前完成同步
@@ -664,6 +669,7 @@ D & E. 測試紀錄與備註
 
     } catch (error) {
         console.error('Submit form error:', error);
+        posthogLog('error', 'form_email_failed', { error_type: (error && error.name) || 'Error' });
         res.status(500).json({
             success: false,
             message: '伺服器處理郵件發送失敗，請稍後再試或直接聯繫客服。',
@@ -688,4 +694,12 @@ app.listen(PORT, () => {
     console.log(`📡 監聽連接埠: ${PORT}`);
     console.log(`🔗 健康檢查端點: http://localhost:${PORT}/api/health`);
     console.log(`=========================================`);
+    posthogLog('info', 'server_started', { port: Number(PORT), node_env: process.env.NODE_ENV || 'production' });
 });
+
+// 關閉時才送出尚未傳遞的 PostHog 日誌 (不阻塞啟動)
+for (const signal of ['SIGTERM', 'SIGINT']) {
+    process.once(signal, () => {
+        shutdownPosthogLogger().finally(() => process.exit(0));
+    });
+}
