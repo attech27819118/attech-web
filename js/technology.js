@@ -165,7 +165,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-02",
           "filename": "Application Note Orion Handling of Carbon Black EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Handling of Carbon Black EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Handling of Carbon Black EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -190,7 +190,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-03",
           "filename": "Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Pigments Special Carbon Black in Modern Coatings EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -216,7 +216,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-04",
           "filename": "Application Note Orion Special Black for Fibers EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Black for Fibers EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Black for Fibers EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -241,7 +241,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-05",
           "filename": "Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black Disperse Guideline EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -266,7 +266,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-06",
           "filename": "Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black for Industrial Coatings EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -292,7 +292,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-07",
           "filename": "Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black for Inkjet Inks EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -317,7 +317,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-08",
           "filename": "Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black for Powder Coatings EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -342,7 +342,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-09",
           "filename": "Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black for Printing Inks EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -367,7 +367,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-10",
           "filename": "Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black for Tinting Coating EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -392,7 +392,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-11",
           "filename": "Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black in Food Package Printing Ink EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -417,7 +417,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-12",
           "filename": "Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Special Carbon Black with Low PAHS EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -443,7 +443,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-APPL-01",
           "filename": "Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/3.Orion Application Note/Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\5.其他\\Application Note Orion Fastness of Specialty Carbon Blacks EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -471,7 +471,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-CATA-01",
           "filename": "Brochure Orion Carbon Black CN.pdf",
-          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black CN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\2.Orion Carbon Black 碳黑 目錄 （16）冊\\Brochure Orion Carbon Black CN.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "CN (簡體中文)",
           "version": "原廠發行版",
@@ -501,7 +501,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-CATA-02",
           "filename": "Brochure Orion Carbon Black EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/2.Orion Carbon Black 碳黑 目錄 （16）冊/Brochure Orion Carbon Black EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\2.Orion Carbon Black 碳黑 目錄 （16）冊\\Brochure Orion Carbon Black EN.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -547,7 +547,7 @@ const TECH_DATABASE = {
             "氮氣吸附方法測定，測定結果以每克樣品所具有之表面積（m²/g）定量表示。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/4.Orion/1.原理/property comparison chart.png"
+          "mechImg": "techdatadb\\02.Special Carbon Black\\1.原理\\property comparison chart.png"
         },
         {
           "docId": "CAR-PRIN-02",
@@ -568,7 +568,7 @@ const TECH_DATABASE = {
             "在凝聚過程中，由大量鏈枝之原生凝聚體構成的碳黑稱為高結構碳黑；而原生凝聚體由較少鏈枝原生粒子組成者，則稱為低結構碳黑。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/4.Orion/1.原理/particle size.png"
+          "mechImg": "techdatadb\\02.Special Carbon Black\\1.原理\\particle size.png"
         },
         {
           "docId": "CAR-PRIN-03",
@@ -620,14 +620,14 @@ const TECH_DATABASE = {
             "油漆",
             "油墨。"
           ],
-          "mechImg": "techdatadb/4.Orion/1.原理/processes_comparison.png"
+          "mechImg": "techdatadb\\02.Special Carbon Black\\1.原理\\processes_comparison.png"
         }
       ],
       "single": [
         {
           "docId": "CAR-SING-01",
           "filename": "TI Orion Colour Black FW 310 in Coating CN.pdf",
-          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating CN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\3.應用技術\\單一產品技術\\TI Orion Colour Black FW 310 in Coating CN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "CN (簡體中文)",
           "version": "原廠發行版",
@@ -652,7 +652,7 @@ const TECH_DATABASE = {
         {
           "docId": "CAR-SING-02",
           "filename": "TI Orion Colour Black FW 310 in Coating EN.pdf",
-          "pdfPath": "techdatadb/4.Orion/4.Orion Carbon Black 碳黑 單一產品/TI Orion Colour Black FW 310 in Coating EN.pdf",
+          "pdfPath": "techdatadb\\02.Special Carbon Black\\3.應用技術\\單一產品技術\\TI Orion Colour Black FW 310 in Coating EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -685,7 +685,7 @@ const TECH_DATABASE = {
         {
           "docId": "CHA-CATA-01",
           "filename": "Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
-          "pdfPath": "techdatadb/3.unilink/2.Unilink Clearlink擴鏈劑目錄/Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
+          "pdfPath": "techdatadb\\09.Chain Extender - 擴鏈劑\\2.Unilink Clearlink擴鏈劑目錄\\Brochure DK Unilink Plus Coatings Line EN 202512.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "202512",
@@ -715,7 +715,7 @@ const TECH_DATABASE = {
         {
           "docId": "CHA-SING-01",
           "filename": "TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Clearlink 1000/TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
+          "pdfPath": "techdatadb\\09.Chain Extender - 擴鏈劑\\3.應用技術\\單一產品技術\\TI Clearlink 1000\\TI DK Clearlink 1000 for Polyurea Coatings EN 201707.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "201707",
@@ -740,7 +740,7 @@ const TECH_DATABASE = {
         {
           "docId": "CHA-SING-02",
           "filename": "TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 1030/TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
+          "pdfPath": "techdatadb\\09.Chain Extender - 擴鏈劑\\3.應用技術\\單一產品技術\\TI Unilink 1030\\TI DK Unilink 1030 Catalyst for Cast Elastomers EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -766,7 +766,7 @@ const TECH_DATABASE = {
         {
           "docId": "CHA-SING-03",
           "filename": "TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
+          "pdfPath": "techdatadb\\09.Chain Extender - 擴鏈劑\\3.應用技術\\單一產品技術\\TI Unilink 4200\\TI DK Unilink 4200 Chain Extender for Flexible Polyurethane Foams EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -791,7 +791,7 @@ const TECH_DATABASE = {
         {
           "docId": "CHA-SING-04",
           "filename": "TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
-          "pdfPath": "techdatadb/3.unilink/4. Unilink Clearlink擴鏈劑單一產品應用技術資料/TI Unilink 4200/TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
+          "pdfPath": "techdatadb\\09.Chain Extender - 擴鏈劑\\3.應用技術\\單一產品技術\\TI Unilink 4200\\TI DK Unilink 4200 for Chain Extender for Elastomeric Coatings EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -840,7 +840,7 @@ const TECH_DATABASE = {
             "光線照射在漆膜表面，由於表面粗糙，造成了散射效應，使光澤低於100度，因而產生了消光效果。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/消光原理.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\消光原理.png"
         },
         {
           "docId": "MAT-PRIN-02",
@@ -861,7 +861,7 @@ const TECH_DATABASE = {
             "在相同添加量前提下，消光粉平均粒徑越小則漆膜透明性越佳，但相應消光效率也會隨之降低。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/Average Particle Size.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\Average Particle Size.png"
         },
         {
           "docId": "MAT-PRIN-03",
@@ -882,7 +882,7 @@ const TECH_DATABASE = {
             "用有機物質處理(主要是高分子蠟)進行表面處理得到容易分散的消光粉，可使漆膜手感滑爽，耐刮性更好。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/表面處理.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\表面處理.png"
         },
         {
           "docId": "MAT-PRIN-04",
@@ -903,7 +903,7 @@ const TECH_DATABASE = {
             "因為高孔隙率消光粉所含粒子微孔容積大，其消光性越好，即漆膜光澤越低。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/孔隙率.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\孔隙率.png"
         },
         {
           "docId": "MAT-PRIN-05",
@@ -924,7 +924,7 @@ const TECH_DATABASE = {
             "配方設計需根據乾膜厚薄精確選擇不同粒徑之消光粉，以在目標膜厚下達到最佳消光效果。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/膜厚.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\膜厚.png"
         },
         {
           "docId": "MAT-PRIN-06",
@@ -952,7 +952,7 @@ const TECH_DATABASE = {
             "UV 光固化塗料",
             "水性塗料。"
           ],
-          "mechImg": "techdatadb/7.Matting Agent/1.原理/樹脂系統.png"
+          "mechImg": "techdatadb\\10.Matting Agent - 消光粉\\1.原理\\樹脂系統.png"
         }
       ]
     }
@@ -965,7 +965,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-01",
           "filename": "Application Note DK Tyzor Adhesives Sealants EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Adhesives Sealants EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Adhesives Sealants EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -993,7 +993,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-02",
           "filename": "Application Note DK Tyzor Bulk Handling Procedures EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Bulk Handling Procedures EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Bulk Handling Procedures EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1018,7 +1018,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-03",
           "filename": "Application Note DK Tyzor Catalyst Plasticizer Production EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Catalyst Plasticizer Production EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Catalyst Plasticizer Production EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1044,7 +1044,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-04",
           "filename": "Application Note DK Tyzor Crosslinking for Paper EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Crosslinking for Paper EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Crosslinking for Paper EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1071,7 +1071,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-05",
           "filename": "Application Note DK Tyzor Direct Esterification EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Direct Esterification EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Direct Esterification EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1098,7 +1098,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-06",
           "filename": "Application Note DK Tyzor Ferrous and Nonferrous Metal EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Ferrous and Nonferrous Metal EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Ferrous and Nonferrous Metal EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1124,7 +1124,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-07",
           "filename": "Application Note DK Tyzor Glass Surface Coatings EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Glass Surface Coatings EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Glass Surface Coatings EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1150,7 +1150,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-08",
           "filename": "Application Note DK Tyzor Inorganic Filler Modification EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Inorganic Filler Modification EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Inorganic Filler Modification EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1177,7 +1177,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-09",
           "filename": "Application Note DK Tyzor Surface Primers EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Surface Primers EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Surface Primers EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1202,7 +1202,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-10",
           "filename": "Application Note DK Tyzor Thawing Frozen TPT EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Thawing Frozen TPT EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Thawing Frozen TPT EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1226,7 +1226,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-11",
           "filename": "Application Note DK Tyzor Transesterification EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Transesterification EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Transesterification EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1251,7 +1251,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-APPL-12",
           "filename": "Application Note DK Tyzor Vapor Pressure vs Temperature EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/3.Tyzor 應用技術資料 (12)鈦酸酯 /Application Note DK Tyzor Vapor Pressure vs Temperature EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\5.其他\\Application Note DK Tyzor Vapor Pressure vs Temperature EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1278,7 +1278,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-CATA-01",
           "filename": "Brochure DK Tyzor General CN 202608.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor General CN 202608.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\2.Tyzor Brochure目錄\\Brochure DK Tyzor General CN 202608.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "CN (簡體中文)",
           "version": "202608",
@@ -1306,7 +1306,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-CATA-02",
           "filename": "Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\2.Tyzor Brochure目錄\\Brochure DK Tyzor Adhesive Plus Coatings Line EN 202512.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "202512",
@@ -1335,7 +1335,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-CATA-03",
           "filename": "Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\2.Tyzor Brochure目錄\\Brochure DK Tyzor for Polyols Polymers EN 202602.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "202602",
@@ -1362,7 +1362,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-CATA-04",
           "filename": "Brochure DK Tyzor Plus Coatings EN 202512.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/2.Tyzor Brochure目錄/Brochure DK Tyzor Plus Coatings EN 202512.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\2.Tyzor Brochure目錄\\Brochure DK Tyzor Plus Coatings EN 202512.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "202512",
@@ -1392,7 +1392,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-PRIN-01",
           "filename": "鈦（鋯）酸酯作為交聯劑.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為交聯劑.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\鈦（鋯）酸酯作為交聯劑.pdf",
           "docType": "原理機制",
           "lang": "TW (繁體中文)",
           "version": "原廠發行版",
@@ -1413,12 +1413,12 @@ const TECH_DATABASE = {
             "接著劑（膠黏劑）",
             "聚合物（如 PVA 等）。"
           ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/crosslinker.webp"
+          "mechImg": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\crosslinker.webp"
         },
         {
           "docId": "TYZ-PRIN-02",
           "filename": "鈦（鋯）酸酯作為催化劑.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為催化劑.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\鈦（鋯）酸酯作為催化劑.pdf",
           "docType": "原理機制",
           "lang": "TW (繁體中文)",
           "version": "原廠發行版",
@@ -1440,12 +1440,12 @@ const TECH_DATABASE = {
             "PBT",
             "聚酯多元醇等。"
           ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/catalyst.webp"
+          "mechImg": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\catalyst.webp"
         },
         {
           "docId": "TYZ-PRIN-03",
           "filename": "鈦（鋯）酸酯作為表面改性.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯作為表面改性.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\鈦（鋯）酸酯作為表面改性.pdf",
           "docType": "原理機制",
           "lang": "TW (繁體中文)",
           "version": "原廠發行版",
@@ -1465,12 +1465,12 @@ const TECH_DATABASE = {
             "鋁銀漿表面處理",
             "顏料表面處理等。"
           ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/surface_treatment.webp"
+          "mechImg": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\surface_treatment.webp"
         },
         {
           "docId": "TYZ-PRIN-04",
           "filename": "鈦（鋯）酸酯提高附著力.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/1.原理/鈦（鋯）酸酯提高附著力.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\鈦（鋯）酸酯提高附著力.pdf",
           "docType": "原理機制",
           "lang": "TW (繁體中文)",
           "version": "原廠發行版",
@@ -1490,14 +1490,14 @@ const TECH_DATABASE = {
             "油墨",
             "密封膠"
           ],
-          "mechImg": "techdatadb/2.Tyzor/1.原理/adhesion.webp"
+          "mechImg": "techdatadb\\01.Organic Titanates and Zirconates\\1.原理\\adhesion.webp"
         }
       ],
       "single": [
         {
           "docId": "TYZ-SING-01",
           "filename": "TI DK Tyzor Activate 422 for PET Bottle Resins EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/4.Tyzor 單一產品應用技術資料(2)/TI_Tyzor Activate 422/TI DK Tyzor Activate 422 for PET Bottle Resins EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\3.應用技術\\單一產品技術\\TI_Tyzor Activate 422\\TI DK Tyzor Activate 422 for PET Bottle Resins EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1521,7 +1521,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-SING-02",
           "filename": "TI DK Tyzor Activate 422 Plastic Packaging for Food Contact EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/4.Tyzor 單一產品應用技術資料(2)/TI_Tyzor Activate 422/TI DK Tyzor Activate 422 Plastic Packaging for Food Contact EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\3.應用技術\\單一產品技術\\TI_Tyzor Activate 422\\TI DK Tyzor Activate 422 Plastic Packaging for Food Contact EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1546,7 +1546,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-SING-03",
           "filename": "TI DK Tyzor IAM for Ink EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/4.Tyzor 單一產品應用技術資料(2)/TI_Tyzor IAM/TI DK Tyzor IAM for Ink EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\3.應用技術\\單一產品技術\\TI_Tyzor IAM\\TI DK Tyzor IAM for Ink EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1570,7 +1570,7 @@ const TECH_DATABASE = {
         {
           "docId": "TYZ-SING-04",
           "filename": "TI DK Tyzor IAM for Solvent-Based Printing Ink EN.pdf",
-          "pdfPath": "techdatadb/2.Tyzor/4.Tyzor 單一產品應用技術資料(2)/TI_Tyzor IAM/TI DK Tyzor IAM for Solvent-Based Printing Ink EN.pdf",
+          "pdfPath": "techdatadb\\01.Organic Titanates and Zirconates\\3.應用技術\\單一產品技術\\TI_Tyzor IAM\\TI DK Tyzor IAM for Solvent-Based Printing Ink EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1603,7 +1603,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-01",
           "filename": "Application Note MPI Advanced Composite Selector Guide PFAS Free EN 2025.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI Advanced Composite Selector Guide PFAS Free EN 2025.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI Advanced Composite Selector Guide PFAS Free EN 2025.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2025",
@@ -1630,7 +1630,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-02",
           "filename": "Application Note MPI How to Disperse Micronized Wax EN 2024.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI How to Disperse Micronized Wax EN 2024.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI How to Disperse Micronized Wax EN 2024.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2024",
@@ -1654,7 +1654,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-03",
           "filename": "Application Note MPI MicroTouch EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI MicroTouch EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI MicroTouch EN.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1679,7 +1679,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-04",
           "filename": "Application Note MPI SelectorGuide Can Container Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Can Container Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Can Container Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1706,7 +1706,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-05",
           "filename": "Application Note MPI SelectorGuide Energy Curable Inks and Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Energy Curable Inks and Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Energy Curable Inks and Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1733,7 +1733,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-06",
           "filename": "Application Note MPI SelectorGuide Industrial Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Industrial Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Industrial Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1759,7 +1759,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-07",
           "filename": "Application Note MPI SelectorGuide Industrial Flooring Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Industrial Flooring Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Industrial Flooring Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1784,7 +1784,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-08",
           "filename": "Application Note MPI SelectorGuide Powder Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Powder Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Powder Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1810,7 +1810,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-09",
           "filename": "Application Note MPI SelectorGuide Printing Inks EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide Printing Inks EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide Printing Inks EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1835,7 +1835,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-10",
           "filename": "Application Note MPI SelectorGuide WoodCoatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI SelectorGuide WoodCoatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI SelectorGuide WoodCoatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1860,7 +1860,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-APPL-11",
           "filename": "Application Note MPI Wax SelectorGuide Architectural Coatings EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Application Note MPI Wax SelectorGuide Architectural Coatings EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Application Note MPI Wax SelectorGuide Architectural Coatings EN 2026.pdf",
           "docType": "Application Note 應用技術手冊",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1889,7 +1889,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-CATA-01",
           "filename": "Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\2.Brochure MPI 微粉蠟 目錄15 冊\\Brochure MPI Industrial PTFE Alternatives EN 2026.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1915,7 +1915,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-CATA-02",
           "filename": "Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
-          "pdfPath": "techdatadb/5. MPI/2.Brochure MPI 微粉蠟 目錄15 冊/Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\2.Brochure MPI 微粉蠟 目錄15 冊\\Brochure MPI Specialty Wax Additives and Fine Powders EN 2026.pdf",
           "docType": "Brochure 總覽型錄",
           "lang": "EN (英文)",
           "version": "2026",
@@ -1942,7 +1942,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-FORM-01",
           "filename": "Formulation Guide MPI MicroTouch EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/3.Application Note MPI  wax/Formulation Guide MPI MicroTouch EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\5.其他\\Formulation Guide MPI MicroTouch EN.pdf",
           "docType": "Formulation 配方指南",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -1989,7 +1989,7 @@ const TECH_DATABASE = {
             "塗料",
             "印刷油墨。"
           ],
-          "mechImg": "techdatadb/5. MPI/1.原理/作用原理.png"
+          "mechImg": "techdatadb\\06.Micronized Wax - 微粉蠟\\1.原理\\作用原理.png"
         },
         {
           "docId": "WAX-PRIN-02",
@@ -2010,7 +2010,7 @@ const TECH_DATABASE = {
             "PTFE 蠟則提供滑爽、耐刮、耐磨擦、耐高溫與手感改善效果。"
           ],
           "applications": [],
-          "mechImg": "techdatadb/5. MPI/1.原理/指標.png"
+          "mechImg": "techdatadb\\06.Micronized Wax - 微粉蠟\\1.原理\\指標.png"
         },
         {
           "docId": "WAX-PRIN-03",
@@ -2097,7 +2097,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-01",
           "filename": "TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI Polyglide 1226 XF/TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI Polyglide 1226 XF\\TI MPI PolyGlide 1226XF Performance Study EN 202407.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202407",
@@ -2122,7 +2122,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-02",
           "filename": "TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI PropylMatte 31 HD/TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI PropylMatte 31 HD\\TI MPI PropylMatte 31 HD and AquaMatte Matting Efficiency Study EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -2147,7 +2147,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-03",
           "filename": "TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MicroKlear 418 AL/TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MicroKlear 418 AL\\TI MPI MicroKlear KL-418AL Performance Study EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -2172,7 +2172,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-04",
           "filename": "TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Micromatte 1415 EZ/TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_Micromatte 1415 EZ\\TI MPI MicroMatte 1415-EZ Performance Study EN 2024.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "2024",
@@ -2198,7 +2198,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-05",
           "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP 22 VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202208",
@@ -2223,7 +2223,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-06",
           "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MP-22XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202208",
@@ -2248,7 +2248,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-07",
           "filename": "TI MPI MPP-611AL Performance Study EN 202407.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-611AL/TI MPI MPP-611AL Performance Study EN 202407.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MPP-611AL\\TI MPI MPP-611AL Performance Study EN 202407.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202407",
@@ -2275,7 +2275,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-08",
           "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620F/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202208",
@@ -2300,7 +2300,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-09",
           "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-620XF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202208",
@@ -2325,7 +2325,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-10",
           "filename": "TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_MPP-635VF/TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_MP 22 VF\\TI MPI MP 22 MP 620F MP 635F Printing Ink Rub Resistance Study EN 202208.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202208",
@@ -2350,7 +2350,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-11",
           "filename": "TI MPI PolyTuf 1229 Performance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PolyTuf 1229/TI MPI PolyTuf 1229 Performance Study EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_PolyTuf 1229\\TI MPI PolyTuf 1229 Performance Study EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -2375,7 +2375,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-12",
           "filename": "TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_PropylMatte 31/TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_PropylMatte 31\\TI MPI AquaMatte and PropylMatte Matting Efficiency Study EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -2400,7 +2400,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-13",
           "filename": "TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI MPI_Superslip 6515 AL/TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI MPI_Superslip 6515 AL\\TI MPI Superslip 6515AL Superslip 6515AL-EZ Performance Study EN 202412.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202412",
@@ -2426,7 +2426,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-14",
           "filename": "TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Fluo 300XF/TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI_MPI Fluo 300XF\\TI MPI Polyfluo 190 and Fluo 300 Abrasion Resistance Study EN.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "原廠發行版",
@@ -2452,7 +2452,7 @@ const TECH_DATABASE = {
         {
           "docId": "WAX-SING-15",
           "filename": "TI MPI MicroTex 950 Performance Study EN 202504.pdf",
-          "pdfPath": "techdatadb/5. MPI/4.MPI  wax 單一產品/TI_MPI Microtex 950/TI MPI MicroTex 950 Performance Study EN 202504.pdf",
+          "pdfPath": "techdatadb\\06.Micronized Wax - 微粉蠟\\3.應用技術\\單一產品技術\\TI_MPI Microtex 950\\TI MPI MicroTex 950 Performance Study EN 202504.pdf",
           "docType": "I 單一產品技術資料",
           "lang": "EN (英文)",
           "version": "202504",
@@ -2613,7 +2613,7 @@ function getCategoryTabs(slug) {
   return [
     { key: 'principles', label: '1. 原理', icon: 'fa-atom' },
     { key: 'catalog', label: '2. 目錄', icon: 'fa-list-check' },
-    { key: 'single', label: '3. 單一產品技術', icon: 'fa-flask-vial' }
+    { key: 'single', label: '3. 產品技術', icon: 'fa-flask-vial' }
   ];
 }
 
@@ -3300,7 +3300,7 @@ function buildEmptyTabHtml(cat, tabKey) {
     principles: '原理機制',
     catalog: '總覽目錄',
     applications: '應用技術資料',
-    single: '單一產品技術資料',
+    single: '產品技術資料',
     formulation: '配方'
   };
   const name = tabNames[tabKey] || '技術資料';
@@ -3395,16 +3395,27 @@ function buildCategoryContentHtml(cat) {
       // 其他分頁（目錄、應用技術、單一產品技術）：維持既有 Munzing 下拉選單不變
       let optionsHtml = '';
       if (tabKey === 'single') {
-        // 單一產品：依相同產品系列分組 optgroup
+        // 產品技術：以 optgroup 區分「應用技術」與「產品應用技術」
         const groups = {};
         const groupNames = [];
         docs.forEach((doc, idx) => {
-          const grp = doc.productGroup || '其他';
+          let grp = doc.productGroup;
+          if (!grp) {
+            const p = String(doc.pdfPath || '').toLowerCase();
+            const dt = String(doc.docType || '').toLowerCase();
+            const isSingle = p.includes('單一產品') || p.includes('/ti_') || p.includes('/ti ') || p.includes('tds') || dt.includes('單一產品');
+            grp = isSingle ? '產品應用技術' : '應用技術';
+          }
           if (!groups[grp]) {
             groups[grp] = [];
             groupNames.push(grp);
           }
           groups[grp].push({ doc, idx });
+        });
+        groupNames.sort((a, b) => {
+          if (a === '應用技術' && b !== '應用技術') return -1;
+          if (b === '應用技術' && a !== '應用技術') return 1;
+          return 0;
         });
 
         optionsHtml = groupNames.map(grpName => {
